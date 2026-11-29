@@ -26,4 +26,9 @@
 
 ## 发布
 
-沿用 GitHub main → Cloudflare Pages；提交和线上验收结果在发布完成后记录。
+图片内容提交：`26db2de`。已通过 GitHub main → Cloudflare Pages 发布，部署 `09e8a4ff-11f8-4ef9-8559-608c54183cd4` 的 GitHub 检查为 completed / success。
+
+- `npm run verify:deployment -- https://silverpalaceguide.com`：51 项路径/分享图/SEO 检查及 6 项 www 跳转检查全部通过。
+- 再逐页请求 20 个配图页面，均为 HTTP 200 且包含对应图片区域。
+- 下载 12 张新封面和 4 个正文 JPEG 回退文件，16 个线上图片均与本地构建 SHA-256 完全一致。
+- 图片可抓取及预览标签配置已验证；这不等于搜索引擎已重新抓取、展示图片或带来排名增长。
