@@ -108,6 +108,9 @@
   .sidebar-art { margin: -28px -28px 24px; background: var(--paper-deep); }
   .sidebar-art figcaption, .article-art figcaption, .dossier-art figcaption { padding: 10px 14px; font-size: 10px; color: var(--muted); line-height: 1.65; }
   .article-art { max-width: 596px; margin-bottom: 30px; border: 1px solid var(--line); background: var(--paper-deep); }
+  .guide-illustration, .profile-art, .exploration-art { margin: 24px 0; border: 1px solid var(--line); background: var(--paper-deep); overflow: hidden; }
+  .guide-illustration figcaption, .profile-art figcaption, .exploration-art figcaption { padding: 12px 16px; font: 400 12px/1.7 var(--sans); color: var(--muted); }
+  .exploration-art { max-width: 739px; margin-top: 0; }
   .dossier-art { width: 100%; max-width: 360px; justify-self: center; border: 1px solid var(--line); border-top: 3px solid var(--green); background: var(--paper-deep); }
   .split-section { display: grid; grid-template-columns: 1.65fr 1fr; gap: 48px; border-top: 1px solid var(--line); }
   .guide-list { border-top: 1px solid var(--line); }

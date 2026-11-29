@@ -5,9 +5,33 @@ import collage from '../assets/game/detective-collage.jpg';
 import launch from '../assets/game/global-launch.jpg';
 import portrait from '../assets/game/parlour-portrait.png';
 import closeup from '../assets/game/golden-closeup.jpg';
+import ensemble from '../assets/game/silver-palace-detective-ensemble.jpg';
+import cynthia from '../assets/game/cynthia-ii-moonlit-court.jpg';
+import skyline from '../assets/game/silvernia-skyline.jpg';
 
 // User-supplied game imagery. Asset provenance and placements: docs/image-register.md.
 export const artwork = {
+  ensemble: {
+    src: ensemble,
+    alt: {
+      en: 'Silver Palace ensemble artwork with a top-hatted detective, character silhouettes and a raven in blue light.',
+      ja: '青い光の中にシルクハットの探偵、人物たちのシルエット、カラスを配した白銀の城の群像イラスト。',
+    },
+  },
+  cynthia: {
+    src: cynthia,
+    alt: {
+      en: 'Cynthia II in the Moonlit Court promotional artwork, with the Silver Palace logo and Elementa credit.',
+      ja: 'シンシア2世を描く「Moonlit Court」の宣伝ビジュアル。白銀の城のロゴとElementaの著作権表記。',
+    },
+  },
+  skyline: {
+    src: skyline,
+    alt: {
+      en: 'Silver Palace city vista with rooftops, clock towers and a distant castle above the clouds.',
+      ja: '屋根や時計塔が並び、雲の上の遠い城を望む白銀の城の街の風景。',
+    },
+  },
   detective: {
     src: detective,
     alt: {

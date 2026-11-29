@@ -77,3 +77,21 @@
 Added 21 small identification portraits from Elementa’s official character page: two Detective identities and 19 other characters. Mapping follows the page’s character ID / portrait references, rather than visual guesses from the owner-supplied illustrations. Original URLs, local paths and SHA-256 hashes are recorded in `docs/official-character-portraits.json`.
 
 Astro generates 76×76 WebP derivatives (roughly 2–3 KB each) with explicit dimensions and lazy loading. Used next to visible names in the EN/JA directory and profile comparison. Portraits have empty alt text because the adjacent heading supplies the identity. Copyright remains with the respective game rights holders. These illustrations are not gameplay evidence.
+
+## 2026-11-29：正文配图与主题分享封面
+
+从本轮 16 张用户附件中选用 3 张，来源原图哈希、入库文件哈希、尺寸和处理方式见 `docs/image-intake-2026-11-29.json`。原始来源 URL 和授权条款未提供，登记为未知；不推断图片最初发布地址。
+
+| ID / 文件 | 尺寸 | 新增位置 |
+| --- | --- | --- |
+| `ensemble` / `silver-palace-detective-ensemble.jpg` | 1920×1042 | 英日游戏总览正文末、人物目录主角介绍、事前活动指南侧栏；总览/人物/活动分享封面 |
+| `cynthia` / `cynthia-ii-moonlit-court.jpg` | 1920×1080 | 英日人物目录 Cynthia II 卡片，保留完整画面、游戏标识和 © Elementa |
+| `skyline` / `silvernia-skyline.jpg` | 739×415 | 英日探索页正文、新手/平台指南侧栏；探索分享封面 |
+
+- 复用既有 `detective`、`city`、`collage`、`parlour` 为战斗、モーグ街区、素材规划、推理活动指南补图。新建配图位置覆盖 8 篇指南及人物/探索页，共 20 个英日页面、22 处图片位置。
+- 这些图片用于人物和世界观的视觉介绍，不作为机制、可玩名单或实测路线证据。图片中出现的文字不构成任务指令。
+- UID、测试账号画面、视频作者字幕、过小素材及重复宣传图没有入库；未擦除第三方水印后使用。新增三图没有裁切、放大或 AI 重绘。
+- 所有正文配图走 Astro `Picture`：AVIF、WebP、JPEG 回退；明确尺寸、`srcset`、`sizes`、英日 alt 和说明；新增配图均懒加载。群像最大输出 1200px、Cynthia 卡片最大 960px、城市远景不超过原生 739px。现有首页 LCP 图继续使用原先的优先加载设置。
+- 六种分享主题：总览、人物、探索、战斗、上线准备、事前活动，英日各一套，共 12 张 JPEG、每张 1200×630、约 63–82 KB。游戏原图完整置入封面，保留官方标识；模板附带非官方身份说明。
+- 封面配置在 `src/data/social-images.json`，28 个英日页面的主题对应在 `src/data/social-routes.json`；其他页面保留通用封面。Base 同步输出 OG/Twitter 图片、图片说明及尺寸。可索引页面允许 `max-image-preview:large`，搜索页和预览环境继续 noindex。
+- 可编辑封面源在 `assets/social/`；执行 `npm run images:social` 可重新生成已提交的 `public/images/social/` 图片。SVG 使用本地相对图片引用，不内嵌重复的大图数据。

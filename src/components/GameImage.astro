@@ -9,10 +9,11 @@ interface Props {
   sizes: string;
   priority?: boolean;
   decorative?: boolean;
+  maxWidth?: number;
 }
-const { image, locale, sizes, priority = false, decorative = false } = Astro.props;
+const { image, locale, sizes, priority = false, decorative = false, maxWidth: requestedWidth = 1440 } = Astro.props;
 const art = artwork[image];
-const maxWidth = Math.min(1440, art.src.width);
+const maxWidth = Math.min(requestedWidth, art.src.width);
 const widths = [...new Set([360, 640, 960, maxWidth].filter((width) => width <= maxWidth))];
 ---
 <Picture

@@ -5,14 +5,17 @@ import bodyFont from '@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2?u
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import SiteBrand from '../components/SiteBrand.astro';
+import socialImages from '../data/social-images.json';
+import socialRoutes from '../data/social-routes.json';
 import { text, path, navPaths, type Locale } from '../lib/i18n';
 interface Props { locale: Locale; title: string; description: string; section?: string; noindex?: boolean; alternatePath?: string; }
 const { locale, title, description, section, noindex = false, alternatePath } = Astro.props;
 const t = text[locale];
 const pageTitle = title === 'Silver Palace Guide' ? title : `${title} — Silver Palace Guide`;
-const shareImage = new URL(`/images/social/default-${locale}.jpg`, Astro.site);
-const shareAlt = locale === 'en' ? 'Silver Palace Guide — an independent field guide for case notes, exploration and planning.' : 'Silver Palace Guide — 白銀の城の事件ヒント・探索・育成を扱う非公式攻略サイト。';
 const suffix = Astro.url.pathname.replace(new RegExp(`^/${locale}/?`), '').replace(/\/$/, '');
+const shareKey = socialRoutes[suffix as keyof typeof socialRoutes] as keyof typeof socialImages | undefined;
+const shareImage = new URL(`/images/social/${shareKey ?? 'default'}-${locale}.jpg`, Astro.site);
+const shareAlt = shareKey ? socialImages[shareKey][locale].alt : (locale === 'en' ? 'Silver Palace Guide — an independent field guide for case notes, exploration and planning.' : 'Silver Palace Guide — 白銀の城の事件ヒント・探索・育成を扱う非公式攻略サイト。');
 const canonical = new URL(Astro.url.pathname === '/404/' ? '/404.html' : Astro.url.pathname, Astro.site);
 const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF_PAGES === '1' && import.meta.env.CF_PAGES_BRANCH !== 'main');
 ---
@@ -25,7 +28,7 @@ const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {!noindex && <><link rel="alternate" hreflang="en" href={new URL(path('en', alternatePath ?? suffix), Astro.site)} /><link rel="alternate" hreflang="ja" href={new URL(path('ja', alternatePath ?? suffix), Astro.site)} /><link rel="alternate" hreflang="x-default" href={new URL(path('en', alternatePath ?? suffix), Astro.site)} /></>}
-    {(noindex || isPreview) && <meta name="robots" content="noindex, follow" />}
+    <meta name="robots" content={(noindex || isPreview) ? 'noindex, follow' : 'max-image-preview:large'} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />

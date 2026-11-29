@@ -1,0 +1,38 @@
+{
+  "overview": {
+    "source": "silver-palace-detective-ensemble.jpg",
+    "index": "01 / WORLD & STORY",
+    "en": { "lines": ["What is", "Silver Palace?"], "subtitle": "World, story & announced systems", "alt": "Silver Palace overview cover with blue ensemble artwork and a guide to the world, story and systems." },
+    "ja": { "lines": ["白銀の城は", "どんなゲーム？"], "subtitle": "世界観・物語・発表済みのシステム", "alt": "青い群像イラストを添えた白銀の城のゲーム紹介。世界観・物語・システムを扱う非公式ガイド。" }
+  },
+  "characters": {
+    "source": "silver-palace-detective-ensemble.jpg",
+    "index": "02 / CHARACTER ARCHIVE",
+    "en": { "lines": ["Characters", "& names"], "subtitle": "Official introductions, in English & Japanese", "alt": "Silver Palace character directory cover with ensemble artwork and English and Japanese profile references." },
+    "ja": { "lines": ["キャラクター", "名前一覧"], "subtitle": "公式紹介からたどる、英日人物資料", "alt": "白銀の城の群像イラストを添えたキャラクター・名前一覧の表紙。英日公式紹介の人物資料。" }
+  },
+  "exploration": {
+    "source": "silvernia-skyline.jpg",
+    "index": "03 / EXPLORATION NOTES",
+    "en": { "lines": ["Explore", "Silvernia"], "subtitle": "Area introductions & personal field notes", "alt": "Silver Palace exploration cover showing a city skyline, clock towers and a distant castle." },
+    "ja": { "lines": ["シルバニアの", "街を歩く"], "subtitle": "エリア紹介と、自分だけの探索ノート", "alt": "白銀の城の街並み、時計塔、遠くの城を添えた探索ガイドの表紙。" }
+  },
+  "combat": {
+    "source": "detective-scene.jpg",
+    "index": "04 / COMBAT BASICS",
+    "en": { "lines": ["Combat", "basics"], "subtitle": "Parry, Stun & Execution · test reference", "alt": "Silver Palace combat basics cover with a detective drawing a blade and announced combat topics." },
+    "ja": { "lines": ["戦闘の基本を", "読み解く"], "subtitle": "パリィ・気絶・致命攻撃のテスト資料", "alt": "剣を構える探偵を添えた白銀の城の戦闘入門。パリィ・気絶・致命攻撃のテスト資料。" }
+  },
+  "launch": {
+    "source": "global-launch.jpg",
+    "index": "05 / LAUNCH PREPARATION",
+    "en": { "lines": ["Prepare for", "launch"], "subtitle": "Release date, platforms & download status", "alt": "Silver Palace launch preparation cover with the December 14 promotional artwork and release information topics." },
+    "ja": { "lines": ["リリースに", "備えよう"], "subtitle": "配信日・対応機種・ダウンロード情報", "alt": "12月14日の告知ビジュアルを添えた白銀の城のリリース準備ガイド。配信日と対応機種の情報。" }
+  },
+  "event": {
+    "source": "silver-palace-detective-ensemble.jpg",
+    "index": "06 / PRE-LAUNCH EVENT",
+    "en": { "lines": ["Mystery", "Unveiled"], "subtitle": "Draw deadline, claiming & reward planning", "alt": "Mystery Unveiled event guide cover with Silver Palace ensemble artwork and reward planning topics." },
+    "ja": { "lines": ["難事件発生", "イベントガイド"], "subtitle": "抽選の終了・受け取り・報酬の準備", "alt": "白銀の城の群像イラストを添えた「難事件発生」事前イベントガイドの表紙。期限と報酬の準備。" }
+  }
+}

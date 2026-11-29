@@ -10,6 +10,8 @@ async function filesIn(directory) {
 const files = await filesIn('dist');
 const htmlFiles = files.filter((file) => extname(file) === '.html');
 const site = 'https://silverpalaceguide.com';
+const socialRoutes = JSON.parse(await readFile('src/data/social-routes.json', 'utf8'));
+const socialImages = JSON.parse(await readFile('src/data/social-images.json', 'utf8'));
 const failures = [];
 const isPreview = process.env.PREVIEW_NOINDEX === '1' || (process.env.CF_PAGES === '1' && process.env.CF_PAGES_BRANCH !== 'main');
 const draftRoutes = [];
@@ -45,7 +47,11 @@ for (const file of htmlFiles) {
     const locale = file.split('/')[1];
     assert.ok(html.includes(`<html lang="${locale}">`), `${file}: wrong language`);
     assert.ok(html.includes(`rel="canonical" href="${site}${route}"`), `${file}: wrong canonical`);
-    assert.ok(html.includes(`property="og:image" content="${site}/images/social/default-${locale}.jpg"`), `${file}: missing localized OG image`);
+    const suffix = route.replace(/^\/(en|ja)\//, '').replace(/\/$/, '');
+    const shareKey = socialRoutes[suffix] ?? 'default';
+    const shareUrl = `${site}/images/social/${shareKey}-${locale}.jpg`;
+    assert.ok(html.includes(`property="og:image" content="${shareUrl}"`), `${file}: missing topical localized OG image`);
+    assert.ok(html.includes(`name="twitter:image" content="${shareUrl}"`), `${file}: Twitter and OG images must agree`);
     assert.ok(html.includes('name="twitter:card" content="summary_large_image"'), `${file}: missing Twitter large-image card`);
   }
   if (/working draft|This draft must never|PRIVATE_(?:HINT|CLUE|ANSWER)_SENTINEL|fixture-case|fixture-route|fixture-character/.test(html)) failures.push(`${route}: draft leaked`);
@@ -132,15 +138,18 @@ for (const file of files.filter((file) => /\.(?:js|json)$/.test(file) && !file.i
   assert.ok(!/PRIVATE_(?:HINT|CLUE|ANSWER)_SENTINEL|fixture-(?:case|route|character|material)/.test(source), `${file}: private data bundled`);
 }
 for (const locale of ['en', 'ja']) {
-  const bytes = await readFile(`dist/images/social/default-${locale}.jpg`);
-  assert.equal(bytes.readUInt16BE(0), 0xffd8, 'Social image must be JPEG');
-  let found = false;
-  for (let offset = 2; offset < bytes.length;) {
-    const marker = bytes[offset + 1];
-    if ([0xc0, 0xc1, 0xc2].includes(marker)) { assert.equal(bytes.readUInt16BE(offset + 5), 630); assert.equal(bytes.readUInt16BE(offset + 7), 1200); found = true; break; }
-    offset += 2 + bytes.readUInt16BE(offset + 2);
+  for (const key of ['default', ...Object.keys(socialImages)]) {
+    const bytes = await readFile(`dist/images/social/${key}-${locale}.jpg`);
+    assert.ok(bytes.length < 200_000, `${key}-${locale}: share image exceeds 200 KB`);
+    assert.equal(bytes.readUInt16BE(0), 0xffd8, 'Social image must be JPEG');
+    let found = false;
+    for (let offset = 2; offset < bytes.length;) {
+      const marker = bytes[offset + 1];
+      if ([0xc0, 0xc1, 0xc2].includes(marker)) { assert.equal(bytes.readUInt16BE(offset + 5), 630); assert.equal(bytes.readUInt16BE(offset + 7), 1200); found = true; break; }
+      offset += 2 + bytes.readUInt16BE(offset + 2);
+    }
+    assert.ok(found, 'Social image dimensions not found');
   }
-  assert.ok(found, 'Social image dimensions not found');
 }
 assert.equal(failures.length, 0, failures.join('\n'));
 console.log(`Verified ${htmlFiles.length} HTML pages: CSP-compatible scripts, internal assets/links, language, canonical, draft exclusion, sitemap and terminology sources.`);

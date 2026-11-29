@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f5f2eb"/>
+<rect x="550" width="650" height="630" fill="#193c35"/>
+<text x="42" y="58" font-family="Arial,sans-serif" font-size="16" letter-spacing="1.4" fill="#986b43">SILVERPALACEGUIDE.COM</text>
+<path d="M42 80H508" stroke="#d8d8cc"/>
+<text x="42" y="146" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.1" fill="#986b43">06 / PRE-LAUNCH EVENT</text>
+<text x="38" y="258" font-family="Georgia,serif" font-size="70" font-weight="600" fill="#193c35">Mystery</text>
+<text x="38" y="343" font-family="Georgia,serif" font-size="70" font-weight="600" fill="#193c35">Unveiled</text>
+<path d="M42 387H112" stroke="#986b43" stroke-width="3"/>
+<text x="42" y="434" font-family="Arial,Hiragino Sans,sans-serif" font-size="20" fill="#24372f">Draw deadline, claiming &amp; reward planning</text>
+<rect x="565" y="85" width="620" height="414" fill="#102a27"/>
+<image x="565" y="124" width="620" height="336" href="../../src/assets/game/silver-palace-detective-ensemble.jpg"/>
+<text x="578" y="535" font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#c7b388">SILVER PALACE / FIELD ARCHIVE</text>
+<text x="42" y="555" font-family="Arial,Hiragino Sans,sans-serif" font-size="14" fill="#667169">INDEPENDENT GUIDE · GAME ART © ITS RIGHTSHOLDERS</text>
+<path d="M42 579H508" stroke="#d8d8cc"/>
+</svg>

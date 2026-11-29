@@ -1,0 +1,44 @@
+[
+  {
+    "attachment": "codex-clipboard-64c4b776-c370-4666-ae8e-25f3ab158908.png",
+    "sourceUrl": null,
+    "license": null,
+    "provenance": "Supplied by site owner in the image request on 2026-11-29; original URL and license not provided.",
+    "inputSha256": "8e8aa62464d4201c53f23ea7d47dc13014851ebb6edb7d9ffb9eb8f9285a895f",
+    "file": "src/assets/game/silver-palace-detective-ensemble.jpg",
+    "sha256": "562f5ac06e31a9bcfe1dba0d9943f993c8eca8349a4dbb4493c5d2cd3b67612b",
+    "width": 1920,
+    "height": 1042,
+    "bytes": 398942,
+    "processing": "PNG to JPEG, quality 90; no crop, upscale or retouch; embedded metadata omitted; on-art credits retained.",
+    "scope": "Contextual illustration, not verified gameplay evidence."
+  },
+  {
+    "attachment": "codex-clipboard-c5069d0d-2182-4eec-9b56-b747ba1e4ead.png",
+    "sourceUrl": null,
+    "license": null,
+    "provenance": "Supplied by site owner in the image request on 2026-11-29; original URL and license not provided.",
+    "inputSha256": "b9bf8a2dda4c0c7bf8f4e75159ee1355eb5e7ca12a0dff3058b9bad6cdbe0a52",
+    "file": "src/assets/game/cynthia-ii-moonlit-court.jpg",
+    "sha256": "2ab76a8571eb87a8d7e2b08c3cb1325dca73b594a17315226f1184f604904d73",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 429486,
+    "processing": "PNG to JPEG, quality 90; no crop, upscale or retouch; embedded metadata omitted; on-art credits retained.",
+    "scope": "Contextual illustration, not verified gameplay evidence."
+  },
+  {
+    "attachment": "codex-clipboard-f9eec79a-e899-43e2-9436-e1c28a79ef3a.png",
+    "sourceUrl": null,
+    "license": null,
+    "provenance": "Supplied by site owner in the image request on 2026-11-29; original URL and license not provided.",
+    "inputSha256": "4dd28339ccac5f2a6002c27f4aaa3a4c34a4e9cb11e13140c044ce5b4955db28",
+    "file": "src/assets/game/silvernia-skyline.jpg",
+    "sha256": "6a0b622d7d4c32ad42a096edc640855dcd23078913c4f20f007b48ca4654d088",
+    "width": 739,
+    "height": 415,
+    "bytes": 45962,
+    "processing": "PNG to JPEG, quality 90; no crop, upscale or retouch; embedded metadata omitted; on-art credits retained.",
+    "scope": "Contextual illustration, not verified gameplay evidence."
+  }
+]

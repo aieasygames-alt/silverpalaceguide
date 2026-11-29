@@ -1,0 +1,16 @@
+{
+  "": "overview",
+  "guides": "overview",
+  "guides/game-overview": "overview",
+  "guides/beginner-guide": "overview",
+  "characters": "characters",
+  "tools/character-compare": "characters",
+  "exploration": "exploration",
+  "guides/morgue-street": "exploration",
+  "guides/combat-basics": "combat",
+  "guides/launch-preparation": "launch",
+  "guides/platforms-downloads": "launch",
+  "guides/development-updates": "launch",
+  "guides/mystery-unveiled": "event",
+  "tools/event-rewards": "event"
+}
