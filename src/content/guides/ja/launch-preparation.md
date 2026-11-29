@@ -8,12 +8,32 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: リリース前の公式発表
-updatedAt: '2026-11-23'
-revision: 4
-sourceRevision: 3
+updatedAt: '2026-11-29'
+revision: 5
+sourceRevision: 4
 sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web]
 order: 1
 ---
+## リリース情報：日付があるもの・確認が必要なもの
+
+**2026年11月29日**に[10月31日のリリース発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)と[公式イベントルール](https://silverpalace.elementagames.com/special/overture/)を再確認しました。公式サイトは事前登録を案内しています。以下は、この資料で確認できる範囲です。
+
+| 項目 | 発表済みの内容・次の確認先 |
+| --- | --- |
+| リリース日 | <strong>2026年12月14日（UTC+8）</strong>を発表。引用した発表にサーバー開始時刻の記載はなし |
+| 事前ダウンロード | この発表には全日程の記載なし。利用地域の最新ストアで確認 |
+| PC・Steam | 公式PCサイトとEpic Games Storeへの案内あり。Steam配信は当ガイドで未確認。[PCリンクとSteamの説明](../platforms-downloads/#白銀の城はsteamで配信される) |
+| 地域・動作環境 | 対応機種は発表済み。地域別の提供、正式版の構成・容量は該当ストアの最新情報で確認 |
+| クロスセーブ・クロスプレイ | アカウント、進捗、購入内容の引き継ぎ条件の全容は、この発表では確認できず |
+
+### 3つの日程を分けて確認
+
+1. **抽選終了：12月14日00:59 JST**（12月13日23:59 UTC+8）。抽選アイテムはこの期限までに使用します。
+2. **発表されたリリース日：12月14日（UTC+8）**。引用した発表に開始時刻がないため、午前0時開始とは判断できません。受け取りは正式サービス開始後です。
+3. **報酬受け取り終了：12月29日11:00 JST**（同日10:00 UTC+8）。公式イベントへ戻り、一度だけの手動受け取りを完了します。
+
+条件は[イベントガイド](../mystery-unveiled/)、ストア選びと端末の確認は[対応機種ガイド](../platforms-downloads/)をご覧ください。
+
 <div class="guide-section-anchor" id="日付と詳細を確認しましょう"></div>
 
 ## 白銀の城のリリース日はいつ？

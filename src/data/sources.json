@@ -5,7 +5,7 @@
     "url": "https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026",
     "publisher": "Elementa via Games Press",
     "publishedAt": "2026-10-31",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-press-release",
     "facts": [
       "Global launch announced for 14 December 2026 (UTC+8); no opening hour specified.",
@@ -21,7 +21,7 @@
     "title": "Silver Palace — official global website",
     "url": "https://silverpalace.elementagames.com/en-us/",
     "publisher": "Elementa",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-website",
     "facts": [
       "Official global information and regional links."
@@ -89,7 +89,7 @@
     "title": "Mystery Unveiled — official event rules (EN)",
     "url": "https://silverpalace.elementagames.com/special/overture/",
     "publisher": "Elementa",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-website",
     "facts": [
       "Current public event Rules dialog, English selected. Draw period, task and currency limits, ten in-game pool entries, selection of at most six drawn entries, manual one-time claim and deadline."
@@ -102,7 +102,7 @@
     "title": "難事件発生 — 公式イベントルール（日本語）",
     "url": "https://silverpalace.elementagames.com/special/overture/",
     "publisher": "Elementa",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-website",
     "facts": [
       "Current public event rules with Japanese selected. Official Japanese event, pool, currency and reward names match the English rules."
@@ -115,7 +115,7 @@
     "title": "The Science of All Things — Combat Edition (EN)",
     "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=93",
     "publisher": "Elementa",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-website",
     "facts": [
       "Beta-period explanations of parries, executions, synchronised combat, weakened states, resonance and Casual Mode."
@@ -129,7 +129,7 @@
     "title": "『万物の研究』戦闘編（日本語）",
     "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=94",
     "publisher": "Elementa",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-11-29",
     "kind": "official-website",
     "facts": [
       "Japanese counterpart of the official combat article and localized mechanism names."
@@ -224,5 +224,18 @@
     ],
     "limitations": "Historical development intentions. No implementation date, complete equipment rules, device requirements, mount unlock or numerical performance evidence established.",
     "assets": "Factual reference and independently written summaries. No article images or prose reproduced."
+  },
+  {
+    "id": "official-detective-en-20261129",
+    "title": "Silver Palace — Detective introduction (EN, 29 November check)",
+    "url": "https://silverpalace.elementagames.com/en-us/roles",
+    "publisher": "Elementa",
+    "checkedAt": "2026-11-29",
+    "kind": "official-website",
+    "facts": [
+      "Detective, The Raven’s Claws: protagonist returns to Silvernia after three years and investigates the death of a loved one. Observation and analysis are emphasized."
+    ],
+    "limitations": "Only the initially displayed English Detective profile re-read in this check. Does not establish skills, identity selection rules or a separate personal name.",
+    "assets": "Factual reference; independently summarized."
   }
 ]

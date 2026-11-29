@@ -8,15 +8,21 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'リリース前の入門案内。7月テスト時の仕組みは個別に明記'
-updatedAt: '2026-11-25'
-revision: 3
-sourceRevision: 4
-sourceIds: [elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+updatedAt: '2026-11-29'
+revision: 4
+sourceRevision: 5
+sourceIds: [official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
 order: 0
 ---
 **白銀の城**をこれから始める方へ。今知りたいことから、必要な資料を選んで読めるようにまとめました。以下の順番は当サイトの提案です。公式発表と対象時期を明記したテスト紹介に基づく案内であり、序盤を実際にプレイして検証した攻略手順ではありません。
 
 世界観やゲーム全体の構成を先に知りたい方は、[白銀の城のゲーム紹介](../game-overview/)へどうぞ。探偵の物語と、都市探索・捜査・戦闘のつながりを整理しています。
+
+## 今プレイできる？ テストには参加できる？
+
+**2026年11月29日時点の確認：** [公式ホームページ](https://silverpalace.elementagames.com/en-us/home)は事前登録を案内し、[事前イベント](../mystery-unveiled/)は発表された抽選期間内です。登録やWeb報酬の抽選だけで、ゲームへの参加権が得られるわけではありません。
+
+引用した発表ではリリースは**2026年12月14日（UTC+8）**、開始時刻の記載はありません。当ガイドでは現在募集中のテスト参加枠を確認できていません。7月のテスト記事は当時の紹介です。新たなテストへの参加可否は、最新の公式募集告知・条件・日程で確認してください。ダウンロード前に[リリース状況](../launch-preparation/)と[公式ストア案内](../platforms-downloads/)をご覧ください。
 
 ## 最初に確認したい5つのこと
 

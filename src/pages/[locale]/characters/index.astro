@@ -17,7 +17,7 @@ const detective = characterProfiles.find((profile) => profile.id === 'detective'
 ---
 <Base locale={locale} title={en ? 'Characters & official profiles' : 'キャラクター・公式紹介まとめ'} description={en ? 'Meet the Silver Palace cast: official English and Japanese names, character backgrounds, equipment and combat details, with sources.' : '白銀の城のキャラクターを公式発表から紹介。英日公式名、人物像、装備、確認できる戦闘情報を出典とともに整理。'} section="characters">
   <div class="shell" data-pagefind-body>
-    <PageHeading locale={locale} eyebrow={en ? 'THE CHARACTER ARCHIVE' : 'キャラクター資料室'} title={en ? 'Faces behind the stories.' : '物語をつなぐ、人々。'} description={en ? 'Meet the people of Silvernia through their official introductions. English and Japanese names sit together, so a familiar face is easier to find.' : '公式のキャラクター紹介から、シルバニアの人々を知る。英語名と日本語名を併記し、気になる人物を探しやすくしました。'}/>
+    <PageHeading locale={locale} eyebrow={en ? 'THE CHARACTER ARCHIVE' : 'キャラクター資料室'} title={en ? 'Silver Palace characters & names' : '白銀の城のキャラクター・名前一覧'} description={en ? 'Meet the people of Silvernia through their official introductions. English and Japanese names sit together, so a familiar face is easier to find.' : '公式のキャラクター紹介から、シルバニアの人々を知る。英語名と日本語名を併記し、気になる人物を探しやすくしました。'}/>
     <div class="roster-brief">
       <div><span class="eyebrow">{en ? 'OFFICIAL INTRODUCTIONS' : '公式紹介をもとに作成'}</span><p>{en ? '20 character dossiers · 21 displayed identities, including both Detective introductions. This directory is not a confirmed playable launch roster.' : '20件の人物資料・主役の2つの姿を含む21の紹介。正式版でプレイ可能なキャラクター一覧を示すものではありません。'}</p></div>
       <div><span class="pill">{en ? 'CHECKED 22 NOV 2026' : '確認日 2026年11月22日'}</span><a class="text-link" href={path(locale, 'tools/character-compare')}>{en ? 'Compare official profiles' : '公式資料を比較する'}<Icon name="arrow" size={16}/></a></div>
@@ -38,6 +38,11 @@ const detective = characterProfiles.find((profile) => profile.id === 'detective'
         <p class="tiny">{en ? 'These are official epithets. The shared biography and two portraits do not establish different skills or two separate playable roster slots.' : 'これらは公式の称号です。共通の背景紹介と2つの姿だけでは、性能の違いや、別々のプレイ可能枠であることまでは判断できません。'}</p>
       </div>
     </section>
+    <nav class="character-name-index" aria-labelledby="character-name-index-title">
+      <h2 id="character-name-index-title">{en ? 'Jump to a character' : '名前から人物資料へ'}</h2>
+      <p class="tiny">{en ? 'Names include the official occupation or introduction label where supplied, such as Maid or Chief Inspector. The epithet is labeled separately on each card. Lorin also has a full dossier; the other links open directory profiles.' : '公式名に併記された職業・紹介上の肩書き（メイド、警視長など）も表示しています。称号は各カードで区別しています。ローレンには詳細資料があり、ほかのリンクは一覧内の紹介へ移動します。'}</p>
+      <ul>{characterProfiles.map(profile => <li><a href={`#${profile.id}`}>{profile.name[locale]}<span lang={other}>{profile.name[other]}</span></a></li>)}</ul>
+    </nav>
     <section aria-label={en ? 'Find a character' : 'キャラクターを探す'} class="roster-search" data-pagefind-ignore>
       <label class="field-label" for="character-search">{en ? 'Find by English or Japanese name' : '英語名・日本語名で探す'}</label>
       <input class="field" id="character-search" type="search" placeholder={en ? 'Alf, フウ, Argos…' : 'フウ、Alf、アーガス…'} autocomplete="off" aria-describedby="roster-count"/>
@@ -49,7 +54,7 @@ const detective = characterProfiles.find((profile) => profile.id === 'detective'
         <span class="eyebrow">{profile.coverage === 'profile' ? (en ? 'OFFICIAL PROFILE' : '公式プロフィール') : (en ? 'BRIEF INTRODUCTION' : '短い公式紹介')}</span>
         <h2><a href={characterHref(locale, profile.id)}>{profile.name[locale]}</a></h2>
         <p class="alternate-name" lang={other}>{profile.name[other]}</p>
-        <p class="character-title">{profile.titles[locale].join(' / ')}</p>
+        <p class="character-title"><strong>{en ? 'Official epithet: ' : '公式の称号：'}</strong>{profile.titles[locale].join(' / ')}</p>
         <p>{profile.summary[locale]}</p>
         <details><summary>{en ? 'Equipment & combat notes' : '装備・戦闘情報を見る'}</summary><ProfileFacts profile={profile} locale={locale}/></details>
         {characterDetails.some(detail => detail.id === profile.id) && <p class="character-detail-link"><a class="text-link" href={characterHref(locale, profile.id)}>{en ? 'Read the full background & equipment dossier →' : '人物像と装備の詳しい資料を読む →'}</a></p>}
@@ -75,5 +80,14 @@ const detective = characterProfiles.find((profile) => profile.id === 'detective'
     }
     if (count) count.textContent = count.dataset.locale === 'en' ? `${visible} of ${cards.length} dossiers` : `${cards.length}件中${visible}件を表示`;
     document.querySelector<HTMLElement>('#roster-empty')!.hidden = visible > 0;
+  });
+  // Name-index links must still reveal a profile after a previous filter hid it.
+  document.querySelectorAll<HTMLAnchorElement>('.character-name-index a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (input?.value) {
+        input.value = '';
+        input.dispatchEvent(new Event('input'));
+      }
+    });
   });
 </script>

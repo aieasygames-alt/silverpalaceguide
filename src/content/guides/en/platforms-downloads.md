@@ -8,12 +8,30 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: Pre-launch announcement
-updatedAt: '2026-11-23'
-revision: 2
-sourceRevision: 2
+updatedAt: '2026-11-29'
+revision: 3
+sourceRevision: 3
 sourceIds: [elementa-launch-20261031, official-global]
 order: 2
 ---
+**PC answer first:** the cited launch announcement directs PC players to the [official website](https://silverpalace.elementagames.com/en-us/) and [Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb). **A Steam release has not been verified for this guide.** See the [Steam explanation](#is-silver-palace-on-steam) below.
+
+## Store and device status
+
+Source: [Elementa’s 31 October announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026), rechecked **29 November 2026**. The links below are announcement destinations; account-specific store access has not been tested.
+
+| Question | What to check before installing |
+| --- | --- |
+| Platforms | PC, PS5, iOS and Android are announced |
+| Can I install now? | Check the button on your region’s listing: registration, preload and install are different states |
+| Preload / download size | Complete schedule and final size not supplied by the cited announcement |
+| Steam | Unverified here; use the official PC destinations above for announced options |
+| Region | PS link below is US; mobile and other listings may vary with account/store region |
+| System requirements | Read the current listing’s OS, hardware, storage and device compatibility; this guide has no verified full launch specification |
+| Cross-save / cross-play | Confirm official account, region, progress and purchase-transfer rules separately |
+
+For the announced date and the difference between game opening and event deadlines, read [launch preparation](../launch-preparation/).
+
 <div class="guide-section-anchor" id="start-with-the-official-listing"></div>
 
 ## Where can I download Silver Palace?

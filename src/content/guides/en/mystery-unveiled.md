@@ -2,18 +2,29 @@
 translationId: mystery-unveiled
 locale: en
 slug: mystery-unveiled
-title: 'Silver Palace Mystery Unveiled: rewards & claim deadlines'
+title: 'Mystery Unveiled: rewards & claim guide'
 summary: 'Check the separate draw and claim deadlines, count duplicate reward entries and prepare the one-time claim of up to six drawn entries on the official event site.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official pre-launch event / checked 22 November 2026'
-updatedAt: '2026-11-25'
-revision: 3
-sourceRevision: 3
+gameVersion: 'Official pre-launch event / checked 29 November 2026'
+updatedAt: '2026-11-29'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-overture-en, official-overture-ja]
 order: 0
 ---
+**At a glance · rules rechecked 29 November 2026**
+
+| Step | Published timing or limit |
+| --- | --- |
+| Current stage on 29 November | Pre-launch draws; in-game claiming opens after launch |
+| Finish draws | **13 December 2026, 23:59 (UTC+8)** |
+| Finish the manual claim | **29 December 2026, 10:00 (UTC+8)**; exact opening hour not specified |
+| Final confirmation | **Once only, up to six drawn entries**; items and recipient cannot be changed afterward |
+
+Already drew items but cannot claim? Check the [claim steps](#how-do-i-claim-my-mystery-unveiled-rewards): you need a game character and the post-launch claim window. Drawing alone does not deliver rewards. [Open the official event](https://silverpalace.elementagames.com/special/overture/) or [plan your six entries](../../tools/event-rewards/).
+
 <div class="guide-section-anchor" id="keep-the-two-deadlines-separate"></div>
 
 ## When do Mystery Unveiled draws and reward claims end?
@@ -41,12 +52,18 @@ The overall currency caps still apply even when tasks remain available. Existing
 
 Each Clue Archives draw costs one Mind Lens and removes one pool entry. There are ten entries in total:
 
-- The Curiosity Mystery, described as a **4-star Motive**: ×1, one entry.
-- Simulation Shot: ×1, one entry.
-- The Science of All Things: Volume I: ×10, two separate entries.
-- Paper Bookmark of Conspiracy: ×10, two separate entries.
-- Hero's Instinct: ×10, two separate entries.
-- Ounce: ×20,000, two separate entries.
+<table class="reward-reference">
+<caption>Six reward types in the ten-entry pool. Slot counts assume all copies are drawn and selected.</caption>
+<thead><tr><th scope="col">Reward · English / 日本語</th><th scope="col">Per entry</th><th scope="col">Copies / claim slots</th><th scope="col">Confirmed use or type</th></tr></thead>
+<tbody>
+<tr><td data-label="Reward · English / 日本語">The Curiosity Mystery / 探求者の謎</td><td data-label="Per entry">×1</td><td data-label="Copies / claim slots">1 copy / 1 slot</td><td data-label="Confirmed use or type">4-star Motive; equipment rules unverified</td></tr>
+<tr><td data-label="Reward · English / 日本語">Simulation Shot / 推理弾</td><td data-label="Per entry">×1</td><td data-label="Copies / claim slots">1 copy / 1 slot</td><td data-label="Confirmed use or type">Use not explained in the event rules</td></tr>
+<tr><td data-label="Reward · English / 日本語">The Science of All Things: Volume I / 『万物の研究』入門</td><td data-label="Per entry">×10</td><td data-label="Copies / claim slots">2 copies / 2 slots</td><td data-label="Confirmed use or type">Use not explained in the event rules</td></tr>
+<tr><td data-label="Reward · English / 日本語">Paper Bookmark of Conspiracy / 策謀の紙しおり</td><td data-label="Per entry">×10</td><td data-label="Copies / claim slots">2 copies / 2 slots</td><td data-label="Confirmed use or type">Use not explained in the event rules</td></tr>
+<tr><td data-label="Reward · English / 日本語">Hero’s Instinct / 英雄の本能</td><td data-label="Per entry">×10</td><td data-label="Copies / claim slots">2 copies / 2 slots</td><td data-label="Confirmed use or type">Use not explained in the event rules</td></tr>
+<tr><td data-label="Reward · English / 日本語">Ounce / オンス</td><td data-label="Per entry">×20,000</td><td data-label="Copies / claim slots">2 copies / 2 slots</td><td data-label="Confirmed use or type">Use not explained in the event rules</td></tr>
+</tbody>
+</table>
 
 Ten draws collect all ten entries. An item can appear under the same name twice because those are distinct entries. Selecting both Ounce entries, for example, uses two claim slots and totals 40,000 Ounces.
 
@@ -57,6 +74,14 @@ These quantities describe this event. They are separate from the global pre-regi
 **Paper Bookmark of Conspiracy** is one of the in-game item rewards in Mystery Unveiled's Clue Archives pool. Its official Japanese name is **策謀の紙しおり**. The pool contains **two separate entries of ×10**: drawing and selecting both gives **20 bookmarks** and uses **two of the six claim slots**.
 
 The event rules establish the name, quantity and selection limit. They do not explain its complete in-game use or how many an upgrade requires. Check the item's current in-game description before using its quantity to plan an upgrade. The **4-star Motive** label in this pool belongs to **The Curiosity Mystery**, not the bookmark or a character reward.
+
+<div class="guide-section-anchor" id="heros-instinct"></div>
+
+## What is Hero’s Instinct?
+
+**Hero’s Instinct (英雄の本能)** is a Clue Archives reward with **two separate ×10 entries**. If you draw and select both, the total is **20**, using **two of the six claim slots**. One drawn copy provides 10 and uses one slot.
+
+The checked event rules do not explain its in-game use, upgrade costs or exchange value. The name alone does not establish an experience item, skill effect or recommended priority. Check the current in-game item description before comparing it with other rewards.
 
 <div class="guide-section-anchor" id="prepare-up-to-six-entries-to-claim"></div>
 
@@ -115,4 +140,4 @@ Core Evidence uses Evidence Keys and does not guarantee a win. Each account can 
 
 ## Find the official rules
 
-Open the [official event](https://silverpalace.elementagames.com/special/overture/), select **English** in its language menu and choose **Rules**. The same URL serves several languages. This guide independently summarizes the public rules checked on 22 November 2026; official changes take precedence.
+Open the [official event](https://silverpalace.elementagames.com/special/overture/), select **English** in its language menu and choose **Rules**. The same URL serves several languages. This guide independently summarizes the public rules checked on 29 November 2026; official changes take precedence.

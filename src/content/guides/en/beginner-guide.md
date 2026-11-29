@@ -8,15 +8,21 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Pre-launch orientation; July beta mechanics labeled separately'
-updatedAt: '2026-11-25'
-revision: 4
-sourceRevision: 4
-sourceIds: [elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+updatedAt: '2026-11-29'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
 order: 0
 ---
 New to **Silver Palace**? Start with the question you need answered now, then follow the relevant reference. The order below is our editorial suggestion. It is based on official announcements and labeled beta previews, rather than a tested opening-hour walkthrough.
 
 If you want to understand the setting and the game’s overall structure first, read [what Silver Palace is about](../game-overview/): it connects the Detective’s story, city exploration, investigations and combat.
+
+## Can I play or join a beta now?
+
+**Status checked 29 November 2026:** the [official homepage](https://silverpalace.elementagames.com/en-us/home) presents pre-registration, and the [web event](../mystery-unveiled/) is within its published draw period. Registering or drawing web rewards does not itself grant access to the game.
+
+The cited release announcement schedules launch for **14 December 2026 (UTC+8)** without an opening hour. This guide has not verified a currently open beta enrollment. July test articles describe that earlier test; use a current official recruitment notice, eligibility rules and dates to establish any new test access. See [launch status](../launch-preparation/) and [official store options](../platforms-downloads/) before downloading.
 
 ## Quick start: five things to check first
 

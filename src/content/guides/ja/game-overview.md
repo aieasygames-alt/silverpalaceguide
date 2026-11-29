@@ -7,20 +7,30 @@ summary: 'シルバニアに帰還する探偵、都市を変えたシルバー�
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'リリース前の公式紹介と2026年7月のテスト資料 / 出典確認日11月22日'
-updatedAt: '2026-11-24'
-revision: 1
-sourceRevision: 1
-sourceIds: [elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
+gameVersion: 'リリース前の公式紹介と2026年7月のテスト資料'
+updatedAt: '2026-11-29'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
 **『白銀の城』（Silver Palace）は、Elementaのオープンワールド探偵アクションRPGです。** ヴィクトリア朝風の都市を舞台に、事件の捜査、街の探索、キャラクター交代を伴うリアルタイム戦闘が組み合わされています。主人公はシルバニアに戻ってきた探偵。仲間とともに街の秘密を追います。
 
 この記事では、発表された各要素のつながりを紹介します。物語の導入と世界観の範囲にとどめ、事件の解答や後の結末には触れません。具体的な準備や読む順番は、[初心者ガイド](../beginner-guide/)をご覧ください。
 
+| 白銀の城はどんなゲーム？ | 公式資料にある導入 |
+| --- | --- |
+| ジャンル | リアルタイム戦闘を備えたオープンワールド探偵アクションRPG |
+| 主人公 | 3年ぶりに帰還し、近しい人物の死を調べる**探偵**。[名前と2つの姿](../../characters/#main-character) |
+| 舞台 | 資源シルバーリキッドと勢力の対立が描かれる、ヴィクトリア朝風の工業都市**シルバニア** |
+| 捜査 | 事件と手がかり。7月のテスト紹介では分岐する「奇事件の再演」を個別に説明 |
+| 探索・戦闘 | 都市探索とキャラクター交代。7月の個別メカニクスはテスト時点の説明。[戦闘資料](../combat-basics/) |
+
+出典は[Elementaのリリース発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)、[探偵の公式紹介](https://silverpalace.elementagames.com/ja-jp/roles)、以下で扱う日付付きのテスト資料です。リリース発表と英語版の主人公紹介は2026年11月29日に再確認しました。
+
 ## 舞台となるシルバニアとシルバーリキッド
 
-シルバニアの産業発展を支えるのは、**シルバーリキッド（Silverium）**です。公式リリース発表では、この資源を巡る勢力間の争いと、繁栄の裏にある陰謀が語られています。近代産業と隠れた対立が共存する都市そのものが、捜査の背景となっています。
+シルバニアの産業発展を支えるのは、<strong>シルバーリキッド（Silverium）</strong>です。公式リリース発表では、この資源を巡る勢力間の争いと、繁栄の裏にある陰謀が語られています。近代産業と隠れた対立が共存する都市そのものが、捜査の背景となっています。
 
 探偵の公式紹介では、帰還には個人的な理由もあります。3年間街を離れていた主人公は、近しい人物の死を調べるために戻ってきました。未熟な治安体制や不透明な貴族政治も導入で描かれます。これらは物語の前提で、謎の解答ではありません。
 
@@ -52,7 +62,7 @@ order: 0.5
 
 公式の人物紹介には、警察官、バーテンダー、医者など、街の組織や職業につながる人々が登場します。一部の紹介では、仕事と装備の関係も描かれています。ただし、職業がそのまま戦闘クラスを意味するわけではありません。
 
-例えば**ローレン**は、新しい警察組織の課題に悩み、探偵に協力を求める警視長です。電撃グローブは致命傷を避けるため出力を抑えて使います。[ローレンの人物資料](../../characters/lorin/)では、その背景と英語名**Lorin (Chief Inspector)**との対応を詳しく整理しています。
+例えば**ローレン**は、新しい警察組織の課題に悩み、探偵に協力を求める警視長です。電撃グローブは致命傷を避けるため出力を抑えて使います。[ローレンの人物資料](../../characters/lorin/)では、その背景と英語名<strong>Lorin (Chief Inspector)</strong>との対応を詳しく整理しています。
 
 [人物一覧](../../characters/)には、**21の紹介をまとめた20件の資料**を掲載。[比較ツール](../../tools/character-compare/)では公式紹介を最大3件まで並べられます。これは人物紹介の資料集であり、正式版でプレイ可能なキャラクター一覧ではありません。
 

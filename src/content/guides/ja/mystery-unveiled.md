@@ -7,13 +7,24 @@ summary: '抽選終了と受け取り期限の違い、同名報酬の枠数、�
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '公式事前イベント / 2026年11月22日確認'
-updatedAt: '2026-11-25'
-revision: 3
-sourceRevision: 3
+gameVersion: '公式事前イベント / 2026年11月29日確認'
+updatedAt: '2026-11-29'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-overture-en, official-overture-ja]
 order: 0
 ---
+**要点：2026年11月29日に英日公式ルールを再確認**
+
+| 手続き | 日本時間（JST）での期限・条件 |
+| --- | --- |
+| 11月29日時点 | 正式サービス前の抽選期間。ゲームアイテムの受け取りは正式サービス開始後 |
+| 抽選を終える | **2026年12月14日00:59 JST**（公式表記：12月13日23:59 UTC+8） |
+| 手動で受け取る | **2026年12月29日11:00 JST**（公式表記：同日10:00 UTC+8）。開始時刻の記載はなし |
+| 最終確定 | **獲得済みから最大6点、1回限り**。確定後は内容と配布先を変更できません |
+
+抽選済みでも受け取れない場合は、[受け取り手順](#受け取れるのは最大6点)で、ゲーム内キャラクターの作成と正式サービス開始後の開放を確認してください。抽選だけでは自動配布されません。[公式イベントへ](https://silverpalace.elementagames.com/special/overture/)／[6点の候補を計画する](../../tools/event-rewards/)。
+
 <div class="guide-section-anchor" id="抽選終了と受け取り期限を分けて確認"></div>
 
 ## 「難事件発生」の抽選と報酬受け取りはいつまで？
@@ -41,12 +52,18 @@ order: 0
 
 1回の抽選にマインドレンズを1個使い、抽選枠から1点を獲得します。全10点の内訳は次のとおりです。
 
-- **探求者の謎（★4モーティヴ）**×1：1点。
-- 推理弾×1：1点。
-- 『万物の研究』入門×10：2点。
-- 策謀の紙しおり×10：2点。
-- 英雄の本能×10：2点。
-- オンス×20,000：2点。
+<table class="reward-reference">
+<caption>全10点に含まれる6種類の報酬。枠数は全点を獲得して選択した場合です。</caption>
+<thead><tr><th scope="col">報酬名：日本語 / English</th><th scope="col">1点の数量</th><th scope="col">点数・受け取り枠数</th><th scope="col">確認できる種類・用途</th></tr></thead>
+<tbody>
+<tr><td data-label="報酬名：日本語 / English">探求者の謎 / The Curiosity Mystery</td><td data-label="1点の数量">×1</td><td data-label="点数・受け取り枠数">1点・1枠</td><td data-label="確認できる種類・用途">★4モーティヴ。装備仕様は未確認</td></tr>
+<tr><td data-label="報酬名：日本語 / English">推理弾 / Simulation Shot</td><td data-label="1点の数量">×1</td><td data-label="点数・受け取り枠数">1点・1枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">『万物の研究』入門 / The Science of All Things: Volume I</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">策謀の紙しおり / Paper Bookmark of Conspiracy</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">英雄の本能 / Hero’s Instinct</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">オンス / Ounce</td><td data-label="1点の数量">×20,000</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+</tbody>
+</table>
 
 10回の抽選ですべての枠を獲得できます。同じ名前でも2点設定のものは別枠です。たとえばオンスの2枠を選ぶと、受け取り候補を2点分使い、合計40,000オンスになります。
 
@@ -54,9 +71,17 @@ order: 0
 
 ## 「策謀の紙しおり」はどの報酬？
 
-**策謀の紙しおり**は、「難事件発生」の「手がかり」で抽選できるゲームアイテムです。公式英語名は**Paper Bookmark of Conspiracy**。抽選枠には**×10が別々に2点**あり、両方を獲得して選ぶと**合計20個**、受け取り上限6点のうち**2点分**を使います。
+**策謀の紙しおり**は、「難事件発生」の「手がかり」で抽選できるゲームアイテムです。公式英語名は**Paper Bookmark of Conspiracy**。抽選枠には<strong>×10が別々に2点</strong>あり、両方を獲得して選ぶと<strong>合計20個</strong>、受け取り上限6点のうち**2点分**を使います。
 
-イベントルールで確認できるのは、名称、数量、選択上限です。ゲーム内での詳しい用途や、育成1回に必要な数までは記載されていません。育成計画に使う前に、その時点のゲーム内説明を確認してください。この抽選枠で**★4モーティヴ**と紹介されているのは**探求者の謎**です。紙しおりやキャラクターのレアリティを示す表記ではありません。
+イベントルールで確認できるのは、名称、数量、選択上限です。ゲーム内での詳しい用途や、育成1回に必要な数までは記載されていません。育成計画に使う前に、その時点のゲーム内説明を確認してください。この抽選枠で<strong>★4モーティヴ</strong>と紹介されているのは<strong>探求者の謎</strong>です。紙しおりやキャラクターのレアリティを示す表記ではありません。
+
+<div class="guide-section-anchor" id="heros-instinct"></div>
+
+## 英雄の本能とは？
+
+**英雄の本能（Hero’s Instinct）**は、「手がかり」に<strong>×10が別々に2点</strong>あるゲームアイテム報酬です。両方を抽選で獲得して受け取り候補に選ぶと、<strong>合計20個</strong>、上限6点のうち**2枠**を使います。1点だけなら10個・1枠です。
+
+確認したイベントルールには、ゲーム内の用途、育成費用、交換価値の説明はありません。名前だけから経験値アイテムやスキル効果、選択の優先順位を判断せず、比較するときは現在のゲーム内説明を確認してください。
 
 <div class="guide-section-anchor" id="受け取れるのは最大6点"></div>
 
@@ -115,4 +140,4 @@ order: 0
 
 ## 公式ルールの開き方
 
-[公式イベントページ](https://silverpalace.elementagames.com/special/overture/)で言語を**日本語**に切り替え、「**ルール**」を開いてください。同じURLで複数の言語を表示します。本記事は2026年11月22日に確認した公開ルールを独自に整理したもので、公式の変更が優先されます。
+[公式イベントページ](https://silverpalace.elementagames.com/special/overture/)で言語を**日本語**に切り替え、「**ルール**」を開いてください。同じURLで複数の言語を表示します。本記事は2026年11月29日に確認した公開ルールを独自に整理したもので、公式の変更が優先されます。

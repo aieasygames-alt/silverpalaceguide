@@ -15,6 +15,11 @@
 .roster-search { max-width: 520px; margin-bottom: 24px; }
 .roster-search input { width: 100%; }
 .roster-search .tiny { margin-top: 8px; }
+.character-name-index { margin-bottom: 30px; }
+.character-name-index h2 { font-size: 1.8rem; margin-bottom: 12px; }
+.character-name-index ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 0 22px; list-style: none; padding: 0; margin-top: 16px; }
+.character-name-index a { display: block; padding-block: 10px; border-bottom: 1px solid var(--line); font-size: 13px; overflow-wrap: anywhere; }
+.character-name-index a span { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
 .roster-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .character-card { min-width: 0; padding: 26px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); scroll-margin-top: 24px; }
 .character-card[hidden] { display: none; }

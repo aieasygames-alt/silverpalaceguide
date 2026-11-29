@@ -8,15 +8,29 @@ category: field-notes
 status: published
 verification: official-announcement
 gameVersion: 'July combat preview and August feedback plans; launch behavior unverified'
-updatedAt: '2026-11-24'
-revision: 4
-sourceRevision: 4
+updatedAt: '2026-11-29'
+revision: 5
+sourceRevision: 5
 sourceIds: [official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
 order: 3
 ---
 ## Read this as an official beta reference
 
 Elementa's [**22 July 2026** combat article](https://silverpalace.elementagames.com/en-us/newsDetail?id=93) describes mechanics for that test. It is useful preparation, but final controls, timing windows and numerical effects may change. The flow diagram above is our summary of the announced mechanics, not a recorded combat test.
+
+## Combat cues and actions at a glance
+
+This table summarizes the **22 July beta article**, rechecked on **29 November 2026**. Each row needs current-version confirmation before you treat it as a launch instruction.
+
+| Visible situation → action | Announced effect | What still needs confirmation |
+| --- | --- | --- |
+| Yellow attack circle → Parry just before impact | Reduce incoming damage, counter and potentially follow with combos | Current bindings, timing window and which attacks allow it |
+| Enemy is Stunned → Execution | Substantial damage, followed by a temporary Weakened State | How Stun is caused, execution input and weakness duration; a parry is not stated to guarantee Stun |
+| Charged Attack / Charged Skill in progress → switch | Outgoing character completes that action before leaving | Launch skill exceptions and controls; no optimal rotation established |
+| Resonance meter filling through attacks → watch for full meter | Reactor-related Resonance Effect and increased damage | Attribute details, stacking and numerical values |
+| Casual Mode enabled → respond to the danger prompt | Beta description: simpler combos, time dilation and warning before a hit | Final availability and platform bindings; left-click is only the article’s PC example |
+
+Read the individual mechanisms below for context. A warning circle, a Stunned enemy and a full meter are distinct situations.
 
 <div class="guide-section-anchor" id="watch-the-warning-then-parry"></div>
 

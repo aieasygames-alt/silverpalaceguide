@@ -8,12 +8,32 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: Pre-launch announcement
-updatedAt: '2026-11-23'
-revision: 3
-sourceRevision: 3
+updatedAt: '2026-11-29'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global]
 order: 1
 ---
+## Launch status: what has a date?
+
+The [31 October release announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026) and [official event rules](https://silverpalace.elementagames.com/special/overture/) were rechecked on **29 November 2026**. The current official site still presents pre-registration. These sources establish the following:
+
+| Check | Confirmed status / next step |
+| --- | --- |
+| Release date | **14 December 2026 (UTC+8)**, announced; exact server-opening hour is not supplied by the cited announcement |
+| Preload | No full schedule in that announcement; check your region’s current store listing |
+| PC / Steam | Official PC site and Epic Games Store linked; Steam release unverified here. [PC links and Steam answer](../platforms-downloads/#is-silver-palace-on-steam) |
+| Regional availability / requirements | Platform list confirmed; individual regions, final specs and storage need the applicable store’s current details |
+| Cross-save / cross-play | Full account, progress and purchase-transfer rules not established by that announcement |
+
+### Three dates to keep separate
+
+1. **Draws end: 13 December, 23:59 (UTC+8).** Finish using event draw currencies before this cutoff.
+2. **Announced game release: 14 December (UTC+8).** The opening hour is still absent from the cited announcement; claiming begins after launch, not at an inferred midnight.
+3. **Reward claims end: 29 December, 10:00 (UTC+8).** Return to the official event and complete the one-time manual claim.
+
+The [event guide](../mystery-unveiled/) explains the claim conditions; the [platform guide](../platforms-downloads/) is for choosing a store and checking your device.
+
 <div class="guide-section-anchor" id="mark-the-date-check-the-details"></div>
 
 ## When is the Silver Palace release date?

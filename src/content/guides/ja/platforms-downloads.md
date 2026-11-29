@@ -8,12 +8,30 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: リリース前の公式発表
-updatedAt: '2026-11-23'
-revision: 3
-sourceRevision: 2
+updatedAt: '2026-11-29'
+revision: 4
+sourceRevision: 3
 sourceIds: [elementa-launch-20261031, official-global, official-ja-web]
 order: 2
 ---
+**PC版の案内：** 引用した発表のPC向けリンクは[公式サイト](https://silverpalace.elementagames.com/ja-jp/)と[Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb)です。**Steamでの配信は当ガイドでは未確認です。** 詳細は[Steamの説明](#白銀の城はsteamで配信される)へ。
+
+## ストア・端末の確認表
+
+出典：[Elementaの10月31日発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)。**2026年11月29日再確認**。以下のリンクは発表にある案内先で、各アカウントからの利用可否を実測したものではありません。
+
+| 項目 | インストール前に確認すること |
+| --- | --- |
+| 対応機種 | PC・PS5・iOS・Androidを発表 |
+| 今インストールできる？ | 利用地域のストアで表示される操作を確認。事前登録・事前ダウンロード・インストールは別の状態 |
+| 事前ダウンロード・容量 | 引用した発表には全日程と最終容量の記載なし |
+| Steam | 当ガイドでは未確認。発表済みPC向け案内は上の公式リンクへ |
+| 地域 | 下のPSリンクは米国向け。モバイルなどもアカウント・ストアの地域で異なる場合あり |
+| 動作環境 | 最新ストアでOS・構成・容量・端末対応を確認。当ガイドでは正式版の全仕様は未確認 |
+| クロスセーブ・クロスプレイ | アカウント・地域・進捗・購入の引き継ぎ条件を個別に確認 |
+
+発表された日付や、ゲーム開始とイベント期限の違いは[リリース準備](../launch-preparation/)で整理しています。
+
 <div class="guide-section-anchor" id="公式のストアページから始めましょう"></div>
 
 ## 白銀の城はどこからダウンロードできる？

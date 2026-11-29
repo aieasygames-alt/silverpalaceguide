@@ -7,16 +7,26 @@ summary: 'An introduction to Silver Palace: the Detective’s return to Silverni
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official pre-launch introductions and July 2026 test previews; sources checked 22 November'
-updatedAt: '2026-11-24'
-revision: 1
-sourceRevision: 1
-sourceIds: [elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
+gameVersion: 'Official pre-launch introductions and July 2026 test previews'
+updatedAt: '2026-11-29'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
 **Silver Palace is an open-world detective action RPG from Elementa.** Its official introduction combines investigations, a Victorian-inspired city and combat with real-time character switching. You play a detective returning to Silvernia, working with companions while tracing the city’s secrets.
 
 This overview explains how those parts fit together in the announcements. It covers the opening premise and introductory world background, without case answers or later story outcomes. The [beginner guide](../beginner-guide/) provides a practical reading order when you are ready to prepare.
+
+| What is Silver Palace about? | Officially described premise |
+| --- | --- |
+| Game type | Open-world detective action RPG, with real-time combat |
+| Protagonist | The **Detective**, returning after three years away to investigate a loved one’s death. [Names and identities](../../characters/#main-character) |
+| Setting | **Silvernia**, a Victorian-inspired industrial city shaped by Silverium and competing factions |
+| Investigation | Cases and clues; the July test preview separately introduces branching Curious Deductions |
+| Exploration and combat | Urban exploration and character switching; specific July mechanics remain test-era descriptions. [Combat reference](../combat-basics/) |
+
+Sources: [Elementa’s release announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026), the [Detective’s introduction](https://silverpalace.elementagames.com/en-us/roles) and the dated previews discussed below. The release announcement and English protagonist introduction were rechecked on 29 November 2026.
 
 ## The setting: why Silvernia matters
 
