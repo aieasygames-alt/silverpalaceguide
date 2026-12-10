@@ -19,7 +19,7 @@ async function request(path) {
   return { path, response, body: await response.text() };
 }
 
-const referenceRoutes = ['en', 'ja'].flatMap(locale => ['guides/development-updates', 'guides/game-overview', 'characters/lorin', 'guides/beginner-guide', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary'].map(suffix => `/${locale}/${suffix}/`));
+const referenceRoutes = ['en', 'ja'].flatMap(locale => ['guides/development-updates', 'guides/game-overview', 'characters/lorin', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary'].map(suffix => `/${locale}/${suffix}/`));
 const coverRoutes = Object.keys(socialImages).flatMap(key => ['en', 'ja'].map(locale => `/images/social/${key}-${locale}.jpg`));
 const routes = ['/', '/en/', '/ja/', '/en/search/', '/en/characters/', '/ja/characters/', '/en/tools/character-compare/', '/ja/tools/character-compare/', ...referenceRoutes, '/en/events/mystery-unveiled.ics', '/ja/events/mystery-unveiled.ics', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/__deployment_check_missing__/', '/images/social/default-en.jpg', '/images/social/default-ja.jpg', ...coverRoutes, '/en/cases/fixture-case/', '/en/exploration/fixture-route/', '/en/qa-preview/'];
 const results = await Promise.allSettled(routes.map(request));
@@ -77,6 +77,8 @@ for (let index = 0; index < results.length; index++) {
       if (path.includes('/tools/event-rewards/')) assert.equal((body.match(/data-reward-card=/g) || []).length, 10);
       if (path.includes('/tools/glossary/')) assert.equal((body.match(/data-term-card/g) || []).length, expectedReferenceCount);
       if (path.includes('/guides/')) {
+        assert.ok(body.includes('property="og:type" content="article"'), 'Guide og:type article missing');
+        assert.ok(body.includes('type="application/ld+json"'), 'Guide JSON-LD missing');
         const contents = body.match(/<nav\b[^>]*data-guide-contents[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? '';
         const targets = [...contents.matchAll(/href="#([^"]+)"/g)].map(match => decodeURIComponent(match[1]));
         assert.ok(targets.length > 0, 'Guide contents missing');

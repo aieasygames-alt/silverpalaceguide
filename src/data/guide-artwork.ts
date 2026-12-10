@@ -3,6 +3,7 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'launch-rewards': { image: 'launch', caption: { en: 'Silver Palace global launch artwork. Exact reward quantities, claim channels and deadlines are itemized in the guide.', ja: '白銀の城グローバルリリースビジュアル。配布数量、受け取り経路、期限の詳細は本文をご覧ください。' } },
   'redeem-codes': { image: 'launch', caption: { en: 'Official launch artwork. The code, redemption window and reward rules are listed in the article.', ja: '公式リリースビジュアル。コード、利用期間、報酬の受け取り条件は本文をご確認ください。' } },
   'gacha-currencies-banners': { image: 'ensemble', caption: { en: 'Silver Palace ensemble artwork. The pictured cast is not a banner pool; use the dated announcement details in the guide.', ja: '白銀の城の群像イラスト。ガチャの排出対象一覧ではありません。対象は本文の発表内容でご確認ください。' } },
   'equipment-system': { image: 'collage', caption: { en: 'Silver Palace promotional artwork accompanying the equipment terminology reference.', ja: '装備用語の資料に添えた、白銀の城の宣伝ビジュアル。' } },

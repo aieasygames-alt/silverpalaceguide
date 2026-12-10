@@ -8,8 +8,20 @@ import SiteBrand from '../components/SiteBrand.astro';
 import socialImages from '../data/social-images.json';
 import socialRoutes from '../data/social-routes.json';
 import { text, path, navPaths, type Locale } from '../lib/i18n';
-interface Props { locale: Locale; title: string; description: string; section?: string; noindex?: boolean; alternatePath?: string; }
-const { locale, title, description, section, noindex = false, alternatePath } = Astro.props;
+import { serializeJsonLd } from '../lib/structured-data';
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  section?: string;
+  noindex?: boolean;
+  alternatePath?: string;
+  ogType?: 'website' | 'article';
+  publishedTime?: string;
+  modifiedTime?: string;
+  jsonLd?: Record<string, unknown>;
+}
+const { locale, title, description, section, noindex = false, alternatePath, ogType = 'website', publishedTime, modifiedTime, jsonLd } = Astro.props;
 const t = text[locale];
 const pageTitle = title === 'Silver Palace Guide' ? title : `${title} — Silver Palace Guide`;
 const suffix = Astro.url.pathname.replace(new RegExp(`^/${locale}/?`), '').replace(/\/$/, '');
@@ -29,7 +41,9 @@ const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF
     <link rel="canonical" href={canonical} />
     {!noindex && <><link rel="alternate" hreflang="en" href={new URL(path('en', alternatePath ?? suffix), Astro.site)} /><link rel="alternate" hreflang="ja" href={new URL(path('ja', alternatePath ?? suffix), Astro.site)} /><link rel="alternate" hreflang="x-default" href={new URL(path('en', alternatePath ?? suffix), Astro.site)} /></>}
     <meta name="robots" content={(noindex || isPreview) ? 'noindex, follow' : 'max-image-preview:large'} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    {ogType === 'article' && publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {ogType === 'article' && modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -49,6 +63,7 @@ const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     {locale === 'en' && <link rel="preload" href={serifFont} as="font" type="font/woff2" crossorigin />}
+    {jsonLd && <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />}
     <slot name="head" />
   </head>
   <body>

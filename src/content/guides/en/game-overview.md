@@ -2,15 +2,15 @@
 translationId: game-overview
 locale: en
 slug: game-overview
-title: 'What is Silver Palace? Story, world & gameplay overview'
-summary: 'An introduction to Silver Palace: the Detective’s return to Silvernia, a city shaped by Silverium, branching investigations, urban exploration and real-time combat.'
+title: 'Silver Palace: story, open world, gameplay & release overview'
+summary: 'Is Silver Palace open world? Read the spoiler-free story premise, Silvernia setting, detective investigations, real-time combat and December 14 release details.'
 category: preparation
 status: published
 verification: official-announcement
 gameVersion: 'December launch preview, official introductions and July test previews'
-updatedAt: '2026-12-06'
-revision: 3
-sourceRevision: 3
+updatedAt: '2026-12-10'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
@@ -85,4 +85,4 @@ Follow the [launch brief](../launch-preparation/) for timing and the [platform g
 
 The announcements present investigation, exploration and combat as parts of the same detective adventure. Our way of reading them is to follow a question through the city, keep track of the clues, and understand the actions available when a confrontation occurs. That is an editorial connection between the previews, rather than a mandatory quest sequence.
 
-Start with the [beginner guide](../beginner-guide/) for practical preparation. For rewards and resource choices, read the [announced redemption code](../redeem-codes/), [gacha and currency reference](../gacha-currencies-banners/) and [equipment terminology](../equipment-system/). Keep the [English–Japanese glossary](../../tools/glossary/) nearby when moving between localizations. Complete case solutions, exploration routes and upgrade-cost presets will need reproducible gameplay records before they can become part of this guide.
+Start with the [beginner guide](../beginner-guide/) for practical preparation. For rewards and resource choices, read the [launch rewards breakdown](../launch-rewards/), [announced redemption code](../redeem-codes/), [gacha and currency reference](../gacha-currencies-banners/) and [equipment terminology](../equipment-system/). Keep the [English–Japanese glossary](../../tools/glossary/) nearby when moving between localizations. Complete case solutions, exploration routes and upgrade-cost presets will need reproducible gameplay records before they can become part of this guide.

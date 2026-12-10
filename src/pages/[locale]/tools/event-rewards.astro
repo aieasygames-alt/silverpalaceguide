@@ -4,12 +4,22 @@ import PageHeading from '../../../components/PageHeading.astro';
 import SourceList from '../../../components/SourceList.astro';
 import { rewardEvent, rewardSlots } from '../../../lib/event-rewards';
 import { locales, path, type Locale } from '../../../lib/i18n';
+import { canonicalUrl, sectionBreadcrumbs, webAppGraphJsonLd } from '../../../lib/structured-data';
 import '../../../styles/reference.css';
 export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
 const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
+const title = en ? 'Mystery Unveiled reward planner' : '難事件発生の報酬選択プランナー';
+const description = en ? 'Record your Mystery Unveiled draws, prepare up to six reward entries, total matching items and check official deadlines in your timezone.' : '「難事件発生」で獲得したアイテムを記録し、最大6点の受け取り候補と合計数を確認。公式の期限を現地時間で表示します。';
+const jsonLd = webAppGraphJsonLd({
+  locale,
+  name: title,
+  description,
+  url: canonicalUrl(path(locale, 'tools/event-rewards')),
+  breadcrumbs: sectionBreadcrumbs(locale, 'tools', title, 'tools/event-rewards'),
+});
 ---
-<Base locale={locale} title={en ? 'Mystery Unveiled reward planner' : '難事件発生の報酬選択プランナー'} description={en ? 'Record your Mystery Unveiled draws, prepare up to six reward entries, total matching items and check official deadlines in your timezone.' : '「難事件発生」で獲得したアイテムを記録し、最大6点の受け取り候補と合計数を確認。公式の期限を現地時間で表示します。'} section="tools">
+<Base locale={locale} title={title} description={description} section="tools" jsonLd={jsonLd}>
 <div class="shell" id="reward-picker" data-locale={locale} data-pagefind-body>
   <PageHeading locale={locale} eyebrow={en ? 'THE WORKBENCH / PRE-LAUNCH EVENT' : '探偵の作業机 / 事前イベント'} title={en ? 'Ten entries. Your six choices.' : '10点から、6点を選ぶ。'} description={en ? 'A personal worksheet for Mystery Unveiled. Record the entries you have actually drawn, then prepare up to six to claim on the official event page.' : '「難事件発生」の個人用計画表です。実際に抽選で獲得したアイテムを記録し、公式イベントページで受け取る候補を最大6点まで選べます。'}/>
   <p class="notice">{en ? 'This worksheet records your choices in this browser. Draws and reward claims take place on the official event website. A tick here does not check your game account or claim an item.' : '選択内容はこのブラウザーに保存します。抽選と受け取りは公式イベントサイトで行ってください。ここでのチェックは、ゲームアカウントの確認や実際の報酬受け取りにはなりません。'}</p>

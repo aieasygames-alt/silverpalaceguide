@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '5 December 2026 official launch preview; pre-launch'
-updatedAt: '2026-12-06'
-revision: 1
-sourceRevision: 1
+updatedAt: '2026-12-10'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-launch-preview-en, official-launch-preview-ja]
 order: 3.1
 ---
@@ -22,7 +22,7 @@ This guide covers the [official English](https://silverpalace.elementagames.com/
 
 | Official preview label | What the card shows |
 | --- | --- |
-| Limited-Time Repertoire: The Flirt’s Revenge | Cinderella, shown as a 5-star Outlaw |
+| Limited-Time Repertoire: The Ant’s Revenge | Cinderella, shown as a 5-star Outlaw |
 | Limited-Time Repertoire: The Rose Upon the Pool of Blood | Red Rose, shown as a 5-star Saviour |
 | Debut Performance: A New Curtain Rises | A beginner banner with a 5-star character guaranteed within 50 Revelations |
 
@@ -47,7 +47,7 @@ A character pictured in a Motive illustration does not mean that the Motive bann
 
 The exchange is **160 crystals → one Shot of one chosen type**. For example, **1,600 crystals → 10 exchanges in total**. Splitting that amount between ticket types reduces what remains for the others. The overview does not show a reverse exchange, so do not rely on converting unwanted tickets back.
 
-The [SILVERPALACE1214 code](../redeem-codes/) includes 1,600 Reactor Crystals. The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. Keep crystals, actual tickets and reward-preview totals distinct when budgeting.
+The [SILVERPALACE1214 code](../redeem-codes/) includes 1,600 Reactor Crystals. The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full count across all pre-launch campaigns, and keep crystals, actual tickets and reward-preview totals distinct when budgeting.
 
 ## Which rules should I check before pulling?
 

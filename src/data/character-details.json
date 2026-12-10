@@ -1,16 +1,16 @@
 [
   {
     "id": "lorin",
-    "revision": 2,
-    "updatedAt": "2026-12-06",
+    "revision": 3,
+    "updatedAt": "2026-12-10",
     "sourceIds": [
       "official-roles-en",
       "official-roles-ja",
       "lorin-en-20261206"
     ],
     "description": {
-      "en": "Lorin’s role in High Peers, official English and Japanese names, and the earlier Detective partnership and electric-glove introduction, with dated sources.",
-      "ja": "ローレン・警視長のハイ・ピアーズ地区での役割、英日公式名、以前の探偵との協力・電撃グローブの紹介を、出典の確認日とともに整理。"
+      "en": "Who is Lorin in Silver Palace? Official River Constabulary Chief Inspector profile, High Peers role, electric glove note and Japanese name ローレン・警視長.",
+      "ja": "白銀の城「ローレン・警視長」（英語名Lorin）の公式プロフィール。ハイ・ピアーズ地区での役割、リバーサイド警察の背景、電撃グローブの紹介を整理。"
     },
     "organization": {
       "en": "River Constabulary",

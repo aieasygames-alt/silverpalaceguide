@@ -8,6 +8,7 @@ import { characterDetails } from '../../../lib/character-details';
 import { locales, path, type Locale } from '../../../lib/i18n';
 import '../../../styles/characters.css';
 import { sourceCheckRange } from '../../../lib/guide-updates';
+import { articleGraphJsonLd, canonicalUrl, sectionBreadcrumbs, socialImageUrl } from '../../../lib/structured-data';
 export function getStaticPaths() {
   return locales.flatMap(locale => characterDetails.map(detail => ({ params: { locale, id: detail.id }, props: { detail } })));
 }
@@ -17,9 +18,19 @@ const en = locale === 'en';
 const profile = characterProfiles.find(profile => profile.id === detail.id)!;
 const other = en ? 'ja' : 'en';
 const checked = sourceCheckRange(detail.sourceIds);
-const title = en ? `${profile.name.en}: High Peers & profile history` : `${profile.name.ja}：人物像・ハイ・ピアーズ・英語名`;
+const title = en ? `Silver Palace ${profile.name.en}: profile, lore & equipment` : `白銀の城 ${profile.name.ja}のプロフィール・装備・英語名`;
+const suffix = `characters/${detail.id}`;
+const jsonLd = articleGraphJsonLd({
+  locale,
+  headline: title,
+  description: detail.description[locale],
+  url: canonicalUrl(path(locale, suffix)),
+  image: socialImageUrl('characters', locale),
+  dateModified: detail.updatedAt,
+  breadcrumbs: sectionBreadcrumbs(locale, 'characters', profile.name[locale], suffix),
+});
 ---
-<Base locale={locale} title={title} description={detail.description[locale]} section="characters">
+<Base locale={locale} title={title} description={detail.description[locale]} section="characters" ogType="article" modifiedTime={detail.updatedAt} jsonLd={jsonLd}>
   <div class="shell" data-pagefind-body>
     <PageHeading locale={locale} eyebrow={en ? 'THE CHARACTER ARCHIVE / DOSSIER' : 'キャラクター資料室 / 人物ファイル'} title={profile.name[locale]} description={detail.description[locale]}/>
     <div class="dossier-layout">

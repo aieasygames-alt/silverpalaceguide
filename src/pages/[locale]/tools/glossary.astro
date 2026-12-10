@@ -4,13 +4,23 @@ import PageHeading from '../../../components/PageHeading.astro';
 import { referenceTerms } from '../../../lib/references';
 import sources from '../../../data/sources.json';
 import { locales, path, type Locale } from '../../../lib/i18n';
+import { canonicalUrl, sectionBreadcrumbs, webAppGraphJsonLd } from '../../../lib/structured-data';
 import '../../../styles/reference.css';
 export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
 const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
 const categories = en ? {combat:'Combat',investigation:'Investigation',places:'Places & setting',event:'Event rules',items:'Currencies & items',characters:'Characters'} : {combat:'戦闘',investigation:'調査・推理',places:'地域・設定',event:'イベント',items:'通貨・アイテム',characters:'人物'};
+const title = en ? 'English–Japanese game reference' : '英日ゲーム用語リファレンス';
+const description = en ? 'Find official English and Japanese Silver Palace character names, combat terms, deduction actions, places and event items with source-backed explanations.' : '白銀の城の英日公式名を検索。人物、戦闘用語、推理の操作、地域、イベントアイテムを出典付きで確認できます。';
+const jsonLd = webAppGraphJsonLd({
+  locale,
+  name: title,
+  description,
+  url: canonicalUrl(path(locale, 'tools/glossary')),
+  breadcrumbs: sectionBreadcrumbs(locale, 'tools', title, 'tools/glossary'),
+});
 ---
-<Base locale={locale} title={en ? 'English–Japanese game reference' : '英日ゲーム用語リファレンス'} description={en ? 'Find official English and Japanese Silver Palace character names, combat terms, deduction actions, places and event items with source-backed explanations.' : '白銀の城の英日公式名を検索。人物、戦闘用語、推理の操作、地域、イベントアイテムを出典付きで確認できます。'} section="tools">
+<Base locale={locale} title={title} description={description} section="tools" jsonLd={jsonLd}>
 <div class="shell" id="reference-library" data-locale={locale} data-pagefind-body>
   <PageHeading locale={locale} eyebrow={en ? 'THE ARCHIVE / LANGUAGE REFERENCE' : '資料室 / 用語リファレンス'} title={en ? 'Two languages. The same clue.' : '言葉が違っても、同じ手がかりへ。'} description={en ? 'Match official names across English and Japanese. Search in either language, then follow the reference into a guide or character dossier.' : '英語と日本語の公式名を照合できます。どちらの言語でも検索し、ガイドや人物資料へ進めます。'}/>
   <p class="notice">{en ? 'Combat and deduction terms follow the July 2026 official test articles. Event terms follow the public rules checked on 22 November 2026. Development terms also cite the August feedback, which describes plans rather than confirmed launch changes. Currency names and the crystal exchange rate follow the December 5 launch preview, checked December 6. Names and descriptions do not establish final launch mechanics or character strength. Guide interface labels are kept separate from this official-name reference.' : '戦闘・推理用語は2026年7月の公式テスト紹介、イベント用語は2026年11月22日に確認した公開ルールに基づきます。開発関連の用語は8月のフィードバックも参照し、改善計画を正式版の実装済み機能とは区別しています。通貨名と結晶の交換比率は12月6日に確認した12月5日の公式予告に基づきます。名前や紹介文だけで正式版の仕様や人物の強さは判断できません。サイト独自の画面用語はこの公式名リファレンスに含めていません。'}</p>

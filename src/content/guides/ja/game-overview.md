@@ -2,15 +2,15 @@
 translationId: game-overview
 locale: ja
 slug: game-overview
-title: '白銀の城はどんなゲーム？世界観・物語・ゲームプレイ紹介'
-summary: 'シルバニアに帰還する探偵、都市を変えたシルバーリキッド、分岐する推理、街の探索とリアルタイム戦闘。白銀の城の全体像を公式資料から紹介します。'
+title: '白銀の城とは？ストーリー・オープンワールド・戦闘と発売日まとめ'
+summary: '『白銀の城』の物語と世界観、オープンワールド探索、推理システム、リアルタイム戦闘、12月14日リリース情報をネタバレなしで公式資料からわかりやすく解説します。'
 category: preparation
 status: published
 verification: official-announcement
 gameVersion: '12月のリリース予告、公式人物紹介と7月のテスト資料'
-updatedAt: '2026-12-06'
-revision: 3
-sourceRevision: 3
+updatedAt: '2026-12-10'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
@@ -85,4 +85,4 @@ order: 0.5
 
 公式発表は、捜査・探索・戦闘を一つの探偵の冒険として紹介しています。当サイトでは「街で疑問を追い、手がかりを整理し、対峙したときに使える行動を理解する」とつなげて読むと把握しやすいと考えています。これは各紹介を結ぶ編集上の説明で、決められたクエスト手順ではありません。
 
-報酬と通貨の準備には、[引換コード](../redeem-codes/)、[ガチャ・通貨の資料](../gacha-currencies-banners/)、[装備用語](../equipment-system/)もご覧ください。実際の準備には[初心者ガイド](../beginner-guide/)を、言語をまたぐ資料の照合には[英日用語リファレンス](../../tools/glossary/)をご利用ください。事件の完全解答、探索ルート、育成費用のプリセットは、再現可能なプレイ記録を確認できたものから追加します。
+報酬と通貨の準備には、[リリース特典・配布まとめ](../launch-rewards/)、[引換コード](../redeem-codes/)、[ガチャ・通貨の資料](../gacha-currencies-banners/)、[装備用語](../equipment-system/)もご覧ください。実際の準備には[初心者ガイド](../beginner-guide/)を、言語をまたぐ資料の照合には[英日用語リファレンス](../../tools/glossary/)をご利用ください。事件の完全解答、探索ルート、育成費用のプリセットは、再現可能なプレイ記録を確認できたものから追加します。

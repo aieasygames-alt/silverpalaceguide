@@ -33,6 +33,10 @@ for (const file of htmlFiles) {
     if (!/\bsrc=["']/i.test(attributes) && !inertData && script[2].trim()) {
       failures.push(`${route}: executable inline script would be blocked by the Pages CSP`);
     }
+    if (/\btype=["']application\/ld\+json["']/i.test(attributes)) {
+      const parsed = JSON.parse(script[2]);
+      assert.equal(parsed['@context'], 'https://schema.org', `${route}: invalid JSON-LD @context`);
+    }
   }
   for (const match of html.matchAll(/<(?:a|link|script|img)\b[^>]*?\b(?:href|src)="([^"]+)"/g)) {
     const target = match[1].replaceAll('&amp;', '&');
@@ -56,6 +60,13 @@ for (const file of htmlFiles) {
   }
   if (/working draft|This draft must never|PRIVATE_(?:HINT|CLUE|ANSWER)_SENTINEL|fixture-case|fixture-route|fixture-character/.test(html)) failures.push(`${route}: draft leaked`);
   if (/^\/(en|ja)\/guides\/[^/]+\/$/.test(route)) {
+    assert.ok(html.includes('property="og:type" content="article"'), `${route}: guide must declare og:type article`);
+    assert.ok(html.includes('property="article:modified_time"'), `${route}: guide missing article:modified_time`);
+    const ldRaw = html.match(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/i)?.[1];
+    assert.ok(ldRaw, `${route}: guide missing JSON-LD`);
+    const ld = JSON.parse(ldRaw);
+    const types = Array.isArray(ld['@graph']) ? ld['@graph'].map(node => node['@type']) : [];
+    assert.ok(types.includes('Article') && types.includes('BreadcrumbList'), `${route}: guide JSON-LD must include Article and BreadcrumbList`);
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
     assert.equal(new Set(ids).size, ids.length, `${route}: duplicate element IDs`);
     const contents = html.match(/<nav\b[^>]*data-guide-contents[^>]*>([\s\S]*?)<\/nav>/)?.[1];
@@ -85,7 +96,7 @@ for (const locale of ['en', 'ja']) {
   const roster = await readFile(`dist/${locale}/characters/index.html`, 'utf8');
   assert.equal(roster.includes('name="robots" content="noindex'), isPreview, 'Character indexing does not match the deployment environment');
   assert.equal((roster.match(/data-profile-card/g) || []).length, 20, 'Character dossier missing');
-  for (const suffix of ['guides/development-updates', 'guides/beginner-guide', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary']) {
+  for (const suffix of ['guides/development-updates', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary']) {
     const route = `/${locale}/${suffix}/`;
     assert.ok(sitemap.includes(`<loc>${site}${route}</loc>`), `${route}: missing from sitemap`);
     const html = await readFile(`dist${route}index.html`, 'utf8');

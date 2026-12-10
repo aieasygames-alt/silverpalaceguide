@@ -7,12 +7,22 @@ import SourceList from '../../../components/SourceList.astro';
 import { characterProfiles } from '../../../lib/character-profiles';
 import { characterHref } from '../../../lib/character-details';
 import { locales, path, type Locale } from '../../../lib/i18n';
+import { canonicalUrl, sectionBreadcrumbs, webAppGraphJsonLd } from '../../../lib/structured-data';
 import '../../../styles/characters.css';
 export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
 const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
+const title = en ? 'Character profile comparison' : 'キャラクター資料の比較';
+const description = en ? 'Compare official Silver Palace character introductions, English and Japanese names, equipment and announced combat details side by side.' : '白銀の城の公式人物紹介を比較。英日公式名、装備、発表済みの戦闘情報を並べて確認できます。';
+const jsonLd = webAppGraphJsonLd({
+  locale,
+  name: title,
+  description,
+  url: canonicalUrl(path(locale, 'tools/character-compare')),
+  breadcrumbs: sectionBreadcrumbs(locale, 'tools', title, 'tools/character-compare'),
+});
 ---
-<Base locale={locale} title={en ? 'Character profile comparison' : 'キャラクター資料の比較'} description={en ? 'Compare official Silver Palace character introductions, English and Japanese names, equipment and announced combat details side by side.' : '白銀の城の公式人物紹介を比較。英日公式名、装備、発表済みの戦闘情報を並べて確認できます。'} section="tools">
+<Base locale={locale} title={title} description={description} section="tools" jsonLd={jsonLd}>
 <div class="shell" id="profile-comparison" data-locale={locale} data-pagefind-body>
   <PageHeading locale={locale} eyebrow={en ? 'THE WORKBENCH / CHARACTER PROFILES' : '探偵の作業机 / 人物資料'} title={en ? 'Get to know your options.' : '気になる人物を、見比べる。'} description={en ? 'Put up to three official introductions side by side. Compare the information that has been announced, with unknown details kept visible.' : '公式の人物紹介を最大3件まで並べて、発表されている情報を比較できます。未確認の項目も明示します。'}/>
   <p class="notice">{en ? 'Compare announced traits. The three-column layout is for reading profiles; party size and final builds are not established here.' : '発表済みの特徴を見比べるツールです。3列は資料の表示用で、パーティー人数や正式版の育成方針を示すものではありません。'}</p>
