@@ -7,6 +7,7 @@ import { characterProfiles } from '../../../lib/character-profiles';
 import { characterDetails } from '../../../lib/character-details';
 import { locales, path, type Locale } from '../../../lib/i18n';
 import '../../../styles/characters.css';
+import { sourceCheckRange } from '../../../lib/guide-updates';
 export function getStaticPaths() {
   return locales.flatMap(locale => characterDetails.map(detail => ({ params: { locale, id: detail.id }, props: { detail } })));
 }
@@ -15,7 +16,8 @@ const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
 const profile = characterProfiles.find(profile => profile.id === detail.id)!;
 const other = en ? 'ja' : 'en';
-const title = en ? `${profile.name.en}: background & electric glove` : `${profile.name.ja}：人物像・電撃グローブ・英語名`;
+const checked = sourceCheckRange(detail.sourceIds);
+const title = en ? `${profile.name.en}: High Peers & profile history` : `${profile.name.ja}：人物像・ハイ・ピアーズ・英語名`;
 ---
 <Base locale={locale} title={title} description={detail.description[locale]} section="characters">
   <div class="shell" data-pagefind-body>
@@ -29,7 +31,7 @@ const title = en ? `${profile.name.en}: background & electric glove` : `${profil
           <div><dt>{en ? 'Name in Japanese' : '英語名'}</dt><dd lang={other}>{profile.name[other]}</dd></div>
           <div><dt>{en ? 'Organization' : '所属組織'}</dt><dd>{detail.organization[locale]}</dd></div>
           <div><dt>{en ? 'Equipment' : '装備'}</dt><dd>{profile.equipment?.[locale]}</dd></div>
-          <div><dt>{en ? 'Official text checked' : '公式資料の確認日'}</dt><dd><time datetime={profile.checkedAt}>{profile.checkedAt}</time></dd></div>
+          <div><dt>{en ? 'Source checks' : '出典の確認期間'}</dt><dd><time datetime={checked.first}>{checked.first}</time> – <time datetime={checked.last}>{checked.last}</time></dd></div>
           <div><dt>{en ? 'Dossier updated' : '記事更新日'}</dt><dd><time datetime={detail.updatedAt}>{detail.updatedAt}</time> · {en ? 'Revision' : '第'} {detail.revision}{en ? '' : '版'}</dd></div>
         </dl>
         <a class="text-link" href={`${path(locale, 'characters')}#${profile.id}`}>{en ? '← Back to the directory entry' : '← 一覧の紹介へ'}</a>

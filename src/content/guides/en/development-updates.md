@@ -2,18 +2,45 @@
 translationId: development-updates
 locale: en
 slug: development-updates
-title: 'Silver Palace development updates: beta feedback explained'
-summary: 'Read the August Dichotomy feedback in context: planned dialogue history, clearer combat information, Revealer Light use and Silverium Pegasus improvements.'
+title: 'Silver Palace latest news: December 5 launch preview'
+summary: 'December 11 pre-downloads, launch-version dates, announced banners and the SILVERPALACE1214 code, with older beta feedback kept in context.'
 category: field-notes
 status: published
 verification: official-announcement
-gameVersion: '22 August 2026 development plans; not launch patch notes'
-updatedAt: '2026-11-24'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031]
+gameVersion: '5 December launch preview and archived August beta feedback'
+updatedAt: '2026-12-10'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031]
 order: 6
 ---
+**Latest official check: 10 December 2026.** Official social posts on 10 December announced that **all 35 million pre-registration milestone rewards** are unlocked and reconfirmed **11 December** pre-downloads ahead of the **14 December** global release. On the official website, the latest news article remains the **5 December** launch preview (`id=228`/`id=229`), with no separate pre-download hour or server-opening hour published yet. Use the links below to prepare without reading story outcomes.
+
+## What did the December 5 launch preview announce?
+
+| Announcement | What it means for your preparation |
+| --- | --- |
+| Pre-downloads: 11 December | Check the official client or your regional store that day; an exact hour is not established by the date announcement |
+| Launch version: Burned to Cinders | Announced for 14 December 2026–24 January 2027; this is a version period, not a server-opening hour or a duration for every banner |
+| Next version: Of Bygone Dreams and First Snow | Announced to begin 25 January 2027 |
+| Limited-Time Repertoire | Cinderella and Red Rose appear in the official preview; consult the [banner and currency guide](../gacha-currencies-banners/) for the distinctions |
+| Redemption code: SILVERPALACE1214 | Opens after launch on 14 December; expires 21 December, 23:59 UTC+8. [Code and redemption rules](../redeem-codes/) |
+| The Séance Mystery | A Curious Deduction marked “Available Soon”; the card does not establish a complete solution or an exact opening date |
+| 35M pre-registration rewards (10 December) | All milestone rewards unlocked for **in-game mail** claim after launch: **Ounces ×80,000**, **The Science of All Things: Volume III ×10**, **Simulation Shot ×20** and **Cordelia \| Delinquent** |
+
+Sources: [official English illustrated overview](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [Japanese counterpart](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229), [official pre-download announcement](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December 35M milestone post](https://x.com/SilverPalace_EN/status/2130875159691293065) ([Japanese post](https://x.com/SilverPalace_JA/status/2130875151625736624)). These are announced plans, checked before release.
+
+## What should I do before launch?
+
+1. Check the [download and device reference](../platforms-downloads/) before pre-downloads begin.
+2. Finish Mystery Unveiled draws before 13 December, 23:59 UTC+8; keep the [separate claim deadline](../mystery-unveiled/) in mind.
+3. Keep the [redemption code](../redeem-codes/) for use after launch, then check the recipient and mailbox.
+4. Read the banner names before exchanging currencies; the preview supplies an exchange rate but not the full carryover rules.
+
+## August beta feedback archive
+
+The following sections retain the **22 August development intentions**. The December preview is not evidence that each older proposal has been implemented. For current dates, use the [launch brief](../launch-preparation/).
+
 Elementa’s **22 August 2026 Dichotomy beta feedback** sets out the next areas of development: combat, narrative, open-world exploration and performance. It is a response to that test, with proposed improvements and future features. It is not a list of changes verified in the launch build.
 
 This guide separates what the notice describes from what would need a later implementation announcement or gameplay check. It covers systems and development plans without revealing a case solution.

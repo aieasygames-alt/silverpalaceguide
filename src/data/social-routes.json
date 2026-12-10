@@ -12,5 +12,8 @@
   "guides/platforms-downloads": "launch",
   "guides/development-updates": "launch",
   "guides/mystery-unveiled": "event",
-  "tools/event-rewards": "event"
+  "tools/event-rewards": "event",
+  "guides/redeem-codes": "launch",
+  "guides/gacha-currencies-banners": "characters",
+  "guides/equipment-system": "combat"
 }

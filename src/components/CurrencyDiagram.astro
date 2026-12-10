@@ -1,0 +1,29 @@
+---
+import type { Locale } from '../lib/i18n';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const shots = en ? ['Judgement Shot', 'Deduction Shot', 'Simulation Shot'] : ['精査弾', '解明弾', '推理弾'];
+---
+<figure class="currency-diagram">
+  <figcaption>{en ? 'Announced exchange rate · 5 December launch preview' : '公式発表の交換比率 · 12月5日のリリース予告'}</figcaption>
+  <div class="currency-exchange">
+    <div class="crystal-amount"><strong>160</strong><span>{en ? 'Reactor Crystals' : 'リアクター結晶'}</span></div>
+    <div class="exchange-direction" aria-hidden="true">→</div>
+    <div class="shot-options"><strong>{en ? 'Choose one shot' : 'いずれか1個'}</strong><ul>{shots.map(shot => <li>{shot}</li>)}</ul></div>
+  </div>
+  <p>{en ? '1,600 crystals = 10 total exchanges. Check the target banner before choosing a shot.' : '結晶1,600個＝合計10回分の交換。弾を選ぶ前に対象ガチャを確認しましょう。'}</p>
+</figure>
+<style>
+  .currency-diagram { margin: 0 0 30px; padding: 24px; border: 1px solid var(--line); border-top: 3px solid var(--copper); background: var(--paper-deep); }
+  .currency-diagram figcaption { margin: 0 0 22px; font: 500 12px/1.8 var(--sans); color: var(--muted); }
+  .currency-exchange { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.4fr); gap: 24px; align-items: center; }
+  .crystal-amount strong { display: block; font: 500 3.8rem/1 var(--serif); color: var(--green); }
+  .crystal-amount span { display: block; font-size: 13px; margin-top: 8px; }
+  .exchange-direction { color: var(--copper); font-size: 28px; }
+  .shot-options strong { font-size: 15px; }
+  .shot-options ul { list-style: none; padding: 0; margin: 12px 0 0; }
+  .shot-options li { font-size: 13px; padding: 6px 0; margin: 0; border-top: 1px solid var(--line); }
+  .currency-diagram p { font: 400 12px/1.8 var(--sans); margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 500px) { .currency-diagram { padding: 18px; } .currency-exchange { grid-template-columns: 1fr; gap: 12px; } .exchange-direction { transform: rotate(90deg); justify-self: start; } }
+</style>

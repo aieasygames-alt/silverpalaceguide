@@ -3,6 +3,9 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'redeem-codes': { image: 'launch', caption: { en: 'Official launch artwork. The code, redemption window and reward rules are listed in the article.', ja: '公式リリースビジュアル。コード、利用期間、報酬の受け取り条件は本文をご確認ください。' } },
+  'gacha-currencies-banners': { image: 'ensemble', caption: { en: 'Silver Palace ensemble artwork. The pictured cast is not a banner pool; use the dated announcement details in the guide.', ja: '白銀の城の群像イラスト。ガチャの排出対象一覧ではありません。対象は本文の発表内容でご確認ください。' } },
+  'equipment-system': { image: 'collage', caption: { en: 'Silver Palace promotional artwork accompanying the equipment terminology reference.', ja: '装備用語の資料に添えた、白銀の城の宣伝ビジュアル。' } },
   'game-overview': { image: 'ensemble', caption: { en: 'Silver Palace ensemble illustration. Character names and announced systems are described in the guide; the artwork does not establish the playable roster.', ja: '白銀の城の群像イラスト。人物名と発表済みのシステムは本文で紹介しています。この画像がプレイ可能な人物一覧を示すものではありません。' } },
   'beginner-guide': { image: 'skyline', caption: { en: 'A view across the city of Silver Palace. Use the beginner checklist to decide what to check first.', ja: '白銀の城の街を見渡す風景。最初に確認することは、本文の初心者向けチェックリストにまとめています。' } },
   'morgue-street': { image: 'city', caption: { en: 'Silver Palace city imagery, shown for atmosphere. This is not an annotated map or a verified Morgue Street route.', ja: '世界観を伝える白銀の城の街のビジュアル。モーグ街区の注釈付き地図や検証済みルートではありません。' } },

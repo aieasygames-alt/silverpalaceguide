@@ -7,11 +7,11 @@ summary: 'シルバニアに帰還する探偵、都市を変えたシルバー�
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'リリース前の公式紹介と2026年7月のテスト資料'
-updatedAt: '2026-11-29'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
+gameVersion: '12月のリリース予告、公式人物紹介と7月のテスト資料'
+updatedAt: '2026-12-06'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
 **『白銀の城』（Silver Palace）は、Elementaのオープンワールド探偵アクションRPGです。** ヴィクトリア朝風の都市を舞台に、事件の捜査、街の探索、キャラクター交代を伴うリアルタイム戦闘が組み合わされています。主人公はシルバニアに戻ってきた探偵。仲間とともに街の秘密を追います。
@@ -62,7 +62,7 @@ order: 0.5
 
 公式の人物紹介には、警察官、バーテンダー、医者など、街の組織や職業につながる人々が登場します。一部の紹介では、仕事と装備の関係も描かれています。ただし、職業がそのまま戦闘クラスを意味するわけではありません。
 
-例えば**ローレン**は、新しい警察組織の課題に悩み、探偵に協力を求める警視長です。電撃グローブは致命傷を避けるため出力を抑えて使います。[ローレンの人物資料](../../characters/lorin/)では、その背景と英語名<strong>Lorin (Chief Inspector)</strong>との対応を詳しく整理しています。
+例えば**ローレン**は、12月6日に確認した英語紹介では、**ハイ・ピアーズ地区**の秩序を守るリバーサイド警察の警視長です（当サイト訳）。モーグ街区が属する地区と人物の役割を結びつける情報です。[ローレンの人物資料](../../characters/lorin/)では、現在の紹介と、以前の探偵との協力・電撃グローブの説明を分け、英語名<strong>Lorin (Chief Inspector)</strong>との対応も整理しています。
 
 [人物一覧](../../characters/)には、**21の紹介をまとめた20件の資料**を掲載。[比較ツール](../../tools/character-compare/)では公式紹介を最大3件まで並べられます。これは人物紹介の資料集であり、正式版でプレイ可能なキャラクター一覧ではありません。
 
@@ -71,9 +71,13 @@ order: 0.5
 | 項目 | 公式リリース発表の内容 |
 | --- | --- |
 | グローバルリリース | 2026年12月14日、UTC+8基準。開始時刻の記載はなし |
+| 事前ダウンロード | 12月11日予定。具体的な時刻の記載はなし |
+| リリース版の期間 | 2026年12月14日〜2027年1月24日 |
 | 対応機種 | PC、PlayStation 5、iOS、Android |
 | テキスト言語 | 英語・日本語を含む12言語を発表 |
 | ゲームエンジン | Unreal Engine 5 |
+
+12月の日程は、12月6日に確認した[公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)と[事前ダウンロードの告知](https://x.com/SilverPalace_EN/status/2129187782744523076)に基づきます。バージョンの日程は、個別ガチャの期間を示すものではありません。
 
 日時は[リリース情報](../launch-preparation/)、公式ストアへのリンクは[対応機種・ダウンロード案内](../platforms-downloads/)へどうぞ。地域別の提供状況、クロスセーブ、動作環境は、それぞれの公式案内での確認が必要です。対応機種の一覧だけでは判断できません。
 
@@ -81,4 +85,4 @@ order: 0.5
 
 公式発表は、捜査・探索・戦闘を一つの探偵の冒険として紹介しています。当サイトでは「街で疑問を追い、手がかりを整理し、対峙したときに使える行動を理解する」とつなげて読むと把握しやすいと考えています。これは各紹介を結ぶ編集上の説明で、決められたクエスト手順ではありません。
 
-実際の準備には[初心者ガイド](../beginner-guide/)を、言語をまたぐ資料の照合には[英日用語リファレンス](../../tools/glossary/)をご利用ください。事件の完全解答、探索ルート、育成費用のプリセットは、再現可能なプレイ記録を確認できたものから追加します。
+報酬と通貨の準備には、[引換コード](../redeem-codes/)、[ガチャ・通貨の資料](../gacha-currencies-banners/)、[装備用語](../equipment-system/)もご覧ください。実際の準備には[初心者ガイド](../beginner-guide/)を、言語をまたぐ資料の照合には[英日用語リファレンス](../../tools/glossary/)をご利用ください。事件の完全解答、探索ルート、育成費用のプリセットは、再現可能なプレイ記録を確認できたものから追加します。

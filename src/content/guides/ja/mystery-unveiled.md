@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '公式事前イベント / 2026年11月29日確認'
-updatedAt: '2026-11-29'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-overture-en, official-overture-ja]
+updatedAt: '2026-12-06'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205]
 order: 0
 ---
 **要点：2026年11月29日に英日公式ルールを再確認**
@@ -24,6 +24,12 @@ order: 0
 | 最終確定 | **獲得済みから最大6点、1回限り**。確定後は内容と配布先を変更できません |
 
 抽選済みでも受け取れない場合は、[受け取り手順](#受け取れるのは最大6点)で、ゲーム内キャラクターの作成と正式サービス開始後の開放を確認してください。抽選だけでは自動配布されません。[公式イベントへ](https://silverpalace.elementagames.com/special/overture/)／[6点の候補を計画する](../../tools/event-rewards/)。
+
+## 引換コードと事前イベントは別の受け取り
+
+12月5日の番組では[SILVERPALACE1214](../redeem-codes/)も発表されました。サービス開始後に公式サイトで交換でき、期限は**12月22日00:59 JST**です。報酬はゲーム内メールで配布されます。最大6点を選ぶ本イベントの受け取りと、その**12月29日11:00 JST**の期限とは別です。
+
+開始前は抽選と利用アカウントの確認を済ませ、開始後はキャラクターを確認して、それぞれの公式手続きを完了してください。[リリース準備](../launch-preparation/)には、**12月11日**予定の事前ダウンロードも追加しました。
 
 <div class="guide-section-anchor" id="抽選終了と受け取り期限を分けて確認"></div>
 

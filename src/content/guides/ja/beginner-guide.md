@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'リリース前の入門案内。7月テスト時の仕組みは個別に明記'
-updatedAt: '2026-11-29'
-revision: 4
-sourceRevision: 5
-sourceIds: [official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+updatedAt: '2026-12-06'
+revision: 5
+sourceRevision: 6
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
 order: 0
 ---
 **白銀の城**をこれから始める方へ。今知りたいことから、必要な資料を選んで読めるようにまとめました。以下の順番は当サイトの提案です。公式発表と対象時期を明記したテスト紹介に基づく案内であり、序盤を実際にプレイして検証した攻略手順ではありません。
@@ -22,7 +22,7 @@ order: 0
 
 **2026年11月29日時点の確認：** [公式ホームページ](https://silverpalace.elementagames.com/en-us/home)は事前登録を案内し、[事前イベント](../mystery-unveiled/)は発表された抽選期間内です。登録やWeb報酬の抽選だけで、ゲームへの参加権が得られるわけではありません。
 
-引用した発表ではリリースは**2026年12月14日（UTC+8）**、開始時刻の記載はありません。当ガイドでは現在募集中のテスト参加枠を確認できていません。7月のテスト記事は当時の紹介です。新たなテストへの参加可否は、最新の公式募集告知・条件・日程で確認してください。ダウンロード前に[リリース状況](../launch-preparation/)と[公式ストア案内](../platforms-downloads/)をご覧ください。
+12月6日に確認した最新の公式発表では、**事前ダウンロードは12月11日**、リリースは**12月14日（UTC+8）**です。具体的な開始時刻の記載はありません。当ガイドでは現在募集中のテスト参加枠を確認できていません。7月のテスト記事は当時の紹介です。新たなテストへの参加可否は、最新の公式募集告知・条件・日程で確認してください。ダウンロード前に[リリース状況](../launch-preparation/)と[公式ストア案内](../platforms-downloads/)をご覧ください。
 
 ## 最初に確認したい5つのこと
 
@@ -45,6 +45,12 @@ Elementaは、グローバルリリースを**2026年12月14日（UTC+8）**、�
 ダウンロードやアカウント連携の前には、利用端末への対応、地域の開始時刻、使う予定のプラットフォーム間のアカウント規則を、最新の公式情報で確認してください。PC向けの掲載や対応機種の一覧だけでは、クロスセーブや購入内容の引き継ぎまで判断できません。
 
 事前イベント<strong>「難事件発生」</strong>に参加した方は、実際に獲得したものを[報酬計画表](../../tools/event-rewards/)に記録できます。公式ルールでは、獲得済みの**抽選枠**から最大6点を受け取れます。同じ名称のアイテムでも、枠は別々に数えます。抽選、受け取り候補の計画、実際の受け取りは、それぞれ別の操作です。受取先のゲームキャラクターを作成した後、公式イベントサイトで受け取り操作が必要です。一度だけの選択を確定する前に、[イベントルールのまとめ](../mystery-unveiled/)を確認してください。
+
+## 通貨を使う前に：コード・ガチャ・装備を分ける
+
+[SILVERPALACE1214](../redeem-codes/)はサービス開始後に使うコードで、事前イベントの最大6点の受け取りとは別です。結晶1,600個は発表された比率で合計10回分の交換に相当し、各種類の弾を10個ずつ受け取るものではありません。
+
+交換前に[ガチャと通貨のガイド](../gacha-currencies-banners/)へ。人物とモーティヴの予告は別で、初心者向けの★5保証も好きな人物を選べるという意味ではありません。[装備の資料](../equipment-system/)では、公式の報酬名とコミュニティのCBT2用語を区別しています。育成は現在の効果と費用を読んでから計画しましょう。
 
 ## 最初の戦闘：2種類の好機を見分ける
 

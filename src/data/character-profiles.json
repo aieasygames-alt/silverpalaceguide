@@ -221,16 +221,16 @@
       ]
     },
     "summary": {
-      "en": "A dutiful Chief Inspector of the River Constabulary who seeks the Detective’s help. His introduction focuses on the difficulty of building a reliable system of law enforcement.",
-      "ja": "リバーサイド警察の職務に忠実な人物で、探偵に協力を求めます。公式紹介では、新しい警察組織を安定した仕組みに育てる難しさが描かれています。"
+      "en": "A mature, capable Chief Inspector of the River Constabulary, responsible for order in High Peers. The current English introduction emphasizes duty, kindness and concern for the citizens he serves.",
+      "ja": "ハイ・ピアーズ地区の秩序を守る、リバーサイド警察の経験豊かな警視長。現在の英語紹介では、職務への責任感、優しさ、市民への思いが描かれています（当サイト訳）。"
     },
     "equipment": {
-      "en": "Electric boxing glove, deliberately set to non-lethal output.",
-      "ja": "致命傷を避けるよう出力を抑えた電撃グローブ。"
+      "en": "The November 22 introduction described an electric boxing glove set to non-lethal output. The shorter English biography checked December 6 does not repeat that equipment detail.",
+      "ja": "11月22日に確認した紹介では、致命傷を避けるよう出力を抑えた電撃グローブを使用。12月6日に確認した短い英語紹介には、この装備の記述はありません。"
     },
     "combat": {
-      "en": "The electric glove is confirmed in the profile. It does not establish stun chances, elemental multipliers or team bonuses.",
-      "ja": "電撃グローブの使用は明記されています。スタン確率、属性倍率、編成ボーナスの数値は確認できません。"
+      "en": "Neither the earlier glove description nor the current biography establishes a full launch kit, stun chances, elemental multipliers or team bonuses.",
+      "ja": "以前のグローブの説明と現在の人物紹介だけでは、正式版の全スキル、スタン確率、属性倍率、編成ボーナスは確認できません。"
     },
     "coverage": "profile",
     "portraitIds": [
@@ -238,9 +238,10 @@
     ],
     "sourceIds": [
       "official-roles-en",
-      "official-roles-ja"
+      "official-roles-ja",
+      "lorin-en-20261206"
     ],
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-06"
   },
   {
     "id": "red-rose",

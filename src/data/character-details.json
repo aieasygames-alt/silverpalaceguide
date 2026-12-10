@@ -1,36 +1,49 @@
 [
   {
     "id": "lorin",
-    "revision": 1,
-    "updatedAt": "2026-11-24",
-    "sourceIds": ["official-roles-en", "official-roles-ja"],
+    "revision": 2,
+    "updatedAt": "2026-12-06",
+    "sourceIds": [
+      "official-roles-en",
+      "official-roles-ja",
+      "lorin-en-20261206"
+    ],
     "description": {
-      "en": "Meet Lorin, Chief Inspector of the River Constabulary: his partnership with the Detective, restrained use of an electric glove and official English–Japanese names.",
-      "ja": "リバーサイド警察のローレン・警視長を紹介。探偵に助力を求める背景、出力を抑えた電撃グローブ、英日公式名を出典とともに整理します。"
+      "en": "Lorin’s role in High Peers, official English and Japanese names, and the earlier Detective partnership and electric-glove introduction, with dated sources.",
+      "ja": "ローレン・警視長のハイ・ピアーズ地区での役割、英日公式名、以前の探偵との協力・電撃グローブの紹介を、出典の確認日とともに整理。"
     },
-    "organization": { "en": "River Constabulary", "ja": "リバーサイド警察" },
+    "organization": {
+      "en": "River Constabulary",
+      "ja": "リバーサイド警察"
+    },
     "sections": [
       {
         "id": "background",
-        "heading": { "en": "Who is Lorin in Silver Palace?", "ja": "ローレン・警視長はどんな人物？" },
+        "heading": {
+          "en": "Who is Lorin in Silver Palace?",
+          "ja": "ローレン・警視長はどんな人物？"
+        },
         "paragraphs": [
           {
-            "en": "Lorin is the Chief Inspector of the River Constabulary. The English introduction presents him as dutiful and worn down by the job; the Japanese text emphasizes responsibility and an earnest disposition. Both describe someone trying to uphold the law inside a recently established police organization.",
-            "ja": "ローレンはリバーサイド警察本部の警視長です。日本語紹介では職務に忠実で責任感が強く、生真面目な人物として描かれます。英語紹介では仕事に疲れた一面も表現されています。両言語に共通するのは、新設された警察組織で法の執行に取り組む姿です。"
+            "en": "The English biography checked on 6 December 2026 introduces Lorin as a mature, capable Chief Inspector of the River Constabulary, responsible for upholding order in High Peers. It emphasizes his dedication, kindness and concern for the citizens he serves, alongside the visible fatigue of his work.",
+            "ja": "2026年12月6日に確認した英語紹介では、ローレンはハイ・ピアーズ地区の秩序を守る、経験豊かなリバーサイド警察の警視長です。職務への責任感、優しさ、市民への思いに加え、仕事の疲れがにじむ姿も描かれています（当サイト訳）。"
           },
           {
-            "en": "His official introduction also opens with an idea about allowing someone to make a mistake, then showing them a better way. Read alongside his concern for the constabulary, this gives context to his patient outlook. It is characterization, rather than a rule for a companion or mentoring system.",
-            "ja": "紹介の冒頭には、まず相手にやらせ、失敗したときに正しい道を示すという考えが置かれています。警察組織への思いと合わせると、その姿勢を知る手がかりになります。これは人物像の描写であり、仲間の育成や指導機能の仕様ではありません。"
+            "en": "The following partnership and glove sections summarize the longer English and Japanese introductions checked on 22 November. The current shorter English text does not repeat those passages. Their omission does not establish a story retcon or an equipment change; keep the two source checks separate. The Japanese official webpage was not reverified in the December check.",
+            "ja": "以下の探偵との協力やグローブの節は、11月22日に確認した長い英語・日本語紹介の要約です。現在の短い英語紹介には、その記述がありません。省略だけで物語設定や装備が変更されたとは判断できません。12月の確認では、日本語公式ページは再確認できていません。"
           }
         ]
       },
       {
         "id": "detective-partnership",
-        "heading": { "en": "Why does Lorin seek the Detective’s help?", "ja": "探偵に協力を求める理由" },
+        "heading": {
+          "en": "Why did the earlier introduction connect Lorin to the Detective?",
+          "ja": "以前の紹介にある、探偵との協力"
+        },
         "paragraphs": [
           {
-            "en": "The constabulary’s newness matters to his story. Enforcing the law has proved difficult, and Lorin approaches the Detective for a partnership while struggling with those conditions. The profile places their cooperation in that institutional problem; it does not give an unlock quest or a recruitment condition.",
-            "ja": "新しい警察組織では、法の執行に多くの困難が伴っていました。その現状に悩んだローレンは、探偵に助力を求めます。公式紹介で語られる協力の背景は、この組織上の課題です。加入クエストやキャラクターの入手条件までは示されていません。"
+            "en": "In the introductions checked on 22 November, the constabulary’s newness matters to his story. Enforcing the law has proved difficult, and Lorin approaches the Detective for a partnership while struggling with those conditions. The profile places their cooperation in that institutional problem; it does not give an unlock quest or a recruitment condition.",
+            "ja": "11月22日に確認した紹介によると、新しい警察組織では、法の執行に多くの困難が伴っていました。その現状に悩んだローレンは、探偵に助力を求めます。公式紹介で語られる協力の背景は、この組織上の課題です。加入クエストやキャラクターの入手条件までは示されていません。"
           },
           {
             "en": "The biography contrasts the Detective’s exceptional talent with the longer-term need for a stable, sustainable system. Our reading is that Lorin’s importance lies in making everyday law enforcement work beyond the efforts of one remarkable individual. That is an interpretation of the introduction’s theme, without revealing a case outcome or later plot development.",
@@ -40,11 +53,14 @@
       },
       {
         "id": "electric-glove",
-        "heading": { "en": "What weapon does Lorin use?", "ja": "使用する武器と出力の制限" },
+        "heading": {
+          "en": "What equipment did the earlier Lorin profile describe?",
+          "ja": "以前の紹介にある電撃グローブ"
+        },
         "paragraphs": [
           {
-            "en": "Lorin confronts criminals with an electric boxing glove. The English biography specifies non-lethal voltage, while the Japanese text says he keeps its output down to avoid fatal injuries. The restraint is an explicit part of his introduction, alongside his commitment to police work.",
-            "ja": "犯罪者に立ち向かう際は電撃グローブを使います。日本語では致命傷を避けるため常に出力を抑えると説明され、英語でも非致死性の電圧設定が明記されています。武器の威力を制限する姿勢も、警察官としての人物像とともに紹介されています。"
+            "en": "The November introduction describes Lorin confronting criminals with an electric boxing glove. Its English text specifies non-lethal voltage, while the Japanese text says he keeps its output down to avoid fatal injuries. This describes the earlier biography, rather than a newly verified launch equipment panel.",
+            "ja": "11月に確認した紹介では、犯罪者に立ち向かう際に電撃グローブを使用します。日本語では致命傷を避けるため出力を抑えると説明され、英語でも非致死性の電圧設定が記載されていました。これは以前の人物紹介の説明で、正式版の装備画面を新たに検証したものではありません。"
           },
           {
             "en": "This confirms an equipment description, but it supplies no stun probability, damage multiplier, Reactor attribute or full skill list. The word “electric” alone cannot establish a launch-build elemental classification or a crowd-control role. Use the combat reference for the separately announced parry, execution and resonance systems.",
@@ -54,7 +70,10 @@
       },
       {
         "id": "localized-names",
-        "heading": { "en": "Lorin, ローレン and the official title", "ja": "英語名Lorinと公式の称号" },
+        "heading": {
+          "en": "Lorin, ローレン and the official title",
+          "ja": "英語名Lorinと公式の称号"
+        },
         "paragraphs": [
           {
             "en": "The English page lists “Lorin (Chief Inspector)” and the epithet “The Indispensable.” The Japanese page uses ローレン・警視長 and 欠かせない存在. These are the same profile across the two official localizations, so searching only for a literal spelling of the English name can miss the Japanese entry.",

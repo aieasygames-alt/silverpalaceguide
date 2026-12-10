@@ -497,14 +497,16 @@
     "sourceId": "official-overture-en",
     "sourceIds": [
       "official-overture-en",
-      "official-overture-ja"
+      "official-overture-ja",
+      "official-launch-preview-en",
+      "official-launch-preview-ja"
     ],
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-12-06",
     "category": "items",
-    "guide": "tools/event-rewards",
+    "guide": "guides/gacha-currencies-banners",
     "definition": {
-      "en": "Listed in the event pool as ×1 per entry, with 1 pool entry. Upgrade costs are not established by the event rules.",
-      "ja": "イベントの1枠につき×1、全1枠。育成費用はイベントルールからは確認できません。"
+      "en": "A Shot currency also listed as a single entry in the pre-launch event pool. The December 5 preview shows it as one option for exchanging 160 Reactor Crystals; check the current banner before spending.",
+      "ja": "事前イベントにも1枠がある弾。12月5日の公式まとめでは、結晶160個で交換できる選択肢の一つです。使う前に対象ガチャを確認してください。"
     }
   },
   {
@@ -703,6 +705,60 @@
     "definition": {
       "en": "A loose coalition of smaller gangs in High Peers. The English name appears in the official article’s gang illustration; the Japanese name is in its paired caption.",
       "ja": "ハイ・ピアーズ地区で活動する複数の中小ギャングの緩やかな連合。英語記事の画像見出し「Stonefall Syndicate」と日本語の対応説明を照合しています。"
+    }
+  },
+  {
+    "id": "reactor-crystal",
+    "en": "Reactor Crystal",
+    "ja": "リアクター結晶",
+    "kind": "official",
+    "sourceId": "official-launch-preview-en",
+    "sourceIds": [
+      "official-launch-preview-en",
+      "official-launch-preview-ja"
+    ],
+    "checkedAt": "2026-12-06",
+    "category": "items",
+    "guide": "guides/gacha-currencies-banners",
+    "definition": {
+      "en": "The December 5 launch preview gives an exchange rate of 160 crystals for one Judgement Shot, Deduction Shot or Simulation Shot. Choose the ticket type for the intended banner.",
+      "ja": "12月5日の公式まとめでは、結晶160個で精査弾・解明弾・推理弾のいずれか1個と交換可能。対象ガチャに合う種類を確認します。"
+    }
+  },
+  {
+    "id": "judgement-shot",
+    "en": "Judgement Shot",
+    "ja": "精査弾",
+    "kind": "official",
+    "sourceId": "official-launch-preview-en",
+    "sourceIds": [
+      "official-launch-preview-en",
+      "official-launch-preview-ja"
+    ],
+    "checkedAt": "2026-12-06",
+    "category": "items",
+    "guide": "guides/gacha-currencies-banners",
+    "definition": {
+      "en": "One of three Shot currencies shown in the December 5 launch preview. The announced exchange rate is 160 Reactor Crystals for one Shot of a chosen type; check the current banner’s accepted currency.",
+      "ja": "12月5日の公式まとめで紹介された3種類の弾の一つ。結晶160個で選んだ種類の弾1個と交換可能。使用先は各ガチャの表示で確認します。"
+    }
+  },
+  {
+    "id": "deduction-shot",
+    "en": "Deduction Shot",
+    "ja": "解明弾",
+    "kind": "official",
+    "sourceId": "official-launch-preview-en",
+    "sourceIds": [
+      "official-launch-preview-en",
+      "official-launch-preview-ja"
+    ],
+    "checkedAt": "2026-12-06",
+    "category": "items",
+    "guide": "guides/gacha-currencies-banners",
+    "definition": {
+      "en": "One of three Shot currencies in the December 5 launch preview. It is a different localized name from Simulation Shot (推理弾); check the actual ticket requested by a banner.",
+      "ja": "12月5日の公式まとめにある弾の一つ。Simulation Shot（推理弾）とは異なる名称です。ガチャで必要な弾の表示を確認します。"
     }
   }
 ]

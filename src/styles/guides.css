@@ -8,7 +8,7 @@
 .guide-contents a { display: flex; align-items: baseline; gap: 12px; padding: 10px 0; text-decoration: none; font-size: 12px; line-height: 1.65; overflow-wrap: anywhere; }
 .guide-contents a:hover { color: var(--copper); text-decoration: underline; }
 .guide-contents a > span { font: 600 15px var(--serif); color: var(--copper); flex-shrink: 0; }
-.guide-article h2 { scroll-margin-top: 24px; }
+.guide-article h2 { scroll-margin-top: 24px; overflow-wrap: anywhere; }
 .guide-section-anchor { scroll-margin-top: 24px; }
 .guide-section-anchor:first-child + h2 { margin-top: 0; }
 .guide-article h2:target { border-left: 3px solid var(--copper); padding-left: 16px; }

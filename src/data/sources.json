@@ -237,5 +237,110 @@
     ],
     "limitations": "Only the initially displayed English Detective profile re-read in this check. Does not establish skills, identity selection rules or a separate personal name.",
     "assets": "Factual reference; independently summarized."
+  },
+  {
+    "id": "official-launch-preview-en",
+    "title": "Silver Palace — Official Launch Special Preview Information Overview (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=228",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
+    "kind": "official-website",
+    "facts": [
+      "Official illustrated launch overview: Burned to Cinders dated 2026-12-14 to 2027-01-24; subsequent version announced for 2027-01-25.",
+      "SILVERPALACE1214 redeemable on the official website following launch on December 14 until December 21 23:59 UTC+8; one use per character; rewards through mail valid for 30 days.",
+      "160 Reactor Crystals exchange for one Judgement Shot, Deduction Shot or Simulation Shot.",
+      "Limited-Time Repertoire previews feature Cinderella and Red Rose; separate Limited-Time Monologue cards and a Debut Performance with a 5-star character within 50 Revelations."
+    ],
+    "limitations": "Pre-launch announcement, not gameplay verification. The illustrated overview does not provide complete banner rates, carryover rules, equipment mechanics, final device requirements or an exact server-opening hour. Do not infer each banner duration from the version duration. Gameplay-relevant reward, currency and banner panels inspected in the EN and JA illustrated overviews.",
+    "assets": "Primary factual reference. Original infographics archived privately; independently written summaries, no full infographic republished."
+  },
+  {
+    "id": "official-launch-preview-ja",
+    "title": "Silver Palace — Official Launch Special Preview Information Overview (JA)",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
+    "kind": "official-website",
+    "facts": [
+      "Official illustrated launch overview: Burned to Cinders dated 2026-12-14 to 2027-01-24; subsequent version announced for 2027-01-25.",
+      "SILVERPALACE1214 redeemable on the official website following launch on December 14 until December 21 23:59 UTC+8; one use per character; rewards through mail valid for 30 days.",
+      "160 Reactor Crystals exchange for one Judgement Shot, Deduction Shot or Simulation Shot.",
+      "Limited-Time Repertoire previews feature Cinderella and Red Rose; separate Limited-Time Monologue cards and a Debut Performance with a 5-star character within 50 Revelations."
+    ],
+    "limitations": "Pre-launch announcement, not gameplay verification. The illustrated overview does not provide complete banner rates, carryover rules, equipment mechanics, final device requirements or an exact server-opening hour. Do not infer each banner duration from the version duration. Gameplay-relevant reward, currency and banner panels inspected in the EN and JA illustrated overviews.",
+    "assets": "Primary factual reference. Original infographics archived privately; independently written summaries, no full infographic republished."
+  },
+  {
+    "id": "official-preload-20261205",
+    "title": "Silver Palace — official launch overview and pre-download announcement",
+    "url": "https://x.com/SilverPalace_EN/status/2129187782744523076",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
+    "kind": "official-social",
+    "facts": [
+      "Official account announces global launch on 2026-12-14 and pre-downloads available on 12/11.",
+      "Links the official English information overview and official onelink download destination."
+    ],
+    "limitations": "Date announcement only. No exact preload hour, platform-by-platform release schedule, final storage requirement or account-transfer rules established.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-equipment-cbt2",
+    "title": "Silver Palace Game Wiki — Equipment system overview (community CBT2 reference)",
+    "url": "https://silverpalacegame.wiki/guides/equipment-system-overview/",
+    "publisher": "Silver Palace Game Wiki — independent community site",
+    "checkedAt": "2026-12-06",
+    "kind": "community-guide",
+    "facts": [
+      "Community overview distinguishes Motives, Implements, Epiphanies and Catalysts, with behavior explicitly attributed to CBT2. Used only for attributed high-level terminology in an editorial reference."
+    ],
+    "limitations": "Secondary source; source-specific gameplay observations have not been independently reproduced. Page shows inconsistent November verification dates and no primary links for its numerical claims. Not used to establish final launch slots, stats, farming, costs, drop rates or best builds. Japanese descriptions in our guide are editorial translations, not verified official localized names.",
+    "assets": "Link and independently summarized high-level concepts only; no copied imagery, tables or numeric examples."
+  },
+  {
+    "id": "lorin-en-20261206",
+    "title": "Silver Palace — Lorin introduction (EN, 6 December check)",
+    "url": "https://silverpalace.elementagames.com/en-us/roles",
+    "publisher": "Elementa",
+    "checkedAt": "2026-12-06",
+    "kind": "official-website",
+    "facts": [
+      "Lorin (Chief Inspector), The Indispensable: mature and capable chief inspector of the River Constabulary, tasked with upholding order in High Peers. Dutiful, kind, concerned for citizens and visibly tired."
+    ],
+    "limitations": "Current English Lorin biography only. Japanese webpage not reverified in this check; Japanese summary is our translation. This shorter biography does not repeat the earlier partnership or electric-glove descriptions and does not establish a full combat kit.",
+    "assets": "Factual reference; independently summarized."
+  },
+  {
+    "id": "official-35m-en",
+    "title": "Silver Palace — 35 million pre-registrations milestone and pre-download notice (EN)",
+    "url": "https://x.com/SilverPalace_EN/status/2130875159691293065",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-10",
+    "kind": "official-social",
+    "facts": [
+      "Silver Palace surpassed 35 million pre-registrations across all platforms, unlocking all pre-registration milestone rewards for in-game mail claim following official launch: Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent.",
+      "Reconfirms global launch on 14 December and pre-download availability on 11 December."
+    ],
+    "limitations": "Social announcement only. No exact pre-download hour, server-opening hour, final storage size, system requirements or cross-save rules supplied. Unauthenticated X view limited to the five most recent profile posts; official website checked 10 December showed no news item after id=228 and no live PC download button yet.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-35m-ja",
+    "title": "白銀の城 — 事前登録3,500万人達成報酬・事前ダウンロード告知（日本語）",
+    "url": "https://x.com/SilverPalace_JA/status/2130875151625736624",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-10",
+    "kind": "official-social",
+    "facts": [
+      "Pre-registrations exceeded 35 million across all platforms, unlocking all milestone rewards via in-game mail after launch: オンス×80,000, 『万物の研究』発展×10, 推理弾×20 and コーディリア・不良生徒.",
+      "Reconfirms 14 December simultaneous global release and 11 December pre-download start."
+    ],
+    "limitations": "Social announcement only. No exact pre-download hour, server-opening hour, final storage size, system requirements or cross-save rules supplied. Unauthenticated X view limited to the five most recent profile posts; official Japanese news checked 10 December showed no article after id=229.",
+    "assets": "Factual reference only."
   }
 ]

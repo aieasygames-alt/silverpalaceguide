@@ -2,18 +2,45 @@
 translationId: development-updates
 locale: ja
 slug: development-updates
-title: '白銀の城の開発情報：二分法テストの改善方針を読む'
-summary: '8月の公式フィードバックを整理。バックログ、戦闘情報の表示、痕跡ライト、シルバーリキッド・ペガサスについて、改善計画と実装確認を区別します。'
+title: '白銀の城の最新情報：12月5日リリース直前番組'
+summary: '12月11日の事前ダウンロード、リリース版の日程、ガチャ予告、引換コードを公式情報から整理。過去のテスト改善方針も区別して掲載します。'
 category: field-notes
 status: published
 verification: official-announcement
-gameVersion: '2026年8月22日の開発方針 / 正式版のパッチノートではありません'
-updatedAt: '2026-11-24'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031]
+gameVersion: '12月5日のリリース予告と8月のテスト改善方針'
+updatedAt: '2026-12-10'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031]
 order: 6
 ---
+**最新の公式確認：2026年12月10日。** 12月10日の公式X投稿で**事前登録3,500万人達成報酬**のすべてが解放されたと発表され、**12月11日**の事前ダウンロードと**12月14日**の全世界同時リリースも改めて案内されました。公式サイトの最新ニュース記事は引き続き**12月5日**のまとめ（`id=228`/`id=229`）で、事前ダウンロードの開始時刻や開服時刻の個別発表はまだありません。物語の結末に触れず、準備に必要な情報を整理します。
+
+## 12月5日の番組で発表されたことは？
+
+| 発表 | 準備のポイント |
+| --- | --- |
+| 事前ダウンロード：12月11日 | 当日は公式クライアントや利用地域のストアを確認。日付の告知だけでは開始時刻は確定しません |
+| リリース版の日程 | 2026年12月14日〜2027年1月24日。バージョン期間であり、開服時刻や全ガチャの開催期間を示すものではありません |
+| 次のバージョン | 2027年1月25日開始予定 |
+| 期間限定のキャラクター予告 | シンデレラ、レッドローズを掲載。[ガチャと通貨のガイド](../gacha-currencies-banners/)へ |
+| 引換コード：SILVERPALACE1214 | 12月14日のサービス開始後から、12月21日23:59 UTC+8まで。[コードと交換条件](../redeem-codes/)へ |
+| 奇事件の追加予告 | 英語版では The Séance Mystery を「Available Soon」と掲載。正確な開始日や解法は示されていません |
+| 事前登録3,500万人報酬（12月10日） | 正式サービス開始後の**ゲーム内メール**で受取可能：**オンス×80,000**、**『万物の研究』発展×10**、**推理弾×20**、**コーディリア・不良生徒** |
+
+出典：[英語公式まとめ](https://silverpalace.elementagames.com/en-us/newsDetail?id=228)、[日本語公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、[公式の事前ダウンロード告知](https://x.com/SilverPalace_EN/status/2129187782744523076)、[12月10日の3,500万人達成告知](https://x.com/SilverPalace_JA/status/2130875151625736624)（[英語告知](https://x.com/SilverPalace_EN/status/2130875159691293065)）。いずれもリリース前の発表内容です。
+
+## リリースまでに何をすればいい？
+
+1. [ダウンロード先と端末の確認事項](../platforms-downloads/)を確認する。
+2. 「難事件発生」の抽選は12月14日00:59 JSTまでに済ませ、[別に設定された受け取り期限](../mystery-unveiled/)も確認する。
+3. [引換コード](../redeem-codes/)を控え、サービス開始後に受取先とメールを確認する。
+4. 通貨の交換前にガチャの区分を確認する。公式まとめには交換比率がありますが、保底の引き継ぎ条件の全容はありません。
+
+## 8月のテスト改善方針アーカイブ
+
+以下は**8月22日の開発方針**を整理した過去の資料です。12月の番組が公開されたことだけで、個々の改善がすべて実装済みとは判断しません。現在の日程は[リリース情報](../launch-preparation/)をご覧ください。
+
 Elementaの**2026年8月22日「二分法テスト」フィードバックと最適化**は、次の開発で重点的に取り組む戦闘、ストーリー、オープンワールド、パフォーマンスの改善方針をまとめたものです。テストへの意見を受けた計画であり、正式版で確認できた変更の一覧ではありません。
 
 この記事では、発表に書かれている内容と、その後の実装告知やプレイ検証が必要な内容を区別します。システムと開発方針を扱い、事件の解答には触れません。

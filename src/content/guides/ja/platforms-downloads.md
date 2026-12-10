@@ -3,28 +3,28 @@ translationId: platforms-downloads
 locale: ja
 slug: platforms-downloads
 title: '白銀の城のダウンロード先・対応機種・動作環境'
-summary: 'PC・PS5・iOS・Androidの公式リンク、動作環境の確認方法、事前ダウンロード・Steam・クロスセーブの未確認事項をまとめます。'
+summary: '白銀の城の事前ダウンロードは12月11日予定。PC・PS5・iOS・Androidの公式リンク、端末・容量・アカウントの確認事項を整理します。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: リリース前の公式発表
-updatedAt: '2026-11-29'
-revision: 4
-sourceRevision: 3
-sourceIds: [elementa-launch-20261031, official-global, official-ja-web]
+gameVersion: '公式プラットフォーム案内と12月11日の事前ダウンロード告知'
+updatedAt: '2026-12-10'
+revision: 6
+sourceRevision: 5
+sourceIds: [elementa-launch-20261031, official-global, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
 order: 2
 ---
 **PC版の案内：** 引用した発表のPC向けリンクは[公式サイト](https://silverpalace.elementagames.com/ja-jp/)と[Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb)です。**Steamでの配信は当ガイドでは未確認です。** 詳細は[Steamの説明](#白銀の城はsteamで配信される)へ。
 
 ## ストア・端末の確認表
 
-出典：[Elementaの10月31日発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)。**2026年11月29日再確認**。以下のリンクは発表にある案内先で、各アカウントからの利用可否を実測したものではありません。
+**事前ダウンロードは12月11日開始予定**で、[12月5日の公式告知](https://x.com/SilverPalace_EN/status/2129187782744523076)と[12月10日の公式投稿](https://x.com/SilverPalace_JA/status/2130875151625736624)でも案内されています（**12月10日確認**）。12月10日時点で公式サイトトップは事前登録と4ストア（Google Play、App Store、Epic Games Store、PS5）への導線のみで、PC版の直接ダウンロードボタン、開始時刻、公式の容量・動作環境一覧はまだ公開されていません。以下のストアリンクは11月29日確認の10月発表に基づき、各アカウントでの利用可否を実測したものではありません。
 
 | 項目 | インストール前に確認すること |
 | --- | --- |
 | 対応機種 | PC・PS5・iOS・Androidを発表 |
 | 今インストールできる？ | 利用地域のストアで表示される操作を確認。事前登録・事前ダウンロード・インストールは別の状態 |
-| 事前ダウンロード・容量 | 引用した発表には全日程と最終容量の記載なし |
+| 事前ダウンロード・容量 | **12月11日**を発表。開始時刻・機種別の日程・最終容量は最新の公式案内で確認 |
 | Steam | 当ガイドでは未確認。発表済みPC向け案内は上の公式リンクへ |
 | 地域 | 下のPSリンクは米国向け。モバイルなどもアカウント・ストアの地域で異なる場合あり |
 | 動作環境 | 最新ストアでOS・構成・容量・端末対応を確認。当ガイドでは正式版の全仕様は未確認 |
@@ -50,7 +50,16 @@ PlayStationのリンクは、発表文に掲載された米国向けストアで
 
 **掲載や事前登録のリンクだけでは、今すぐダウンロード・プレイできるとは判断できません。** アカウントの地域に対応する公式ストアを開き、現在表示されている操作が事前登録、事前ダウンロード、インストールのどれなのか確認しましょう。事前ダウンロードが可能でも、サーバーの開始時刻は別です。
 
-引用したリリース発表だけでは、事前ダウンロードの全日程や最終的な容量は確認できていません。最初のプレイを予定するときは、[リリース日・開始時刻の案内](../launch-preparation/)もご確認ください。
+**事前ダウンロードは12月11日予定です。** 12月10日時点の公式告知には正確な時刻、機種別の全日程、最終容量がなく、公式サイトにもPCダウンロードボタンはまだ表示されていません。[リリース日・開始時刻の案内](../launch-preparation/)も確認してください。
+
+## 事前ダウンロードの前に確認することは？
+
+1. 公式サイトや利用地域のストアを開き、ボタンが事前登録・事前ダウンロード・インストールのどれかを確認する。
+2. 最新の動作環境を端末と照合し、ランチャーが指定する展開・インストール用の空き容量も確認する。
+3. 連携前に利用するアカウントと地域を決め、[イベント報酬](../mystery-unveiled/)と[引換コード](../redeem-codes/)の受取先を確認する。
+4. ダウンロード完了後も、サーバーの開始案内を確認してからプレイする。
+
+これは準備のチェックリストです。日付告知だけでは、PC・モバイルの固定容量や全地域の同時ダウンロード開始は保証されません。
 
 ## 白銀の城はSteamで配信される？
 

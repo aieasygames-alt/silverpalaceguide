@@ -8,9 +8,9 @@ category: field-notes
 status: published
 verification: official-announcement
 gameVersion: 'July combat preview and August feedback plans; launch behavior unverified'
-updatedAt: '2026-11-29'
-revision: 5
-sourceRevision: 5
+updatedAt: '2026-12-06'
+revision: 6
+sourceRevision: 6
 sourceIds: [official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
 order: 3
 ---
@@ -81,6 +81,8 @@ The **22 August feedback** also names **Catalysts / 触媒** alongside Reactors 
 The [Alf introduction](../../characters/#alf) gives a concrete use of a Reactor. It does not say that her weapon change is triggered by filling the resonance meter. Connecting those two descriptions into one activation rule would require further evidence.
 
 Likewise, the [event rules](../mystery-unveiled/) confirm a reward’s name and type, rather than its equip slot, compatible characters, stats or relationship to a Reactor. A 4-star Motive reward is not a 4-star character reward. Keep that distinction when recording event entries or comparing character introductions; a recommended loadout needs additional equipment documentation.
+
+For the separate equipment categories, use the [equipment terminology guide](../equipment-system/). Before exchanging resources for a character or Motive preview, read the [banner and currency guide](../gacha-currencies-banners/).
 
 <div class="guide-section-anchor" id="casual-mode-is-an-announced-option"></div>
 

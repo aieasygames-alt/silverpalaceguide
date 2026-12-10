@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Pre-launch orientation; July beta mechanics labeled separately'
-updatedAt: '2026-11-29'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+updatedAt: '2026-12-06'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
 order: 0
 ---
 New to **Silver Palace**? Start with the question you need answered now, then follow the relevant reference. The order below is our editorial suggestion. It is based on official announcements and labeled beta previews, rather than a tested opening-hour walkthrough.
@@ -22,7 +22,7 @@ If you want to understand the setting and the game’s overall structure first, 
 
 **Status checked 29 November 2026:** the [official homepage](https://silverpalace.elementagames.com/en-us/home) presents pre-registration, and the [web event](../mystery-unveiled/) is within its published draw period. Registering or drawing web rewards does not itself grant access to the game.
 
-The cited release announcement schedules launch for **14 December 2026 (UTC+8)** without an opening hour. This guide has not verified a currently open beta enrollment. July test articles describe that earlier test; use a current official recruitment notice, eligibility rules and dates to establish any new test access. See [launch status](../launch-preparation/) and [official store options](../platforms-downloads/) before downloading.
+The latest official announcements schedule **pre-downloads for 11 December** and launch for **14 December 2026 (UTC+8)** without an opening hour. These date announcements were checked on 6 December. This guide has not verified a currently open beta enrollment. July test articles describe that earlier test; use a current official recruitment notice, eligibility rules and dates to establish any new test access. See [launch status](../launch-preparation/) and [official store options](../platforms-downloads/) before downloading.
 
 ## Quick start: five things to check first
 
@@ -45,6 +45,12 @@ Elementa announced **14 December 2026 (UTC+8)** as the global launch date, on PC
 Before downloading or linking accounts, confirm three things on current official pages: device compatibility, the opening time for your region, and the account rules for any platforms you plan to use. Neither a PC listing nor the announcement's platform list establishes cross-save or purchase-transfer rules.
 
 If you joined **Mystery Unveiled**, record what you actually drew in the [event reward worksheet](../../tools/event-rewards/). The official rules allow up to six drawn **entries** to be claimed; identical item names can occupy separate entries. Drawing, planning a selection and claiming are different actions. Claiming must be completed on the official event site after creating the receiving game character. Read the [full event rules summary](../mystery-unveiled/) before making that one-time choice.
+
+## Before spending: separate codes, banners and equipment
+
+Keep [SILVERPALACE1214](../redeem-codes/) for redemption after launch; it is separate from your six-entry web-event claim. Its 1,600 Reactor Crystals represent ten exchanges at the announced rate, rather than ten tickets of every type.
+
+Read the [banner and currency guide](../gacha-currencies-banners/) before converting crystals. Character previews and Motive previews are separate, and the beginner guarantee does not establish a selectable 5-star. The [equipment reference](../equipment-system/) separates official Motive reward names from attributed CBT2 community terminology; wait for current item effects and costs before planning upgrades.
 
 ## Your first fight: look for two different openings
 

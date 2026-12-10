@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: 'Official pre-launch event / checked 29 November 2026'
-updatedAt: '2026-11-29'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-overture-en, official-overture-ja]
+updatedAt: '2026-12-06'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205]
 order: 0
 ---
 **At a glance · rules rechecked 29 November 2026**
@@ -24,6 +24,12 @@ order: 0
 | Final confirmation | **Once only, up to six drawn entries**; items and recipient cannot be changed afterward |
 
 Already drew items but cannot claim? Check the [claim steps](#how-do-i-claim-my-mystery-unveiled-rewards): you need a game character and the post-launch claim window. Drawing alone does not deliver rewards. [Open the official event](https://silverpalace.elementagames.com/special/overture/) or [plan your six entries](../../tools/event-rewards/).
+
+## A separate launch code to keep track of
+
+The 5 December preview announces [SILVERPALACE1214](../redeem-codes/), redeemable on the official website after launch until **21 December, 23:59 UTC+8**. Code rewards arrive through game mail. This is separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline.
+
+Before launch, finish draws and record the receiving account. After launch, create/check the character and complete each official claim separately. The [launch checklist](../launch-preparation/) now also includes the announced **11 December** pre-download date.
 
 <div class="guide-section-anchor" id="keep-the-two-deadlines-separate"></div>
 

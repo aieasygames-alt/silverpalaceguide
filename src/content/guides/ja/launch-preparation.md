@@ -3,36 +3,38 @@ translationId: launch-preparation
 locale: ja
 slug: launch-preparation
 title: '白銀の城のリリース日・開始時刻・対応プラットフォーム'
-summary: '2026年12月14日のリリース予定、開始時刻の未確認事項、対応プラットフォームと事前イベントの期限を整理します。'
+summary: '白銀の城は12月14日リリース、事前ダウンロードは12月11日予定。開始時刻、対応機種、引換コードとイベント報酬の期限を分けて確認できます。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: リリース前の公式発表
-updatedAt: '2026-11-29'
-revision: 5
-sourceRevision: 4
-sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web]
+gameVersion: '10月の発売発表と12月5日のリリース直前番組'
+updatedAt: '2026-12-10'
+revision: 7
+sourceRevision: 6
+sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
 order: 1
 ---
 ## リリース情報：日付があるもの・確認が必要なもの
 
-**2026年11月29日**に[10月31日のリリース発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)と[公式イベントルール](https://silverpalace.elementagames.com/special/overture/)を再確認しました。公式サイトは事前登録を案内しています。以下は、この資料で確認できる範囲です。
+**12月10日確認：** [12月5日の公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、[事前ダウンロード告知](https://x.com/SilverPalace_EN/status/2129187782744523076)、[12月10日の事前登録3,500万人達成告知](https://x.com/SilverPalace_JA/status/2130875151625736624)により、**12月11日**の事前ダウンロードと**12月14日（UTC+8）**のリリースが改めて案内され、達成報酬（**オンス×80,000**、**『万物の研究』発展×10**、**推理弾×20**、**コーディリア・不良生徒**）をリリース後のゲーム内メールで受け取れることが発表されました。12月10日時点で公式サイトに12月5日以降の新規記事はなく、事前ダウンロード時刻や開服時刻の記載もまだありません。イベントの期限は11月29日確認の公式ルールに基づきます。
 
 | 項目 | 発表済みの内容・次の確認先 |
 | --- | --- |
 | リリース日 | <strong>2026年12月14日（UTC+8）</strong>を発表。引用した発表にサーバー開始時刻の記載はなし |
-| 事前ダウンロード | この発表には全日程の記載なし。利用地域の最新ストアで確認 |
+| 事前ダウンロード | **2026年12月11日**を発表。開始時刻と機種別の全日程は、この日付告知に記載なし |
 | PC・Steam | 公式PCサイトとEpic Games Storeへの案内あり。Steam配信は当ガイドで未確認。[PCリンクとSteamの説明](../platforms-downloads/#白銀の城はsteamで配信される) |
 | 地域・動作環境 | 対応機種は発表済み。地域別の提供、正式版の構成・容量は該当ストアの最新情報で確認 |
 | クロスセーブ・クロスプレイ | アカウント、進捗、購入内容の引き継ぎ条件の全容は、この発表では確認できず |
 
-### 3つの日程を分けて確認
+### 準備と受け取りの日程を確認
 
-1. **抽選終了：12月14日00:59 JST**（12月13日23:59 UTC+8）。抽選アイテムはこの期限までに使用します。
-2. **発表されたリリース日：12月14日（UTC+8）**。引用した発表に開始時刻がないため、午前0時開始とは判断できません。受け取りは正式サービス開始後です。
-3. **報酬受け取り終了：12月29日11:00 JST**（同日10:00 UTC+8）。公式イベントへ戻り、一度だけの手動受け取りを完了します。
+1. **事前ダウンロード：12月11日。** 公式クライアントや利用地域のストアを確認。ダウンロードだけではゲーム開始にはなりません。
+2. **抽選終了：12月14日00:59 JST**（12月13日23:59 UTC+8）。抽選アイテムはこの期限までに使用します。
+3. **発表されたリリース日：12月14日（UTC+8）**。引用した発表に開始時刻がないため、午前0時開始とは判断できません。受け取りは正式サービス開始後です。
+4. **引換コード終了：12月22日00:59 JST。** [SILVERPALACE1214](../redeem-codes/)はサービス開始後に交換できます。事前イベントとは別です。
+5. **報酬受け取り終了：12月29日11:00 JST**（同日10:00 UTC+8）。公式イベントへ戻り、一度だけの手動受け取りを完了します。
 
-条件は[イベントガイド](../mystery-unveiled/)、ストア選びと端末の確認は[対応機種ガイド](../platforms-downloads/)をご覧ください。
+解放された**事前登録3,500万人達成報酬**（オンス×80,000、『万物の研究』発展×10、推理弾×20、コーディリア・不良生徒）はリリース後の**ゲーム内メール**で配布され、`SILVERPALACE1214` や「難事件発生」の手動受け取りとは別手続きです。条件は[イベントガイド](../mystery-unveiled/)、ストア選びと端末の確認は[対応機種ガイド](../platforms-downloads/)をご覧ください。
 
 <div class="guide-section-anchor" id="日付と詳細を確認しましょう"></div>
 

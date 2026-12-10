@@ -3,36 +3,38 @@ translationId: launch-preparation
 locale: en
 slug: launch-preparation
 title: 'Silver Palace release date, launch time & platforms'
-summary: 'The announced 14 December 2026 release date, what remains unconfirmed about opening times, supported platforms and pre-launch event deadlines.'
+summary: 'Silver Palace launches December 14, with pre-downloads announced for December 11. Check launch-time status, platforms, code expiry and event claim deadlines.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: Pre-launch announcement
-updatedAt: '2026-11-29'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global]
+gameVersion: 'October release announcement and 5 December launch preview'
+updatedAt: '2026-12-10'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
 order: 1
 ---
 ## Launch status: what has a date?
 
-The [31 October release announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026) and [official event rules](https://silverpalace.elementagames.com/special/overture/) were rechecked on **29 November 2026**. The current official site still presents pre-registration. These sources establish the following:
+Checked **10 December**: the [5 December launch preview](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [official pre-download post](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December 35M pre-registration milestone post](https://x.com/SilverPalace_EN/status/2130875159691293065) reconfirm **11 December** pre-downloads and **14 December (UTC+8)** launch, while unlocking all pre-registration milestone rewards (**Ounces ×80,000**, **The Science of All Things: Volume III ×10**, **Simulation Shot ×20** and **Cordelia | Delinquent**) for in-game mail claim after launch. As of 10 December, the official website shows no new news article after 5 December and no exact preload or server-opening hour. Event deadlines below come from the rules checked 29 November.
 
 | Check | Confirmed status / next step |
 | --- | --- |
 | Release date | **14 December 2026 (UTC+8)**, announced; exact server-opening hour is not supplied by the cited announcement |
-| Preload | No full schedule in that announcement; check your region’s current store listing |
+| Preload | **11 December 2026**, announced; exact hour and platform-by-platform rollout not supplied in the date announcement |
 | PC / Steam | Official PC site and Epic Games Store linked; Steam release unverified here. [PC links and Steam answer](../platforms-downloads/#is-silver-palace-on-steam) |
 | Regional availability / requirements | Platform list confirmed; individual regions, final specs and storage need the applicable store’s current details |
 | Cross-save / cross-play | Full account, progress and purchase-transfer rules not established by that announcement |
 
-### Three dates to keep separate
+### Preparation dates to keep separate
 
-1. **Draws end: 13 December, 23:59 (UTC+8).** Finish using event draw currencies before this cutoff.
-2. **Announced game release: 14 December (UTC+8).** The opening hour is still absent from the cited announcement; claiming begins after launch, not at an inferred midnight.
-3. **Reward claims end: 29 December, 10:00 (UTC+8).** Return to the official event and complete the one-time manual claim.
+1. **Pre-downloads: 11 December.** Check the official client or regional store; downloading does not open the game servers.
+2. **Draws end: 13 December, 23:59 (UTC+8).** Finish using event draw currencies before this cutoff.
+3. **Announced game release: 14 December (UTC+8).** The opening hour is still absent from the cited announcement; claiming begins after launch, not at an inferred midnight.
+4. **Redemption code ends: 21 December, 23:59 (UTC+8).** Use [SILVERPALACE1214](../redeem-codes/) after launch; this is separate from the web event.
+5. **Web-event reward claims end: 29 December, 10:00 (UTC+8).** Return to the official event and complete the one-time manual claim.
 
-The [event guide](../mystery-unveiled/) explains the claim conditions; the [platform guide](../platforms-downloads/) is for choosing a store and checking your device.
+The unlocked **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent) are distributed via **in-game mail after launch**—separate from both `SILVERPALACE1214` and Mystery Unveiled's manual claim. The [event guide](../mystery-unveiled/) explains the claim conditions; the [platform guide](../platforms-downloads/) is for choosing a store and checking your device.
 
 <div class="guide-section-anchor" id="mark-the-date-check-the-details"></div>
 

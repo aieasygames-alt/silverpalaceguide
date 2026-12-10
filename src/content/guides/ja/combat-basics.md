@@ -8,9 +8,9 @@ category: field-notes
 status: published
 verification: official-announcement
 gameVersion: '7月の戦闘紹介と8月の改善方針 / 正式版は未検証'
-updatedAt: '2026-11-29'
-revision: 5
-sourceRevision: 5
+updatedAt: '2026-12-06'
+revision: 6
+sourceRevision: 6
 sourceIds: [official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
 order: 3
 ---
@@ -81,6 +81,8 @@ order: 3
 [フウの紹介](../../characters/#alf)は、リアクターの使い方の具体例です。ただし、共振値が満タンになると武器が切り替わるとは書かれていません。2つの説明を一つの発動条件としてつなぐには、追加の根拠が必要です。
 
 同様に、[イベントルール](../mystery-unveiled/)から分かるのは報酬の名称と種類です。装備枠、対応キャラクター、能力値、リアクターとの関係までは確認できません。★4モーティヴの報酬は、★4キャラクターの報酬とは別です。イベントの記録や人物紹介の比較では区別し、おすすめ装備の判断には追加の装備資料を使う必要があります。
+
+装備の分類は[装備用語ガイド](../equipment-system/)へ。人物やモーティヴの予告に向けて通貨を交換する前に、[ガチャと通貨のガイド](../gacha-currencies-banners/)もご覧ください。
 
 <div class="guide-section-anchor" id="シンプルモードという選択肢"></div>
 

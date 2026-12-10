@@ -3,28 +3,28 @@ translationId: platforms-downloads
 locale: en
 slug: platforms-downloads
 title: 'Silver Palace download links, platforms & requirements'
-summary: 'Find the announced PC, PS5, iOS and Android links, check system requirements and see which preload, Steam and cross-save details remain unverified here.'
+summary: 'Silver Palace pre-downloads are announced for December 11. Find official PC, PS5, iOS and Android links, device checks and account preparation.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: Pre-launch announcement
-updatedAt: '2026-11-29'
-revision: 3
-sourceRevision: 3
-sourceIds: [elementa-launch-20261031, official-global]
+gameVersion: 'Official platform links and 11 December pre-download announcement'
+updatedAt: '2026-12-10'
+revision: 5
+sourceRevision: 5
+sourceIds: [elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
 order: 2
 ---
 **PC answer first:** the cited launch announcement directs PC players to the [official website](https://silverpalace.elementagames.com/en-us/) and [Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb). **A Steam release has not been verified for this guide.** See the [Steam explanation](#is-silver-palace-on-steam) below.
 
 ## Store and device status
 
-Source: [Elementa’s 31 October announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026), rechecked **29 November 2026**. The links below are announcement destinations; account-specific store access has not been tested.
+Pre-downloads are reconfirmed for **11 December** across official [5 December](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December](https://x.com/SilverPalace_EN/status/2130875159691293065) posts, checked **10 December**. As of 10 December, the official website homepage still shows Pre-register and the four store buttons (Google Play, App Store, Epic Games Store and PS5) with no live PC download button, exact preload hour or official launch storage/spec table yet. Store links below come from the October announcement, checked 29 November; account-specific availability has not been tested.
 
 | Question | What to check before installing |
 | --- | --- |
 | Platforms | PC, PS5, iOS and Android are announced |
 | Can I install now? | Check the button on your region’s listing: registration, preload and install are different states |
-| Preload / download size | Complete schedule and final size not supplied by the cited announcement |
+| Preload / download size | **11 December** pre-download date announced; exact hour, platform rollout and final storage requirements still need their current official notice |
 | Steam | Unverified here; use the official PC destinations above for announced options |
 | Region | PS link below is US; mobile and other listings may vary with account/store region |
 | System requirements | Read the current listing’s OS, hardware, storage and device compatibility; this guide has no verified full launch specification |
@@ -50,7 +50,16 @@ The PlayStation link uses the US storefront supplied in the announcement. Choose
 
 **No. A listing or pre-registration link alone does not confirm that the game can be downloaded or played now.** Open the official listing for your account's region and check whether it currently offers registration, a preload or an install. A preload, if offered, is also separate from the game's server-opening time.
 
-The cited release announcement does not establish a complete preload schedule or final download size for this guide. Check the [release date and launch-time reference](../launch-preparation/) before planning your first session.
+**Pre-downloads are scheduled for 11 December.** The official date posts checked on 10 December do not give an exact hour, a complete platform rollout or final download size, and the official homepage had not switched to a live PC download button yet. Check the [release date and launch-time reference](../launch-preparation/) before planning your first session.
+
+## What should I check before pre-downloading?
+
+1. Open the official site or the store for your account’s region. Check whether the button offers pre-registration, pre-download or installation.
+2. Compare the current requirements with your device and leave room for any installation/unpacking requirement the launcher specifies.
+3. Check which account and region you intend to use before linking platforms. Keep the [event recipient](../mystery-unveiled/) and [code recipient](../redeem-codes/) in mind.
+4. Once the download finishes, consult the launcher’s opening notice; installed files do not establish server access.
+
+These are preparation checks. The date announcement does not establish a fixed PC/mobile storage number or promise that all regional storefronts change state at the same moment.
 
 ## Is Silver Palace on Steam?
 

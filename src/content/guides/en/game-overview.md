@@ -7,11 +7,11 @@ summary: 'An introduction to Silver Palace: the Detective’s return to Silverni
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official pre-launch introductions and July 2026 test previews'
-updatedAt: '2026-11-29'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
+gameVersion: 'December launch preview, official introductions and July test previews'
+updatedAt: '2026-12-06'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
 **Silver Palace is an open-world detective action RPG from Elementa.** Its official introduction combines investigations, a Victorian-inspired city and combat with real-time character switching. You play a detective returning to Silvernia, working with companions while tracing the city’s secrets.
@@ -62,7 +62,7 @@ Read the [combat guide](../combat-basics/) for the individual interactions and t
 
 The official introductions connect characters to everyday institutions and professions: police work, bartending, medicine and more. Their occupations also provide context for the equipment described in some profiles. An occupation alone does not define a gameplay class.
 
-**Lorin**, for example, is introduced as a Chief Inspector seeking the Detective’s help with the difficulties facing a new police organization. His electric glove is deliberately restrained to avoid lethal injuries. The [Lorin dossier](../../characters/lorin/) explores that background and the corresponding Japanese name, **ローレン・警視長**.
+**Lorin**, for example, is the River Constabulary’s Chief Inspector responsible for order in **High Peers** in the English biography checked on 6 December. This connects a named character to the district containing Morgue Street. The [Lorin dossier](../../characters/lorin/) separates that current description from the earlier Detective-partnership and electric-glove text, and explains the Japanese name **ローレン・警視長**.
 
 Browse all **20 dossiers covering 21 displayed identities** in the [directory](../../characters/), or use the [comparison tool](../../tools/character-compare/) to read up to three official introductions together. This is an archive of introductions, rather than a confirmed playable launch roster.
 
@@ -71,9 +71,13 @@ Browse all **20 dossiers covering 21 displayed identities** in the [directory](.
 | Question | What the launch announcement says |
 | --- | --- |
 | Global release date | 14 December 2026, UTC+8; no opening hour specified |
+| Pre-downloads | Announced for 11 December; exact hour not specified |
+| Launch version | Burned to Cinders: 14 December 2026–24 January 2027 |
 | Platforms | PC, PlayStation 5, iOS and Android |
 | Text languages | Twelve announced, including English and Japanese |
 | Game engine | Unreal Engine 5 |
+
+The December dates come from the [official launch overview](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) and [pre-download announcement](https://x.com/SilverPalace_EN/status/2129187782744523076), checked on 6 December. Version dates do not specify individual banner durations.
 
 Follow the [launch brief](../launch-preparation/) for timing and the [platform guide](../platforms-downloads/) for official store links. Region-specific availability, cross-save and device requirements need their own official confirmation; the platform list does not settle them.
 
@@ -81,4 +85,4 @@ Follow the [launch brief](../launch-preparation/) for timing and the [platform g
 
 The announcements present investigation, exploration and combat as parts of the same detective adventure. Our way of reading them is to follow a question through the city, keep track of the clues, and understand the actions available when a confrontation occurs. That is an editorial connection between the previews, rather than a mandatory quest sequence.
 
-Start with the [beginner guide](../beginner-guide/) for practical preparation. Keep the [English–Japanese glossary](../../tools/glossary/) nearby when moving between localizations. Complete case solutions, exploration routes and upgrade-cost presets will need reproducible gameplay records before they can become part of this guide.
+Start with the [beginner guide](../beginner-guide/) for practical preparation. For rewards and resource choices, read the [announced redemption code](../redeem-codes/), [gacha and currency reference](../gacha-currencies-banners/) and [equipment terminology](../equipment-system/). Keep the [English–Japanese glossary](../../tools/glossary/) nearby when moving between localizations. Complete case solutions, exploration routes and upgrade-cost presets will need reproducible gameplay records before they can become part of this guide.
