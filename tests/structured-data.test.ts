@@ -4,6 +4,7 @@ import {
   SITE_URL,
   articleGraphJsonLd,
   canonicalUrl,
+  collectionGraphJsonLd,
   sectionBreadcrumbs,
   serializeJsonLd,
   socialImageUrl,
@@ -67,4 +68,23 @@ test('webAppGraphJsonLd builds WebApplication schema and serializeJsonLd escapes
   const serialized = serializeJsonLd({ text: '</script><script>alert(1)</script>' });
   assert.equal(serialized.includes('</script>'), false);
   assert.deepEqual(JSON.parse(serialized), { text: '</script><script>alert(1)</script>' });
+});
+
+test('collectionGraphJsonLd builds CollectionPage and BreadcrumbList', () => {
+  const url = canonicalUrl('/en/characters/');
+  const data = collectionGraphJsonLd({
+    locale: 'en',
+    name: 'Silver Palace characters list: all 20 names & main character',
+    description: 'All 20 Silver Palace characters and main character names.',
+    url,
+    breadcrumbs: [
+      { name: 'Silver Palace Guide', url: canonicalUrl('/en/') },
+      { name: 'Characters', url },
+    ],
+  });
+  const [collection, breadcrumbs] = data['@graph'] as unknown as [Record<string, unknown>, Record<string, unknown>];
+  assert.equal(collection['@type'], 'CollectionPage');
+  assert.equal(collection.url, url);
+  assert.equal(collection.inLanguage, 'en');
+  assert.equal(breadcrumbs['@type'], 'BreadcrumbList');
 });

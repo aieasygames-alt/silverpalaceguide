@@ -9,14 +9,28 @@ import SourceList from '../../../components/SourceList.astro';
 import { characterProfiles } from '../../../lib/character-profiles';
 import { characterDetails, characterHref } from '../../../lib/character-details';
 import { locales, path, type Locale } from '../../../lib/i18n';
+import { SITE_NAME, canonicalUrl, collectionGraphJsonLd } from '../../../lib/structured-data';
 import '../../../styles/characters.css';
 export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
 const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
 const other = en ? 'ja' : 'en';
 const detective = characterProfiles.find((profile) => profile.id === 'detective')!;
+const title = en ? 'Silver Palace characters list: all 20 names & main character' : '白銀の城 キャラ一覧・全20名プロフィール＆主人公（探偵）まとめ';
+const description = en ? 'All 20 Silver Palace characters and main character (Detective) names in English and Japanese, with official profiles, titles, equipment and comparison tool.' : '白銀の城（Silver Palace）の登場キャラ全20名と主人公「探偵」の英日公式名・称号・装備・人物像を一覧で比較・検索できます。';
+const pageUrl = canonicalUrl(path(locale, 'characters'));
+const jsonLd = collectionGraphJsonLd({
+  locale,
+  name: title,
+  description,
+  url: pageUrl,
+  breadcrumbs: [
+    { name: SITE_NAME, url: canonicalUrl(path(locale)) },
+    { name: en ? 'Characters' : 'キャラクター', url: pageUrl },
+  ],
+});
 ---
-<Base locale={locale} title={en ? 'Characters & official profiles' : 'キャラクター・公式紹介まとめ'} description={en ? 'Meet the Silver Palace cast: official English and Japanese names, character backgrounds, equipment and combat details, with sources.' : '白銀の城のキャラクターを公式発表から紹介。英日公式名、人物像、装備、確認できる戦闘情報を出典とともに整理。'} section="characters">
+<Base locale={locale} title={title} description={description} section="characters" jsonLd={jsonLd}>
   <div class="shell" data-pagefind-body>
     <PageHeading locale={locale} eyebrow={en ? 'THE CHARACTER ARCHIVE' : 'キャラクター資料室'} title={en ? 'Silver Palace characters & names' : '白銀の城のキャラクター・名前一覧'} description={en ? 'Meet the people of Silvernia through their official introductions. English and Japanese names sit together, so a familiar face is easier to find.' : '公式のキャラクター紹介から、シルバニアの人々を知る。英語名と日本語名を併記し、気になる人物を探しやすくしました。'}/>
     <div class="roster-brief">

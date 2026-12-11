@@ -124,6 +124,35 @@ export function webAppGraphJsonLd({
   };
 }
 
+export function collectionGraphJsonLd({
+  locale,
+  name,
+  description,
+  url,
+  breadcrumbs,
+}: {
+  locale: Locale;
+  name: string;
+  description: string;
+  url: string;
+  breadcrumbs: BreadcrumbItem[];
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name,
+        description,
+        url,
+        inLanguage: locale,
+        publisher: siteOrganization(),
+      },
+      breadcrumbJsonLd(breadcrumbs),
+    ],
+  };
+}
+
 export function sectionBreadcrumbs(
   locale: Locale,
   sectionSuffix: 'guides' | 'characters' | 'tools',

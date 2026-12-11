@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '公式事前イベント / 2026年11月29日確認'
-updatedAt: '2026-12-06'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205]
+updatedAt: '2026-12-11'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
 order: 0
 ---
 **要点：2026年11月29日に英日公式ルールを再確認**
@@ -27,7 +27,7 @@ order: 0
 
 ## 引換コードと事前イベントは別の受け取り
 
-12月5日の番組では[SILVERPALACE1214](../redeem-codes/)も発表されました。サービス開始後に公式サイトで交換でき、期限は**12月22日00:59 JST**です。報酬はゲーム内メールで配布されます。最大6点を選ぶ本イベントの受け取りと、その**12月29日11:00 JST**の期限とは別です。
+12月5日の番組では[SILVERPALACE1214](../redeem-codes/)も発表されました。サービス開始後に公式サイトで交換でき、期限は**12月22日00:59 JST**です。コード報酬や**事前登録3,500万人報酬**（**コーディリア・不良生徒**、**推理弾×20**など）、**14日間の再演**ログイン特典は、最大6点を選ぶ本イベント（受取期限：**12月29日11:00 JST**）とは別の受け取りです。全体の内訳は[リリース記念特典まとめ](../launch-rewards/)に整理しています。
 
 開始前は抽選と利用アカウントの確認を済ませ、開始後はキャラクターを確認して、それぞれの公式手続きを完了してください。[リリース準備](../launch-preparation/)には、**12月11日**予定の事前ダウンロードも追加しました。
 
@@ -63,10 +63,10 @@ order: 0
 <thead><tr><th scope="col">報酬名：日本語 / English</th><th scope="col">1点の数量</th><th scope="col">点数・受け取り枠数</th><th scope="col">確認できる種類・用途</th></tr></thead>
 <tbody>
 <tr><td data-label="報酬名：日本語 / English">探求者の謎 / The Curiosity Mystery</td><td data-label="1点の数量">×1</td><td data-label="点数・受け取り枠数">1点・1枠</td><td data-label="確認できる種類・用途">★4モーティヴ。装備仕様は未確認</td></tr>
-<tr><td data-label="報酬名：日本語 / English">推理弾 / Simulation Shot</td><td data-label="1点の数量">×1</td><td data-label="点数・受け取り枠数">1点・1枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">推理弾 / Simulation Shot</td><td data-label="1点の数量">×1</td><td data-label="点数・受け取り枠数">1点・1枠</td><td data-label="確認できる種類・用途">ガチャ用通貨（12月5日公式まとめ：結晶160個＝1個）。対象ガチャの詳細は正式版で確認</td></tr>
 <tr><td data-label="報酬名：日本語 / English">『万物の研究』入門 / The Science of All Things: Volume I</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
-<tr><td data-label="報酬名：日本語 / English">策謀の紙しおり / Paper Bookmark of Conspiracy</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
-<tr><td data-label="報酬名：日本語 / English">英雄の本能 / Hero’s Instinct</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
+<tr><td data-label="報酬名：日本語 / English">策謀の紙しおり / Paper Bookmark of Conspiracy</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">ガチャ用通貨ではない。詳細な育成用途はイベントルールに未記載</td></tr>
+<tr><td data-label="報酬名：日本語 / English">英雄の本能 / Hero’s Instinct</td><td data-label="1点の数量">×10</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">ガチャ用通貨ではない。詳細な育成用途はイベントルールに未記載</td></tr>
 <tr><td data-label="報酬名：日本語 / English">オンス / Ounce</td><td data-label="1点の数量">×20,000</td><td data-label="点数・受け取り枠数">2点・2枠</td><td data-label="確認できる種類・用途">イベントルールに用途の説明はなし</td></tr>
 </tbody>
 </table>
@@ -79,7 +79,7 @@ order: 0
 
 **策謀の紙しおり**は、「難事件発生」の「手がかり」で抽選できるゲームアイテムです。公式英語名は**Paper Bookmark of Conspiracy**。抽選枠には<strong>×10が別々に2点</strong>あり、両方を獲得して選ぶと<strong>合計20個</strong>、受け取り上限6点のうち**2点分**を使います。
 
-イベントルールで確認できるのは、名称、数量、選択上限です。ゲーム内での詳しい用途や、育成1回に必要な数までは記載されていません。育成計画に使う前に、その時点のゲーム内説明を確認してください。この抽選枠で<strong>★4モーティヴ</strong>と紹介されているのは<strong>探求者の謎</strong>です。紙しおりやキャラクターのレアリティを示す表記ではありません。
+イベントルールで確認できるのは、名称、数量、選択上限です。**ガチャ用の通貨（弾）ではありません。** この抽選枠でガチャ用通貨と確認されているのは**推理弾**、<strong>★4モーティヴ</strong>と紹介されているのは<strong>探求者の謎</strong>です（`策謀の紙しおり×40` は[引換コードSILVERPALACE1214](../redeem-codes/)にも含まれます）。ゲーム内での詳しい用途や育成1回に必要な数までは記載されていないため、その時点のゲーム内説明を確認してください。
 
 <div class="guide-section-anchor" id="heros-instinct"></div>
 
@@ -87,7 +87,7 @@ order: 0
 
 **英雄の本能（Hero’s Instinct）**は、「手がかり」に<strong>×10が別々に2点</strong>あるゲームアイテム報酬です。両方を抽選で獲得して受け取り候補に選ぶと、<strong>合計20個</strong>、上限6点のうち**2枠**を使います。1点だけなら10個・1枠です。
 
-確認したイベントルールには、ゲーム内の用途、育成費用、交換価値の説明はありません。名前だけから経験値アイテムやスキル効果、選択の優先順位を判断せず、比較するときは現在のゲーム内説明を確認してください。
+**いいえ、英雄の本能はガチャ用の通貨（弾）ではありません。** この抽選枠でガチャ用通貨と確認されているのは**推理弾（Simulation Shot）**のみです（詳細は[ガチャ・通貨ガイド](../gacha-currencies-banners/)を参照）。確認したイベントルールには、英雄の本能の育成用途、費用、交換価値の説明はありません。名前だけから経験値アイテムやスキル効果、優先順位を判断せず、比較するときは現在のゲーム内説明を確認してください。
 
 <div class="guide-section-anchor" id="受け取れるのは最大6点"></div>
 

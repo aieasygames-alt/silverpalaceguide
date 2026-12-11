@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '12月のリリース予告、公式人物紹介と7月のテスト資料'
-updatedAt: '2026-12-10'
-revision: 4
-sourceRevision: 4
+updatedAt: '2026-12-11'
+revision: 5
+sourceRevision: 5
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
@@ -25,6 +25,7 @@ order: 0.5
 | 舞台 | 資源シルバーリキッドと勢力の対立が描かれる、ヴィクトリア朝風の工業都市**シルバニア** |
 | 捜査 | 事件と手がかり。7月のテスト紹介では分岐する「奇事件の再演」を個別に説明 |
 | 探索・戦闘 | 都市探索とキャラクター交代。7月の個別メカニクスはテスト時点の説明。[戦闘資料](../combat-basics/) |
+| マルチプレイ・フレンド | 現時点の公式紹介は探偵捜査・探索が中心。正式版のマルチプレイ・フレンド・クロスセーブ条件は確認待ち。[クロスプレイ・対応機種の状況](../platforms-downloads/#アカウントと複数端末での利用) |
 
 出典は[Elementaのリリース発表](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026)、[探偵の公式紹介](https://silverpalace.elementagames.com/ja-jp/roles)、以下で扱う日付付きのテスト資料です。リリース発表と英語版の主人公紹介は2026年11月29日に再確認しました。
 

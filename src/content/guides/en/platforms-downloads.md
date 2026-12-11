@@ -8,17 +8,17 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: 'Official platform links and 11 December pre-download announcement'
-updatedAt: '2026-12-10'
-revision: 5
-sourceRevision: 5
-sourceIds: [elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
+updatedAt: '2026-12-11'
+revision: 6
+sourceRevision: 6
+sourceIds: [elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
 order: 2
 ---
 **PC answer first:** the cited launch announcement directs PC players to the [official website](https://silverpalace.elementagames.com/en-us/) and [Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb). **A Steam release has not been verified for this guide.** See the [Steam explanation](#is-silver-palace-on-steam) below.
 
 ## Store and device status
 
-Pre-downloads are reconfirmed for **11 December** across official [5 December](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December](https://x.com/SilverPalace_EN/status/2130875159691293065) posts, checked **10 December**. As of 10 December, the official website homepage still shows Pre-register and the four store buttons (Google Play, App Store, Epic Games Store and PS5) with no live PC download button, exact preload hour or official launch storage/spec table yet. Store links below come from the October announcement, checked 29 November; account-specific availability has not been tested.
+Pre-downloads are reconfirmed for **11 December** across official [5 December](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December](https://x.com/SilverPalace_EN/status/2130875159691293065) posts. As of our **11 December morning (UTC+8)** check, the official website homepage still showed Pre-register and the four store buttons (Google Play, App Store, Epic Games Store and PS5) with no live PC launcher download button, exact preload hour or official launch storage/spec table yet. Store links below come from the October announcement, checked 29 November; account-specific availability has not been tested.
 
 | Question | What to check before installing |
 | --- | --- |
@@ -50,7 +50,7 @@ The PlayStation link uses the US storefront supplied in the announcement. Choose
 
 **No. A listing or pre-registration link alone does not confirm that the game can be downloaded or played now.** Open the official listing for your account's region and check whether it currently offers registration, a preload or an install. A preload, if offered, is also separate from the game's server-opening time.
 
-**Pre-downloads are scheduled for 11 December.** The official date posts checked on 10 December do not give an exact hour, a complete platform rollout or final download size, and the official homepage had not switched to a live PC download button yet. Check the [release date and launch-time reference](../launch-preparation/) before planning your first session.
+**Pre-downloads are scheduled for 11 December.** As of our **11 December morning (UTC+8)** check, the official notices do not give an exact hour, a complete platform rollout or final download size, and the official homepage had not switched to a live PC download button yet. Check the [release date and launch-time reference](../launch-preparation/) before planning your first session.
 
 ## What should I check before pre-downloading?
 
@@ -87,8 +87,17 @@ These are checks to make, not a specification table. A missing requirement is un
 
 ## Does Silver Palace support cross-save or cross-play?
 
-**The cited launch announcement does not confirm the full cross-save or cross-play rules.** A list of supported platforms alone does not establish either feature. Cross-save concerns using your progress across devices; cross-play concerns playing together across platforms. Neither term guarantees that purchases transfer.
+**The cited launch announcements do not confirm the full cross-save, cross-play, friend-list or co-op multiplayer rules.** A list of supported platforms alone does not establish any of those features. Cross-save concerns using your progress across devices; cross-play and co-op concern playing with friends or other players across platforms. Neither term guarantees that purchases transfer or that multiplayer is open from the start.
 
-If you plan to play across devices, confirm the supported account, region, progress-sharing and purchase-transfer rules with official support before linking or purchasing.
+If you plan to play across devices or with friends, confirm the official account, server region, friend/co-op unlock conditions, progress-sharing and purchase-transfer rules before linking accounts or purchasing.
 
-We will update this reference when those details have a clear official source. Until then, the safest starting point is the official site and your device's own store listing.
+We will update this reference as soon as pre-downloads or launch notices supply those official details. Until then, the safest starting point is the official site and your device's own store listing.
+
+## Pre-registration or pre-download not working?
+
+If a registration or pre-download button does not respond or still shows pre-registration on **11 December**:
+
+1. **Check rollout timing:** The official pre-download date announcement does not name a simultaneous global hour; individual app stores and regions can switch from pre-registration to pre-download at different times during the day.
+2. **Try the direct store listing:** If the web page button stalls, open the direct App Store, Google Play, Epic Games Store or PlayStation Store listing above for your account’s region.
+3. **Verify region and browser settings:** Store visibility depends on your account region; on desktop web pages, disable strict pop-up/cookie blockers temporarily if the login or pre-registration dialog will not open.
+4. **Check official notices before retrying:** Look at [Silver Palace’s official global website](https://silverpalace.elementagames.com/en-us/) or [@SilverPalace_EN](https://x.com/SilverPalace_EN) for maintenance or regional rollout updates before creating duplicate accounts.

@@ -8,15 +8,15 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '10月の発売発表と12月5日のリリース直前番組'
-updatedAt: '2026-12-10'
-revision: 7
-sourceRevision: 6
-sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
+updatedAt: '2026-12-11'
+revision: 8
+sourceRevision: 7
+sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
 order: 1
 ---
 ## リリース情報：日付があるもの・確認が必要なもの
 
-**12月10日確認：** [12月5日の公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、[事前ダウンロード告知](https://x.com/SilverPalace_EN/status/2129187782744523076)、[12月10日の事前登録3,500万人達成告知](https://x.com/SilverPalace_JA/status/2130875151625736624)により、**12月11日**の事前ダウンロードと**12月14日（UTC+8）**のリリースが改めて案内され、達成報酬（**オンス×80,000**、**『万物の研究』発展×10**、**推理弾×20**、**コーディリア・不良生徒**）をリリース後のゲーム内メールで受け取れることが発表されました。12月10日時点で公式サイトに12月5日以降の新規記事はなく、事前ダウンロード時刻や開服時刻の記載もまだありません。イベントの期限は11月29日確認の公式ルールに基づきます。
+**12月11日午前（UTC+8）確認：** [12月5日の公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、[事前ダウンロード告知](https://x.com/SilverPalace_EN/status/2129187782744523076)、[12月10日の事前登録3,500万人達成告知](https://x.com/SilverPalace_JA/status/2130875151625736624)により、**12月11日**の事前ダウンロードと**12月14日（UTC+8）**のリリースが改めて案内され、達成報酬（**オンス×80,000**、**『万物の研究』発展×10**、**推理弾×20**、**コーディリア・不良生徒**）をリリース後のゲーム内メールで受け取れることが発表されました。12月11日午前時点で公式サイトに12月5日以降の新規記事はなく、事前ダウンロード時刻・開服時刻・PC直接ダウンロードボタンもまだ公開されていません。イベントの期限は11月29日確認の公式ルールに基づきます。
 
 | 項目 | 発表済みの内容・次の確認先 |
 | --- | --- |
@@ -34,7 +34,7 @@ order: 1
 4. **引換コード終了：12月22日00:59 JST。** [SILVERPALACE1214](../redeem-codes/)はサービス開始後に交換できます。事前イベントとは別です。
 5. **報酬受け取り終了：12月29日11:00 JST**（同日10:00 UTC+8）。公式イベントへ戻り、一度だけの手動受け取りを完了します。
 
-解放された**事前登録3,500万人達成報酬**（オンス×80,000、『万物の研究』発展×10、推理弾×20、コーディリア・不良生徒）はリリース後の**ゲーム内メール**で配布され、`SILVERPALACE1214` や「難事件発生」の手動受け取りとは別手続きです。条件は[イベントガイド](../mystery-unveiled/)、ストア選びと端末の確認は[対応機種ガイド](../platforms-downloads/)をご覧ください。
+解放された**事前登録3,500万人達成報酬**（オンス×80,000、『万物の研究』発展×10、推理弾×20、コーディリア・不良生徒）はリリース後の**ゲーム内メール**で配布され、`SILVERPALACE1214` や「難事件発生」の手動受け取りとは別手続きです。全体の受け取り一覧は[リリース特典まとめ](../launch-rewards/)、条件は[イベントガイド](../mystery-unveiled/)、ストア選びや登録エラーの確認は[対応機種ガイド](../platforms-downloads/)をご覧ください。
 
 <div class="guide-section-anchor" id="日付と詳細を確認しましょう"></div>
 
@@ -48,7 +48,7 @@ Elementaが[2026年10月31日に公開した発表](https://www.gamespress.com/S
 
 **引用した発表だけでは、日本時間の開始時刻は計算できません。** UTC+8は発表された日付のタイムゾーンを示しており、開始する「時」が省略されているためです。実際の開始時刻によっては、住んでいる地域での日付も変わります。
 
-公式から開始時刻が案内されたら、日付と時刻を一緒に日本時間などへ換算してください。[報酬選択プランナー](../../tools/event-rewards/)のカウントダウンは、発表済みのイベント抽選・受け取り期限を示すもので、ゲームの開始時刻ではありません。
+公式から開始時刻が案内されたら、日付と時刻を一緒に日本時間などへ換算してください。12月11日午前（UTC+8）時点では正確なサーバー開放時刻が未発表のため、推測に基づくカウントダウンは設置していません。発表を確認次第、このページを更新します。[報酬選択プランナー](../../tools/event-rewards/)のカウントダウンは、発表済みのイベント抽選・受け取り期限を示すもので、ゲームの開始時刻ではありません。
 
 <div class="guide-section-anchor" id="プラットフォームを選ぶ"></div>
 

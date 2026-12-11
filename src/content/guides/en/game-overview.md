@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: 'December launch preview, official introductions and July test previews'
-updatedAt: '2026-12-10'
-revision: 4
-sourceRevision: 4
+updatedAt: '2026-12-11'
+revision: 5
+sourceRevision: 5
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, lorin-en-20261206, official-detective-en-20261129, elementa-launch-20261031, official-roles-en, official-roles-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja]
 order: 0.5
 ---
@@ -25,6 +25,7 @@ This overview explains how those parts fit together in the announcements. It cov
 | Setting | **Silvernia**, a Victorian-inspired industrial city shaped by Silverium and competing factions |
 | Investigation | Cases and clues; the July test preview separately introduces branching Curious Deductions |
 | Exploration and combat | Urban exploration and character switching; specific July mechanics remain test-era descriptions. [Combat reference](../combat-basics/) |
+| Multiplayer / Co-op | Announcements focus on solo detective investigations and exploration; full launch co-op, friend and cross-save rules await confirmation. [Platform & cross-play status](../platforms-downloads/#account-and-platform-questions) |
 
 Sources: [Elementa’s release announcement](https://www.gamespress.com/Silver-Palace-Sets-Global-Launch-Date-for-December-14-2026), the [Detective’s introduction](https://silverpalace.elementagames.com/en-us/roles) and the dated previews discussed below. The release announcement and English protagonist introduction were rechecked on 29 November 2026.
 

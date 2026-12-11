@@ -344,5 +344,19 @@
     ],
     "limitations": "Social announcement only. No exact pre-download hour, server-opening hour, final storage size, system requirements or cross-save rules supplied. Unauthenticated X view limited to the five most recent profile posts; official Japanese news checked 10 December showed no article after id=229.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-site-20261211",
+    "title": "Silver Palace — official EN/JA site pre-download check (11 December morning)",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa",
+    "checkedAt": "2026-12-11",
+    "kind": "official-website",
+    "facts": [
+      "Official EN and JA news portals checked 11 December morning (UTC+8) still show id=228 (EN) and id=229 (JA) from 5 December as the latest news articles.",
+      "Both homepages display Pre-register / 事前登録 and four store buttons (Google Play, App Store, Epic Games Store, PS5) with no live PC download button yet."
+    ],
+    "limitations": "Morning status snapshot on 11 December (UTC+8). Pre-downloads and new official notices may go live later the same day. No exact preload hour, server-opening hour, storage size, system specs, cross-save or co-op rules established.",
+    "assets": "Factual reference only."
   }
 ]
