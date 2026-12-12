@@ -1012,5 +1012,60 @@
       "en": "Ferrugo Resonance Effect: deals continuous minor Ferrugo DMG up to 3 times, then 1 instance of high Ferrugo DMG.",
       "ja": "腐食属性の共振効果。少量の腐食ダメージを持続発生（最大3回）した後、大量の腐食ダメージを1回与えます。"
     }
+  },
+  {
+    "id": "debut-performance",
+    "en": "Debut Performance: A New Curtain Rises",
+    "ja": "Debut Performance: A New Curtain Rises（初心者ガチャ）",
+    "kind": "official",
+    "sourceId": "official-calendar-en",
+    "sourceIds": [
+      "official-calendar-en",
+      "official-calendar-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "event",
+    "guide": "guides/reroll-beginner-banner",
+    "definition": {
+      "en": "Beginner banner guaranteeing a 5-star character within 50 Revelations, featuring Morgane (Victim), Gratia (Guardian), Rex (Hero), Cynthia II (Witness) and Tinsley (Guardian).",
+      "ja": "50回以内に★5キャラクターが確定する初心者向けガチャ。モルガーヌ、クラティ、レックス、シンシア2世、ティンズリーの5名が掲載されています。"
+    }
+  },
+  {
+    "id": "beyond-the-curtain",
+    "en": "Standard Repertoire: Beyond the Curtain",
+    "ja": "Beyond the Curtain（恒常演目）",
+    "kind": "official",
+    "sourceId": "official-calendar-en",
+    "sourceIds": [
+      "official-calendar-en",
+      "official-calendar-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "event",
+    "guide": "guides/gacha-currencies-banners",
+    "definition": {
+      "en": "Standard character banner named in the 12 December Version Calendar alongside Standard Monologue: Hidden Pages.",
+      "ja": "12月12日のイベントカレンダーに掲載された恒常キャラクターガチャ名称（恒常モーティヴ枠は Hidden Pages）。"
+    }
+  },
+  {
+    "id": "bunsen",
+    "en": "Bunsen",
+    "ja": "ブンゼン・始末屋",
+    "kind": "official",
+    "sourceId": "official-roles-20261212",
+    "sourceIds": [
+      "official-calendar-en",
+      "official-calendar-ja",
+      "official-roles-20261212"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "characters",
+    "guide": "guides/gacha-currencies-banners",
+    "definition": {
+      "en": "The 22nd character added on the official roles page (Twilight Morningstar), scheduled in the Version Calendar from 25 January 2027.",
+      "ja": "公式サイトの人物紹介に追加された22人目のキャラクター（称号：トワイライト・モーニングスター）。イベントカレンダーでは2027年1月25日以降に予定されています。"
+    }
   }
 ]

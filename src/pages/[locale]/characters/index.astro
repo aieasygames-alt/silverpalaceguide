@@ -45,7 +45,7 @@ const jsonLd = collectionGraphJsonLd({
         <p><strong>{en ? 'The main character is the Detective (探偵).' : '主人公は「探偵」（英語名：Detective）です。'}</strong></p>
         <p>{detective.summary[locale]}</p>
         <figure class="profile-art"><GameImage image="ensemble" locale={locale} maxWidth={1200} sizes="(max-width: 600px) calc(100vw - 82px), (max-width: 800px) calc(100vw - 102px), 560px"/><figcaption>{en ? 'Silver Palace ensemble artwork · character introductions below.' : '白銀の城の群像イラスト。人物の紹介は下の一覧へ。'}</figcaption></figure>
-        <a class="text-link" href="#detective">{en ? 'See both Detective portraits and the profile →' : '探偵の2つの姿と人物資料を見る →'}</a>
+        <div class="button-row"><a class="text-link" href="#detective">{en ? 'See both Detective portraits →' : '探偵の2つの姿を見る →'}</a><a class="text-link" href={path(locale, 'guides/protagonist-choice')}>{en ? 'Detective choice & naming guide →' : '主人公の選び方・名前ガイド →'}</a></div>
       </div>
       <div>
         <h3>{en ? 'What is the Detective’s name?' : '探偵の名前は？'}</h3>
@@ -81,8 +81,14 @@ const jsonLd = collectionGraphJsonLd({
     </div>
     <p id="roster-empty" class="notice" hidden>{en ? 'No match. Try an English or Japanese name, or clear your search.' : '一致する人物がいません。英語名・日本語名で試すか、検索欄を空にしてください。'}</p>
     <noscript><p class="notice">{en ? 'All dossiers are shown. Enable JavaScript to filter them by name.' : 'すべての資料を表示しています。名前での絞り込みにはJavaScriptが必要です。'}</p></noscript>
+    <section class="roster-next panel" id="voice-actors">
+      <h2>{en ? 'Voice actors (CV / VA) & newly added 22nd character: Bunsen' : '担当声優（CV）の確認状況＆22人目の公式キャラ「ブンゼン」'}</h2>
+      <p>{en ? 'As of our 12 December check of the official English and Japanese character pages and latest news notices, Elementa has not published voice actor (CV / VA) credits on the website yet. We will add verified English and Japanese cast credits once the live launch client opens on 14 December.' : '2026年12月12日時点で英日公式サイトの人物紹介ページおよび最新お知らせを確認した範囲では、キャラクターの担当声優（CV）情報はまだ公式掲載されていません。12月14日の正式サービス開始後にゲーム内で確認できた公式クレジットを追記します。'}</p>
+      <p>{en ? 'Newly listed 22nd official entry: Bunsen (ブンゼン・始末屋, “Twilight Morningstar / トワイライト・モーニングスター”) now appears on the official roles page and is scheduled in the Version Calendar from 25 January 2027.' : '公式サイトの人物紹介には22人目として「ブンゼン・始末屋」（英語名：Bunsen、称号：トワイライト・モーニングスター）が新たに追加されており、12月12日のイベントカレンダーでは2027年1月25日以降の登場が予定されています。'}</p>
+      <div class="button-row"><a class="text-link" href={path(locale, 'guides/reroll-beginner-banner')}>{en ? 'Debut Performance 5★ & reroll guide →' : '初心者ガチャ50連★5＆リセマラガイド →'}</a><a class="text-link" href={path(locale, 'guides/gacha-currencies-banners')}>{en ? 'Version 1.0 banner schedule →' : 'Ver.1.0ガチャ日程を見る →'}</a></div>
+    </section>
     <div class="roster-next panel"><h2>{en ? 'From a face to a plan.' : '気になる人物から、準備へ。'}</h2><p>{en ? 'Compare what the official introductions actually say, then use the material worksheet for requirements you can verify in-game. Titles are official epithets rather than gameplay classes. Rarity, acquisition, skill multipliers and upgrade costs are not established by these introductions.' : '公式に紹介された特徴を比較し、ゲーム内で必要数を確認できたら素材計画に進めます。称号は人物紹介用の表現で、ゲーム上のクラスではありません。この紹介では、レアリティ、入手方法、スキル倍率、育成費用は確認できません。'}</p><div class="button-row"><a class="button" href={path(locale, 'tools/character-compare')}>{en ? 'Open profile comparison' : '人物資料の比較へ'}<Icon name="arrow" size={16}/></a><a class="text-link" href={path(locale, 'tools/material-planner')}>{en ? 'Material worksheet' : '素材の計画表'}</a></div></div>
-    <div class="button-row" style="margin-bottom:30px"><a class="text-link" href={`${path(locale, 'tools/character-compare')}#team-planning`}>{en ? 'What can these profiles tell us about teams? →' : '人物紹介から編成についてわかることは？ →'}</a><a class="text-link" href={path(locale, 'guides/combat-basics')}>{en ? 'Read the announced combat mechanics →' : '発表済みの戦闘システムを読む →'}</a><a class="text-link" href={path(locale, 'tools/glossary')}>{en ? 'Look up English and Japanese terms →' : '英日用語を調べる →'}</a></div><SourceList locale={locale} ids={['official-roles-en', 'official-roles-ja', 'lorin-en-20261206']}/>
+    <div class="button-row" style="margin-bottom:30px"><a class="text-link" href={`${path(locale, 'tools/character-compare')}#team-planning`}>{en ? 'What can these profiles tell us about teams? →' : '人物紹介から編成についてわかることは？ →'}</a><a class="text-link" href={path(locale, 'guides/combat-basics')}>{en ? 'Read the announced combat mechanics →' : '発表済みの戦闘システムを読む →'}</a><a class="text-link" href={path(locale, 'tools/glossary')}>{en ? 'Look up English and Japanese terms →' : '英日用語を調べる →'}</a></div><SourceList locale={locale} ids={['official-roles-en', 'official-roles-ja', 'lorin-en-20261206', 'official-roles-20261212', 'official-calendar-en', 'official-calendar-ja']}/>
   </div>
 </Base>
 <script>

@@ -3,32 +3,34 @@ translationId: gacha-currencies-banners
 locale: en
 slug: gacha-currencies-banners
 title: 'Silver Palace banners, currencies and beginner guarantee'
-summary: 'Read the announced Cinderella and Red Rose banners, distinguish Repertoire from Monologue, and check the 160-crystal exchange and beginner guarantee.'
+summary: 'Check confirmed Version 1.0 banner dates (12/14 Cinderella, 01/04 Red Rose, 01/25 Bunsen), Standard banners, 160-crystal exchange and Debut Performance guarantee.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '5 December 2026 official launch preview; pre-launch'
-updatedAt: '2026-12-10'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-launch-preview-en, official-launch-preview-ja]
+gameVersion: '5 December launch preview & 12 December Version Calendar'
+updatedAt: '2026-12-12'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja]
 order: 3.1
 ---
-**Silver Palace’s 5 December launch preview separates character banners, Motive previews and the beginner banner.** It also confirms that **160 Reactor Crystals can be exchanged for one Judgement Shot, Deduction Shot or Simulation Shot**. Start by identifying the banner you want before converting crystals into a particular ticket.
+**Silver Palace’s 5 December launch preview and 12 December Version Calendar (`id=208`) separate Limited-Time Repertoire banners, Limited-Time Monologue (Motive) banners, Standard banners and the beginner banner.** They also confirm that **160 Reactor Crystals can be exchanged for one Judgement Shot, Deduction Shot or Simulation Shot**. Start by identifying the banner you want before converting crystals into a particular ticket.
 
-This guide covers the [official English](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) and [Japanese](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) illustrated announcements, checked 6 December. Full launch probability and carryover rules need the actual banner details.
+This guide covers the [official English (`id=228`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [Japanese (`id=229`)](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) launch overviews and the [12 December Version Calendar (`id=208`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=208). Full launch probability and carryover rules need the live banner details.
 
 ## Which character banners were announced?
 
-| Official preview label | What the card shows |
+| Banner / schedule | Official preview & Version Calendar details (`id=208`) |
 | --- | --- |
-| Limited-Time Repertoire: The Ant’s Revenge | Cinderella, shown as a 5-star Outlaw |
-| Limited-Time Repertoire: The Rose Upon the Pool of Blood | Red Rose, shown as a 5-star Saviour |
-| Debut Performance: A New Curtain Rises | A beginner banner with a 5-star character guaranteed within 50 Revelations |
+| **Phase 1 (`2026/12/14 – 2027/01/04`):** Limited-Time Repertoire: *The Ant’s Revenge* | **Cinderella**, 5-star Outlaw (paired Motive banner: *The Burning Stone Mystery* / *Her Heart, the Flames Within*) |
+| **Phase 2 (`2027/01/04 – 2027/01/25`):** Limited-Time Repertoire: *The Rose Upon the Pool of Blood* | **Red Rose**, 5-star Saviour (paired Motive banner: *The Bloodbath Mystery* / *Wars of the Roses*) |
+| **Next Version (`2027/01/25+`):** *Twilight Morningstar* | **Bunsen** (`ブンゼン・始末屋`), paired Motive banner: *Neither Longing nor Belonging* |
+| **Debut Performance:** *A New Curtain Rises* | Beginner banner guaranteeing a **5-star character within 50 Revelations** (pictures Morgane [Victim], Gratia [Guardian], Rex [Hero], Cynthia II [Witness], Tinsley [Guardian]) |
+| **Standard Banners** | **Standard Repertoire:** *Beyond the Curtain* · **Standard Monologue:** *Hidden Pages* |
 
-The beginner preview pictures Rex, Gratia, Tinsley, Morgane and Cynthia II. The card does not establish a selectable reward or the full pool rules. “A 5-star within 50” should not be rewritten as “choose any 5-star after 50.”
+For a full comparison of the five pictured beginner 5-stars and whether rerolling is worth it, read our [reroll & Debut Performance guide](../reroll-beginner-banner/). “A 5-star within 50” should not be rewritten as “choose any 5-star after 50.”
 
-The launch version **Burned to Cinders** is dated **14 December 2026–24 January 2027**. Those are version dates. The overview does not give separate complete start/end times for every pictured banner, so check the relevant banner’s own timer after launch.
+The launch version **Burned to Cinders** runs **14 December 2026–24 January 2027**, split into Cinderella (12/14–01/04) and Red Rose (01/04–01/25), followed by **Of Bygone Dreams and First Snow** on **25 January 2027**. Check each banner’s in-game timer for exact hourly cutoffs. Also check [Starlight Gleaning, Truthfinder’s Warrant & launch packs](../version-1-events-packs/) for Version 1.0 cosmetic and pass offers.
 
 ## Repertoire and Monologue: what is the difference?
 

@@ -507,5 +507,77 @@
     ],
     "limitations": "Mechanics overview; does not provide character-specific numerical scaling or optimal rotations.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-calendar-en",
+    "title": "Silver Palace — Version Calendar (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=208",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Version 1.0 calendar lists Limited-Time Repertoire: The Ant's Revenge (Cinderella, 5-star Outlaw, 12/14–01/04) + Limited-Time Monologue: The Burning Stone Mystery (Her Heart, the Flames Within), followed by The Rose Upon the Pool/Rood of Blood (Red Rose, 5-star Saviour, 01/04–01/25) + The Bloodbath Mystery (Wars of the Roses), and Bunsen (Twilight Morningstar + Neither Longing nor Belonging) on 01/25+.",
+      "Confirms Standard Repertoire: Beyond the Curtain, Standard Monologue: Hidden Pages, and Debut Performance: A New Curtain Rises (5-star guaranteed within 50 Revelations) picturing Morgane (Victim), Gratia (Guardian), Rex (Hero), Cynthia II (Witness) and Tinsley (Guardian)."
+    ],
+    "limitations": "Illustrated calendar notice; exact hourly banner start/end cutoffs, pity rates and carryover wording still require the live banner screen.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-calendar-ja",
+    "title": "白銀の城 — イベントカレンダー（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=209",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Japanese Version Calendar counterpart confirming 12/14–01/04 Cinderella, 01/04–01/25 Red Rose, 01/25+ Bunsen (Twilight Morningstar), Standard banners (Beyond the Curtain / Hidden Pages) and Debut Performance (A New Curtain Rises)."
+    ],
+    "limitations": "Illustrated calendar notice; exact hourly cutoffs, drop rates and carryover rules require the live client.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-fairplay-en",
+    "title": "Silver Palace — Fair Play Statement (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=161",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Prohibits sharing, renting, transferring or selling game accounts."
+    ],
+    "limitations": "Policy statement; does not document guest-account availability or in-game account reset options.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-fairplay-ja",
+    "title": "白銀の城 — 運営の公平性に関するご案内（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=162",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Japanese counterpart of the Fair Play Statement prohibiting account sharing, renting, transferring or selling."
+    ],
+    "limitations": "Policy statement; does not specify guest login or reroll/reset mechanics.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-roles-20261212",
+    "title": "Silver Palace — official EN/JA character directory recheck (12 December)",
+    "url": "https://silverpalace.elementagames.com/en-us/roles",
+    "publisher": "Elementa",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Official EN and JA roles pages display 22 character entries, adding Bunsen (Twilight Morningstar / ブンゼン・始末屋, トワイライト・モーニングスター).",
+      "Both Detective entries (The Raven's Claws / 大鴉の鉤爪 and The Raven's Beak / 大鴉の白嘴) share identical biographies and quote, with no Hugin or Munin personal names listed.",
+      "No official EN or JA voice actor (CV / VA) credits appear on the official roles pages or latest 15 news notices."
+    ],
+    "limitations": "Pre-launch website check. Official in-game voice credits and protagonist creation options may add details on 14 December.",
+    "assets": "Factual reference only."
   }
 ]

@@ -3,6 +3,8 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'reroll-beginner-banner': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Cynthia II is scheduled free in Fortnight of Deduction alongside her Debut Performance appearance.', ja: 'シンシア2世「Moonlit Court」ビジュアル。初心者ガチャの5名に含まれるほか、「14日間の再演」でも配布予定です。' } },
+  'protagonist-choice': { image: 'detective', caption: { en: 'Silver Palace Detective illustration. Official profiles display two identities under the same Detective title.', ja: '『白銀の城』探偵のビジュアル。公式人物紹介では「大鴉の鉤爪」「大鴉の白嘴」の2つが同じ「探偵」名義で掲載されています。' } },
   'day-one-checklist': { image: 'skyline', caption: { en: 'Silvernia overview. Verify your server choice and one-time claim rules before starting on 14 December.', ja: 'シルバニアの街並み。12月14日の開始前にサーバー選択と1回限りの受取条件を確認しましょう。' } },
   'version-1-events-packs': { image: 'ensemble', caption: { en: 'Silver Palace promotional artwork. Event pools, Battle Pass tiers and pack contents follow the 11–12 December notices.', ja: '白銀の城の宣伝ビジュアル。イベント、探偵パス、お得パックの内容は12月11日〜12日の公式発表に基づきます。' } },
   'launch-rewards': { image: 'launch', caption: { en: 'Silver Palace global launch artwork. Exact reward quantities, claim channels and deadlines are itemized in the guide.', ja: '白銀の城グローバルリリースビジュアル。配布数量、受け取り経路、期限の詳細は本文をご覧ください。' } },
