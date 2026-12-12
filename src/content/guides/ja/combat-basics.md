@@ -2,21 +2,41 @@
 translationId: combat-basics
 locale: ja
 slug: combat-basics
-title: '白銀の城の戦闘ガイド：パリィ・致命攻撃・キャラクター交代'
-summary: '公式の7月テスト紹介をもとに、パリィ・致命攻撃・交代の仕組みと違い、正式版で再確認が必要な点を解説します。'
+title: '白銀の城 戦闘ガイド：ブレイク・被ダメージ上昇150％・パリィ・7属性共振'
+summary: '12月11日公式「探偵の戦闘マニュアル その1」に基づくブレイクゲージ、最大150％の被ダメージ上昇効果、致命攻撃、奇襲と全7属性の共振効果を整理します。'
 category: field-notes
 status: published
 verification: official-announcement
-gameVersion: '7月の戦闘紹介と8月の改善方針 / 正式版は未検証'
-updatedAt: '2026-12-06'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
+gameVersion: '12月11日「探偵の戦闘マニュアル その1」と7月テスト紹介'
+updatedAt: '2026-12-12'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-manual1-en, official-manual1-ja, official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
 order: 3
 ---
 ## 公式テスト紹介として読む
 
-本記事はElementaの[**2026年7月22日の戦闘紹介**](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=94)を整理したものです。当時のテストに向けた説明のため、正式版の操作、受付時間、数値効果は再確認が必要です。上の図は発表内容を当サイトで整理したもので、プレイ検証の記録ではありません。
+**2026年12月11日**に公開された公式[**『探偵の戦闘マニュアル その1』（`id=221`）**](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=221)で、正式版向けの**ブレイクゲージ**、**被ダメージ上昇効果（最大150％）**、**致命攻撃**、**奇襲**、**全7属性の共振効果**が解説されました。下に続く従来の節では、パリィ・連携戦闘・シンプルモードについて[**2026年7月22日の戦闘紹介**](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=94)を区別して残しています。
+
+## 探偵の戦闘マニュアル（12月11日公式）：ブレイク・150％被ダメージ上昇・7属性共振効果
+
+[12月11日の公式マニュアル（`id=221`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=221)で確認できた基本リソースと7属性の仕様は次のとおりです。
+
+- **ブレイクゲージとブレイク状態：** ブレイク値がたまって敵が**ブレイク状態**になるとゲージが**赤色**になり、敵は行動できなくなります。**ブレイク状態の敵を攻撃すると持続時間を延長できます。**
+- **被ダメージ上昇効果（上限150％）と致命攻撃：** ブレイク状態の敵には**致命攻撃**で大ダメージを与えられます。敵のHPバー右側に表示される**被ダメージ上昇効果の倍率（上限150％）**が高いほど、致命攻撃のダメージが増えます。
+- **スキル・必殺技・奇襲：** **スキル**専用リソースはキャラHPバーの上、**必殺技エネルギー**は画面右下に表示され、**奇襲**は**リアクターエネルギー**を消費・連動して発動します。
+
+| 属性（英語） | 共振効果（英語名） | 公式効果（`id=221`） |
+| --- | --- | --- |
+| **凍結**（Glacies） | **極低温**（Zero Degrees） | 凍結共振値最大で極低温状態に入り、**凍結ダメージを5回**与える |
+| **燃焼**（Ignis） | **超高温**（Extreme Heat） | 燃焼共振値最大で爆発が1回発動し、対象へ燃焼ダメージ＋**範囲内の敵へ燃焼範囲ダメージを1回** |
+| **電撃**（Fulmen） | **電界共振**（Superconductivity） | 電撃共振値最大で**過電流状態**に入り、攻撃を受けるたびに**追加で電撃ダメージ1回（最大5回）** |
+| **重力**（Gravitas） | **高重力**（Dark Star） | 足元に重力場が出現し、範囲内の敵へ**大量の重力範囲ダメージ1回＋1秒間の持続少量ダメージ** |
+| **輝核**（Radiatio） | **崩壊**（Decay） | 足元に崩壊エリアが出現し、**1秒間にわたり範囲内の敵へ少量の輝核ダメージを持続発生** |
+| **純化**（Alba） | **浄化**（Purification） | 対象を中心に**純化範囲ダメージを1秒間隔で2回**与える |
+| **腐食**（Ferrugo） | **分解**（Disintegration） | 分解状態に入り、少量の腐食ダメージを持続発生（**最大3回**）したあと、**追加で大量の腐食ダメージを1回** |
+
+以下は**11月29日再確認**時点の**7月22日テスト記事**に基づく記録です。パリィ受付時間やシンプルモードの細部は12月14日以降の実機チュートリアルでご確認ください。
 
 ## 戦闘の合図と操作を確認する表
 
@@ -100,4 +120,4 @@ order: 3
 
 ## 英日用語をそばに
 
-[英日用語リファレンス](../../tools/glossary/)では、パリィ / Parries、致命攻撃 / Executions、連携戦闘 / Synchronised Combatを確認できます。調査の仕組みは[奇事件の再演ガイド](../curious-deductions/)へどうぞ。
+[英日用語リファレンス](../../tools/glossary/)では、7種類の共振効果（極低温 / Zero Degrees〜分解 / Disintegration）、奇襲 / Tactical Assault、被ダメージ上昇効果 / Vulnerability Multiplier、パリィ / Parries、致命攻撃 / Executions、連携戦闘 / Synchronised Combatを確認できます。調査の仕組みは[奇事件の再演ガイド](../curious-deductions/)へどうぞ。

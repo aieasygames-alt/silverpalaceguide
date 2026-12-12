@@ -2,35 +2,33 @@
 translationId: platforms-downloads
 locale: en
 slug: platforms-downloads
-title: 'Silver Palace download links, platforms & requirements'
-summary: 'Silver Palace pre-downloads are announced for December 11. Find official PC, PS5, iOS and Android links, device checks and account preparation.'
+title: 'Silver Palace download links, system requirements & fixes'
+summary: 'Pre-downloads are live for PC (115 GB+ SSD), PS5 (75 GB+), iOS (40 GB+) and Android (35 GB+). Check official specs, cross-save servers and launcher fixes.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official platform links and 11 December pre-download announcement'
-updatedAt: '2026-12-11'
-revision: 6
-sourceRevision: 6
-sourceIds: [elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
+gameVersion: '11 December Global Launch FAQs and platform links'
+updatedAt: '2026-12-12'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-faq-en, official-faq-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
 order: 2
 ---
-**PC answer first:** the cited launch announcement directs PC players to the [official website](https://silverpalace.elementagames.com/en-us/) and [Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb). **A Steam release has not been verified for this guide.** See the [Steam explanation](#is-silver-palace-on-steam) below.
+**PC answer first:** the [11 December Global Launch FAQs (`id=244`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) confirm pre-downloads are **live now** via the official PC launcher ([official website](https://silverpalace.elementagames.com/en-us/)) and [Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb), requiring **at least 115 GB free space (SSD recommended)**. **A Steam release has not been verified for this guide.** See the [Steam explanation](#is-silver-palace-on-steam) below.
 
 ## Store and device status
 
-Pre-downloads are reconfirmed for **11 December** across official [5 December](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December](https://x.com/SilverPalace_EN/status/2130875159691293065) posts. As of our **11 December morning (UTC+8)** check, the official website homepage still showed Pre-register and the four store buttons (Google Play, App Store, Epic Games Store and PS5) with no live PC launcher download button, exact preload hour or official launch storage/spec table yet. Store links below come from the October announcement, checked 29 November; account-specific availability has not been tested.
-
-| Question | What to check before installing |
+| Question | Confirmed official FAQ status (checked 12 December) |
 | --- | --- |
-| Platforms | PC, PS5, iOS and Android are announced |
-| Can I install now? | Check the button on your region’s listing: registration, preload and install are different states |
-| Preload / download size | **11 December** pre-download date announced; exact hour, platform rollout and final storage requirements still need their current official notice |
-| Steam | Unverified here; use the official PC destinations above for announced options |
-| Region | PS link below is US; mobile and other listings may vary with account/store region |
-| System requirements | Read the current listing’s OS, hardware, storage and device compatibility; this guide has no verified full launch specification |
-| Cross-save / cross-play | Confirm official account, region, progress and purchase-transfer rules separately |
+| Platforms | PC, PlayStation 5, iOS and Android (launching together **14 December at 11:00 UTC+8**) |
+| Can I pre-download now? | **Yes—pre-downloads are live.** Uninstall older *Dichotomy Beta Test* / *Retrace Test* launchers and clients first |
+| Storage needed | **PC:** 115 GB+ (SSD recommended) · **PS5:** 75 GB+ · **iOS:** 40 GB+ · **Android:** 35 GB+ |
+| Steam | Unverified here; use the official PC website launcher or Epic Games Store |
+| Servers | **4 separate servers:** `Americas`, `Asia`, `Europe`, `HK, MO, TW` (**no cross-server data sharing**) |
+| Cross-save / cross-play | **Confirmed within the same server** across PC, PS5, iOS and Android via supported login accounts |
+| Known pre-download fixes | Play Store **v50.x+** for Android black screen; clear launcher cache / reinstall on PC decompression error. [Fixes below](#pre-registration-or-pre-download-not-working) |
 
-For the announced date and the difference between game opening and event deadlines, read [launch preparation](../launch-preparation/).
+For the live countdown and global timezone chart, read [launch preparation](../launch-preparation/). For server choice warnings, read our [day-one checklist](../day-one-checklist/).
 
 <div class="guide-section-anchor" id="start-with-the-official-listing"></div>
 
@@ -50,16 +48,14 @@ The PlayStation link uses the US storefront supplied in the announcement. Choose
 
 **No. A listing or pre-registration link alone does not confirm that the game can be downloaded or played now.** Open the official listing for your account's region and check whether it currently offers registration, a preload or an install. A preload, if offered, is also separate from the game's server-opening time.
 
-**Pre-downloads are scheduled for 11 December.** As of our **11 December morning (UTC+8)** check, the official notices do not give an exact hour, a complete platform rollout or final download size, and the official homepage had not switched to a live PC download button yet. Check the [release date and launch-time reference](../launch-preparation/) before planning your first session.
+**Pre-downloads are now live across all four platforms**, as confirmed in the [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-us/newsDetail?id=244). However, installed files still wait for the **14 December, 11:00 (UTC+8)** global server opening. Check the [launch countdown and timezone table](../launch-preparation/) before planning your first session.
 
 ## What should I check before pre-downloading?
 
-1. Open the official site or the store for your account’s region. Check whether the button offers pre-registration, pre-download or installation.
-2. Compare the current requirements with your device and leave room for any installation/unpacking requirement the launcher specifies.
-3. Check which account and region you intend to use before linking platforms. Keep the [event recipient](../mystery-unveiled/) and [code recipient](../redeem-codes/) in mind.
-4. Once the download finishes, consult the launcher’s opening notice; installed files do not establish server access.
-
-These are preparation checks. The date announcement does not establish a fixed PC/mobile storage number or promise that all regional storefronts change state at the same moment.
+1. **Uninstall any old beta test client first:** If you joined the *Dichotomy Beta Test* or *Dichotomy: Retrace Test*, the official FAQ states you **cannot patch directly**—completely uninstall both the test launcher and test game client before installing the release launcher.
+2. **Free up enough SSD/device storage:** At least **115 GB** on PC (SSD strongly recommended), **75 GB** on PS5, **40 GB** on iOS and **35 GB** on Android.
+3. **Update Google Play Store (Android):** Elementa recommends **Google Play Store v50.x or above** to avoid a black screen when opening the pre-downloaded client.
+4. **Pick your server and login method deliberately:** Because servers do not share data, review the [4-server rule](../day-one-checklist/) and your [event recipient](../mystery-unveiled/) before creating a character.
 
 ## Is Silver Palace on Steam?
 
@@ -71,33 +67,46 @@ Use the official links above for the announced PC options and check new store an
 
 ## What are the Silver Palace system requirements?
 
-We have not verified a complete launch-version PC specification or supported-device list for this guide. Use the requirements on the current official listing. Avoid treating a beta tester's hardware or a third-party estimate as an official minimum specification.
+The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) publish the official PC, PlayStation 5, iOS and Android requirements below.
 
-For mobile, check both the operating-system requirement and the store's device compatibility result. Storage requirements and preload sizes should be checked again close to release.
+### PC minimum & recommended specs (Windows)
 
-Before downloading, compare the current listing with your device:
+| Spec | Minimum | Recommended |
+| --- | --- | --- |
+| **Storage** | **115 GB+ free space** (SSD recommended) | **115 GB+ free space** (SSD recommended) |
+| **OS** | Windows 10 22H2 (2022/10/18) | Windows 11 21H2 (DX12 Agility SDK, 2021/10/05) |
+| **CPU** | Intel Core i7-8700 / AMD Ryzen 5 3600 | Intel Core i7-12700 / AMD Ryzen 7 5800X |
+| **GPU** | GTX 1060 6GB / RX 580 8GB / GTX 1650 Ti Laptop / Intel Arc A580 | RTX 3060 / RX 6600 XT / RTX 3060 Laptop / Intel Arc A750 |
+| **VRAM** | 6 GB | 8 GB |
+| **RAM** | 12 GB | 16 GB |
+| **DirectX** | DirectX 12 | DirectX 12 |
+| **Drivers** | NVIDIA 466.11 (27.21.14.6611) / AMD Adrenalin 21.5.2 / Intel Arc driver (2023/10/10+) | NVIDIA 610.88 / AMD Adrenalin 25.3.1 / Intel Arc 32.0.101.8626 |
 
-- **PC:** operating system, processor, graphics hardware, memory and available storage, wherever the official specification supplies them.
-- **Mobile:** supported OS version, your specific device's compatibility result and available storage.
-- **PS5:** the listing for your account's region and the storage information shown there.
+### PS5, iOS and Android specs & storage
 
-These are checks to make, not a specification table. A missing requirement is unknown rather than a zero requirement.
+| Platform | Minimum | Recommended | Storage |
+| --- | --- | --- | --- |
+| **PlayStation 5** | PS5 console | PS5 console | **75 GB+ free space** |
+| **iOS / iPadOS** | iOS 16+, iPhone 13 Pro / A15+ iPad, 6 GB+ RAM | iOS 26+, iPhone 15 Pro / A17+ iPad, 8 GB+ RAM | **40 GB+ free space** |
+| **Android** | Android 12, Snapdragon 8 Gen 1 / Dimensity 9000+, 8 GB+ RAM | Android 15, Snapdragon 8 Gen 3 / Dimensity 9300+, 8 GB+ RAM | **35 GB+ free space** |
 
 <div class="guide-section-anchor" id="account-and-platform-questions"></div>
 
 ## Does Silver Palace support cross-save or cross-play?
 
-**The cited launch announcements do not confirm the full cross-save, cross-play, friend-list or co-op multiplayer rules.** A list of supported platforms alone does not establish any of those features. Cross-save concerns using your progress across devices; cross-play and co-op concern playing with friends or other players across platforms. Neither term guarantees that purchases transfer or that multiplayer is open from the start.
+**Yes—cross-save and cross-play are officially supported across PC, iOS, Android and PlayStation 5, provided you play on the same server.** According to the [Global Launch FAQs](https://silverpalace.elementagames.com/en-us/newsDetail?id=244):
 
-If you plan to play across devices or with friends, confirm the official account, server region, friend/co-op unlock conditions, progress-sharing and purchase-transfer rules before linking accounts or purchasing.
-
-We will update this reference as soon as pre-downloads or launch notices supply those official details. Until then, the safest starting point is the official site and your device's own store listing.
+- **4 isolated servers:** `Americas`, `Asia`, `Europe` and `HK, MO, TW`. **Data is NOT shared between different servers.**
+- **Supported login accounts:** Elementa Account, Google, PlayStation, Facebook and Apple ID. Logging into the same character on the same server synchronizes your progress across all four platforms.
+- **Multiplayer / co-op & friends:** While cross-platform character data sharing is confirmed, exact friend-list and co-op unlock rules still await live launch verification. Check our [day-one server checklist](../day-one-checklist/) before picking a region.
 
 ## Pre-registration or pre-download not working?
 
-If a registration or pre-download button does not respond or still shows pre-registration on **11 December**:
+The [official Launch FAQs](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) list these verified fixes for pre-download and launcher errors:
 
-1. **Check rollout timing:** The official pre-download date announcement does not name a simultaneous global hour; individual app stores and regions can switch from pre-registration to pre-download at different times during the day.
-2. **Try the direct store listing:** If the web page button stalls, open the direct App Store, Google Play, Epic Games Store or PlayStation Store listing above for your account’s region.
-3. **Verify region and browser settings:** Store visibility depends on your account region; on desktop web pages, disable strict pop-up/cookie blockers temporarily if the login or pre-registration dialog will not open.
-4. **Check official notices before retrying:** Look at [Silver Palace’s official global website](https://silverpalace.elementagames.com/en-us/) or [@SilverPalace_EN](https://x.com/SilverPalace_EN) for maintenance or regional rollout updates before creating duplicate accounts.
+- **Android long black screen on startup:** Update the **Google Play Store app to version 50.x or above** and relaunch.
+- **PC “Current path is on a mechanical hard drive (HDD)” warning:** Move or install the game onto an **SSD** for proper performance.
+- **PC “Failed to decompress game”:** Open Windows `Settings → Apps → Apps & features`, choose **Silver Palace → Uninstall**, then re-download cleanly (deleting any leftover beta files first).
+- **PC download stall or corrupted download:** Click **Game Settings** beside *Start Game* in the bottom-right corner of the launcher → **More Actions** → **Delete Download Cache**.
+- **Antivirus alert / blocked launch:** Choose **Run anyway / Trust** in your antivirus prompt, or temporarily close third-party antivirus software while installing.
+- **Store button still shows pre-register:** Rollouts across App Store, Google Play, Epic Games Store and PS5 can update at slightly different times by region; open the direct store link above for your account region.

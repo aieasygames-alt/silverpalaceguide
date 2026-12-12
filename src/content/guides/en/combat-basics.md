@@ -2,21 +2,41 @@
 translationId: combat-basics
 locale: en
 slug: combat-basics
-title: 'Silver Palace combat guide: parries, executions & switching'
-summary: 'How parries, executions and character switching work in the official July beta preview, which interactions are distinct and what still needs launch verification.'
+title: 'Silver Palace combat guide: Stun, Vulnerability, Parries & Resonance'
+summary: 'Official Detective’s Field Manual I mechanics: Stun Meter, up to 150% Vulnerability Multiplier, Execution DMG, Tactical Assault, Parries and all 7 Resonance Effects.'
 category: field-notes
 status: published
 verification: official-announcement
-gameVersion: 'July combat preview and August feedback plans; launch behavior unverified'
-updatedAt: '2026-12-06'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
+gameVersion: '11 December Detective’s Field Manual I and archived July combat preview'
+updatedAt: '2026-12-12'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-manual1-en, official-manual1-ja, official-combat-en, official-combat-ja, official-roles-en, official-roles-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja]
 order: 3
 ---
 ## Read this as an official beta reference
 
-Elementa's [**22 July 2026** combat article](https://silverpalace.elementagames.com/en-us/newsDetail?id=93) describes mechanics for that test. It is useful preparation, but final controls, timing windows and numerical effects may change. The flow diagram above is our summary of the announced mechanics, not a recorded combat test.
+On **11 December 2026**, Elementa published [**Detective’s Field Manual I (`id=220`)**](https://silverpalace.elementagames.com/en-us/newsDetail?id=220), confirming launch combat mechanics for **Stun**, **Vulnerability Multiplier (up to 150%)**, **Execution DMG**, **Tactical Assault** and all **7 Elemental Resonance Effects**. Below that new manual section, we retain Elementa’s earlier [**22 July 2026** test combat article](https://silverpalace.elementagames.com/en-us/newsDetail?id=93) for Parry, Synchronised Combat and Casual Mode context.
+
+## Detective’s Field Manual I: Stun, 150% Vulnerability & 7 Resonance Effects
+
+The [11 December launch manual](https://silverpalace.elementagames.com/en-us/newsDetail?id=220) establishes four core combat gauges and all seven elemental triggers:
+
+- **Stun Meter & Stunned state:** Filling an enemy’s **Stun Meter** puts them into a **Stunned state** (the Stun meter turns **red**). Stunned enemies cannot act, and **attacking them while Stunned extends the duration** of the effect.
+- **Vulnerability Multiplier (up to 150%) & Execution DMG:** Stunned enemies can be **Executed**, dealing massive **Execution DMG**. **Vulnerability** increases Execution DMG up to a **150% Vulnerability Multiplier**, displayed to the right of the enemy’s HP bar.
+- **Skill, Ultimate & Tactical Assault:** **Skill** resources appear above the character’s HP bar; **Ultimate** energy fills the Ultimate gauge in the bottom-right corner; **Tactical Assault** uses **Reactor Energy**.
+
+| Element | Resonance Effect | Official trigger & effect (`id=220`) |
+| --- | --- | --- |
+| **Glacies** | **Zero Degrees** | Full meter triggers the Zero Degrees state, dealing **Glacies DMG 5 times** |
+| **Ignis** | **Extreme Heat** | Full meter triggers an explosion dealing **Ignis DMG** to the target plus **1 instance of AoE Ignis DMG** |
+| **Fulmen** | **Superconductivity** | Full meter puts target in **Overloaded** state, taking **additional Fulmen DMG per hit (up to 5 times)** |
+| **Gravitas** | **Dark Star** | Spawns a **Gravity Field** beneath target: **high Gravitas AoE DMG once**, then **continuous minor Gravitas DMG for 1s** |
+| **Radiatio** | **Decay** | Spawns a **Decay Zone** beneath target, continuously dealing **minor Radiatio DMG to enemies in range for 1s** |
+| **Alba** | **Purification** | Full meter triggers **2 instances of AoE Alba DMG** centered on the target, **1s apart** |
+| **Ferrugo** | **Disintegration** | Target enters Disintegration state, taking **continuous minor Ferrugo DMG up to 3 times**, followed by **1 instance of high Ferrugo DMG** |
+
+The sections below retain the **22 July beta article**, rechecked on **29 November 2026**, for Parry, Synchronised Combat and Casual Mode context. Each beta detail should be confirmed against the live tutorial on 14 December.
 
 ## Combat cues and actions at a glance
 
@@ -100,4 +120,4 @@ Use the [character comparison tool](../../tools/character-compare/) to compare o
 
 ## Keep the terminology nearby
 
-Use the [English–Japanese reference](../../tools/glossary/) for Parries / パリィ, Executions / 致命攻撃 and Synchronised Combat / 連携戦闘. Follow this with the [deduction mechanics guide](../curious-deductions/) to prepare for the investigative side of Silver Palace.
+Use the [English–Japanese reference](../../tools/glossary/) for Resonance Effects (`Zero Degrees / 極低温` through `Disintegration / 分解`), Tactical Assault / 奇襲, Vulnerability Multiplier / 被ダメージ上昇効果の倍率, Parries / パリィ, Executions / 致命攻撃 and Synchronised Combat / 連携戦闘. Follow this with the [deduction mechanics guide](../curious-deductions/) to prepare for the investigative side of Silver Palace.

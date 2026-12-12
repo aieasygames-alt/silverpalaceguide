@@ -760,5 +760,257 @@
       "en": "One of three Shot currencies in the December 5 launch preview. It is a different localized name from Simulation Shot (推理弾); check the actual ticket requested by a banner.",
       "ja": "12月5日の公式まとめにある弾の一つ。Simulation Shot（推理弾）とは異なる名称です。ガチャで必要な弾の表示を確認します。"
     }
+  },
+  {
+    "id": "starlight-gleaning",
+    "en": "Starlight Gleaning",
+    "ja": "宵闇の星",
+    "kind": "official",
+    "sourceId": "official-starlight-en",
+    "sourceIds": [
+      "official-starlight-en",
+      "official-starlight-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "event",
+    "guide": "guides/version-1-events-packs",
+    "definition": {
+      "en": "A Version 1.0 10-egg non-repeating draw pool running until 2027/01/25 05:59:59 (UTC+8). The first draw is free; rewards include Silverium Pegasus: Nightstride and 20 Shots.",
+      "ja": "Ver.1.0で2027年1月25日6:59:59（JST）まで開催される全10枠・重複なしのボックス形式抽選。初回無料、馬「ノクス」や計20個の弾が含まれます。"
+    }
+  },
+  {
+    "id": "gleamdrift-key",
+    "en": "Gleamdrift Key",
+    "ja": "流光の鍵",
+    "kind": "official",
+    "sourceId": "official-starlight-en",
+    "sourceIds": [
+      "official-starlight-en",
+      "official-starlight-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "items",
+    "guide": "guides/version-1-events-packs",
+    "definition": {
+      "en": "Draw key used from the second pull onward in Starlight Gleaning, exchanged at 90 Philosopher's Stones per key with escalating draw costs.",
+      "ja": "「宵闇の星」で2回目以降の抽選に使う鍵。「賢者の石」×90で1個と交換でき、抽選ごとに必要数が増加します。"
+    }
+  },
+  {
+    "id": "philosophers-stone",
+    "en": "Philosopher's Stones",
+    "ja": "賢者の石",
+    "kind": "official",
+    "sourceId": "official-starlight-en",
+    "sourceIds": [
+      "official-starlight-en",
+      "official-starlight-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "items",
+    "guide": "guides/version-1-events-packs",
+    "definition": {
+      "en": "Premium currency referenced in Starlight Gleaning (90 Stones = 1 Gleamdrift Key) and Truthfinder's Warrant.",
+      "ja": "「宵闇の星」（90個＝流光の鍵1個）や「探偵パス」の案内で言及されている通貨名称。"
+    }
+  },
+  {
+    "id": "truthfinders-warrant",
+    "en": "Truthfinder's Warrant",
+    "ja": "探偵パス",
+    "kind": "official",
+    "sourceId": "official-warrant-en",
+    "sourceIds": [
+      "official-warrant-en",
+      "official-warrant-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "event",
+    "guide": "guides/version-1-events-packs",
+    "definition": {
+      "en": "Version 1.0 seasonal pass running until 2027/02/17 03:59:59 (server time) with free Traces of Truth and paid Beacon/Vision of Truth tiers.",
+      "ja": "Ver.1.0のシーズンパス（2027年2月17日3:59:59まで）。無料枠「真相の探求」と有料「真理の道標」「真理の青写真」の3区分があります。"
+    }
+  },
+  {
+    "id": "doppelganger-mystery",
+    "en": "The Doppelganger Mystery",
+    "ja": "鏡に映る二人の謎",
+    "kind": "official",
+    "sourceId": "official-packs-en",
+    "sourceIds": [
+      "official-packs-en",
+      "official-packs-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "items",
+    "guide": "guides/version-1-events-packs",
+    "definition": {
+      "en": "A 5-Star Motive granted immediately upon purchasing the permanent Grand Opening starter bundle.",
+      "ja": "常設パック「開幕特典」の購入1日目に獲得できる★5モーティヴの公式名称。"
+    }
+  },
+  {
+    "id": "vulnerability-multiplier",
+    "en": "Vulnerability Multiplier",
+    "ja": "被ダメージ上昇効果の倍率",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Displayed to the right of an enemy's HP bar; increases Execution DMG against Stunned enemies by up to 150%.",
+      "ja": "敵のHPバー右側に表示される倍率（上限150％）。高いほどブレイク中の敵への致命攻撃ダメージが上昇します。"
+    }
+  },
+  {
+    "id": "tactical-assault",
+    "en": "Tactical Assault",
+    "ja": "奇襲",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "A combat action connected to Reactor Energy in Detective's Field Manual I.",
+      "ja": "「探偵の戦闘マニュアル その1」で紹介されている、リアクターエネルギーに連動する戦闘アクション。"
+    }
+  },
+  {
+    "id": "zero-degrees",
+    "en": "Zero Degrees",
+    "ja": "極低温",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Glacies Resonance Effect: at full meter, the enemy enters Zero Degrees and takes Glacies DMG 5 times.",
+      "ja": "凍結属性の共振効果。凍結共振値が最大になると極低温状態に入り、凍結ダメージを5回与えます。"
+    }
+  },
+  {
+    "id": "extreme-heat",
+    "en": "Extreme Heat",
+    "ja": "超高温",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Ignis Resonance Effect: triggers an explosion dealing Ignis DMG to the target and AoE Ignis DMG to nearby enemies.",
+      "ja": "燃焼属性の共振効果。燃焼共振値が最大になると爆発が起き、対象と周囲の敵に燃焼ダメージを与えます。"
+    }
+  },
+  {
+    "id": "superconductivity",
+    "en": "Superconductivity",
+    "ja": "電界共振",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Fulmen Resonance Effect: puts the target in Overloaded state, dealing additional Fulmen DMG per hit up to 5 times.",
+      "ja": "電撃属性の共振効果。電撃共振値が最大になると過電流状態に入り、攻撃ごとに追加電撃ダメージ（最大5回）を与えます。"
+    }
+  },
+  {
+    "id": "dark-star",
+    "en": "Dark Star",
+    "ja": "高重力",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Gravitas Resonance Effect: spawns a Gravity Field dealing high AoE Gravitas DMG once plus minor continuous DMG for 1s.",
+      "ja": "重力属性の共振効果。重力場が出現し、大量の重力範囲ダメージ1回と1秒間の持続ダメージを与えます。"
+    }
+  },
+  {
+    "id": "decay",
+    "en": "Decay",
+    "ja": "崩壊",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Radiatio Resonance Effect: spawns a Decay Zone dealing continuous minor Radiatio DMG to enemies in range for 1s.",
+      "ja": "輝核属性の共振効果。崩壊エリアが出現し、1秒間にわたり範囲内の敵に少量の輝核ダメージを持続発生させます。"
+    }
+  },
+  {
+    "id": "purification",
+    "en": "Purification",
+    "ja": "浄化",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Alba Resonance Effect: triggers 2 instances of AoE Alba DMG centered on the target, 1s apart.",
+      "ja": "純化属性の共振効果。対象を中心に純化範囲ダメージを1秒間隔で2回発生させます。"
+    }
+  },
+  {
+    "id": "disintegration",
+    "en": "Disintegration",
+    "ja": "分解",
+    "kind": "official",
+    "sourceId": "official-manual1-en",
+    "sourceIds": [
+      "official-manual1-en",
+      "official-manual1-ja"
+    ],
+    "checkedAt": "2026-12-12",
+    "category": "combat",
+    "guide": "guides/combat-basics",
+    "definition": {
+      "en": "Ferrugo Resonance Effect: deals continuous minor Ferrugo DMG up to 3 times, then 1 instance of high Ferrugo DMG.",
+      "ja": "腐食属性の共振効果。少量の腐食ダメージを持続発生（最大3回）した後、大量の腐食ダメージを1回与えます。"
+    }
   }
 ]

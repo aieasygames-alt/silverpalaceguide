@@ -2,39 +2,39 @@
 translationId: launch-preparation
 locale: en
 slug: launch-preparation
-title: 'Silver Palace release date, launch time & platforms'
-summary: 'Silver Palace launches December 14, with pre-downloads announced for December 11. Check launch-time status, platforms, code expiry and event claim deadlines.'
+title: 'Silver Palace release date, launch time & countdown'
+summary: 'Silver Palace launches simultaneously worldwide on 14 December 2026 at 11:00 (UTC+8) / 12:00 (JST). Check live countdown, timezone table, 4 servers and pre-downloads.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'October release announcement and 5 December launch preview'
-updatedAt: '2026-12-11'
-revision: 7
-sourceRevision: 7
-sourceIds: [official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
+gameVersion: '11 December Global Launch FAQs and 5 December launch preview'
+updatedAt: '2026-12-12'
+revision: 8
+sourceRevision: 8
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
 order: 1
 ---
 ## Launch status: what has a date?
 
-Checked **11 December morning (UTC+8)**: the [5 December launch preview](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [official pre-download post](https://x.com/SilverPalace_EN/status/2129187782744523076) and [10 December 35M pre-registration milestone post](https://x.com/SilverPalace_EN/status/2130875159691293065) reconfirm **11 December** pre-downloads and **14 December (UTC+8)** launch, while unlocking all pre-registration milestone rewards (**Ounces ×80,000**, **The Science of All Things: Volume III ×10**, **Simulation Shot ×20** and **Cordelia | Delinquent**) for in-game mail claim after launch. As of 11 December morning, the official website news portal still ends at 5 December (`id=228`) with no exact preload hour, server-opening hour or live PC download button yet. Event deadlines below come from the rules checked 29 November.
+Checked **12 December**: the [Silver Palace Global Launch FAQs (`id=244`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) confirm the exact global server-opening time—**14 December 2026 at 11:00 (UTC+8)**—simultaneously across **PC, iOS, Android and PlayStation 5**, with **pre-downloads live now**.
 
-| Check | Confirmed status / next step |
+| Check | Confirmed official status |
 | --- | --- |
-| Release date | **14 December 2026 (UTC+8)**, announced; exact server-opening hour is not supplied by the cited announcement |
-| Preload | **11 December 2026**, announced; exact hour and platform-by-platform rollout not supplied in the date announcement |
-| PC / Steam | Official PC site and Epic Games Store linked; Steam release unverified here. [PC links and Steam answer](../platforms-downloads/#is-silver-palace-on-steam) |
-| Regional availability / requirements | Platform list confirmed; individual regions, final specs and storage need the applicable store’s current details |
-| Cross-save / cross-play | Full account, progress and purchase-transfer rules not established by that announcement |
+| Release date & time | **2026/12/14 at 11:00 (UTC+8)** (**12:00 JST** / **13 Dec, 19:00 PST** / **22:00 EST**), simultaneous across all 4 platforms |
+| Pre-download | **Live now** (started 11 December); old *Dichotomy Beta Test* / *Dichotomy: Retrace Test* launchers and clients must be completely uninstalled first |
+| Servers | **4 independent servers:** `Americas`, `Asia`, `Europe`, `HK, MO, TW`. **Data is NOT shared between servers.** See [server & day-one checklist](../day-one-checklist/) |
+| Cross-save / cross-play | **Supported within the same server** across PC, iOS, Android and PS5 via Elementa Account, Google, PlayStation, Facebook or Apple ID |
+| PC / Steam | Official website PC launcher and Epic Games Store linked; Steam release unverified here. [PC specs, 115 GB storage & Steam answer](../platforms-downloads/#is-silver-palace-on-steam) |
 
 ### Preparation dates to keep separate
 
-1. **Pre-downloads: 11 December.** Check the official client or regional store; downloading does not open the game servers.
-2. **Draws end: 13 December, 23:59 (UTC+8).** Finish using event draw currencies before this cutoff.
-3. **Announced game release: 14 December (UTC+8).** The opening hour is still absent from the cited announcement; claiming begins after launch, not at an inferred midnight.
-4. **Redemption code ends: 21 December, 23:59 (UTC+8).** Use [SILVERPALACE1214](../redeem-codes/) after launch; this is separate from the web event.
-5. **Web-event reward claims end: 29 December, 10:00 (UTC+8).** Return to the official event and complete the one-time manual claim.
+1. **Pre-downloads: live now (from 11 December).** Uninstall any older *Dichotomy* test launcher/client first, then leave **115 GB+ (PC SSD)**, **75 GB+ (PS5)**, **40 GB+ (iOS)** or **35 GB+ (Android)** free. Downloading does not open the servers early.
+2. **Mystery Unveiled draws end: 13 December, 23:59 (UTC+8).** Finish drawing on the web event before this cutoff.
+3. **Global game launch: 14 December, 11:00 (UTC+8).** Create your character on your chosen server first before claiming external rewards.
+4. **Redemption code ends: 21 December, 23:59 (UTC+8).** Use [SILVERPALACE1214](../redeem-codes/) on the official website after launch; mail stays valid 30 days.
+5. **Web-event reward claims end: 29 December, 10:00 (UTC+8).** Return to Mystery Unveiled and complete the irreversible one-time manual claim.
 
-The unlocked **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent) are distributed via **in-game mail after launch**—separate from both `SILVERPALACE1214` and Mystery Unveiled's manual claim. See our [launch rewards & free pulls summary](../launch-rewards/) for the full count, the [event guide](../mystery-unveiled/) for claim rules, and the [platform guide](../platforms-downloads/) for store links and troubleshooting.
+The unlocked **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent) arrive via **in-game mail after launch**—separate from `SILVERPALACE1214` and Mystery Unveiled. Read our [launch rewards & free pulls summary](../launch-rewards/), [v1.0 events, Starlight Gleaning & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).
 
 <div class="guide-section-anchor" id="mark-the-date-check-the-details"></div>
 
@@ -46,9 +46,18 @@ Check the [official global website](https://silverpalace.elementagames.com/en-us
 
 ## What time does Silver Palace launch in my timezone?
 
-**An exact local opening time cannot be calculated from the cited announcement.** UTC+8 identifies the timezone attached to its release date; it does not supply the missing hour. Depending on the eventual opening time, your local calendar date could also differ.
+The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) confirm a simultaneous worldwide launch on **14 December 2026 at 11:00 (UTC+8)** across PC, PS5, iOS and Android (and **12:00 JST** in the [Japanese FAQ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)). Because UTC+8 is morning, players in the Americas unlock on the evening of **13 December**:
 
-Once an official opening hour is available, convert that complete date and time to your local timezone. As of **11 December morning (UTC+8)**, Elementa has not published an exact server-opening hour, so an accurate launch countdown cannot yet be fixed; we will update this page as soon as an official opening time is announced. The countdowns in our [event reward worksheet](../../tools/event-rewards/) are for the event's published draw and claim deadlines, not a game-launch countdown.
+| Region / Timezone | Exact Launch Time |
+| --- | --- |
+| **PST** (Los Angeles, UTC-8) | **13 December 2026, 19:00 (7:00 PM)** |
+| **EST** (New York, UTC-5) | **13 December 2026, 22:00 (10:00 PM)** |
+| **UTC / GMT** (London, UTC+0) | **14 December 2026, 03:00 (3:00 AM)** |
+| **CET** (Paris / Berlin, UTC+1) | **14 December 2026, 04:00 (4:00 AM)** |
+| **UTC+8** (Singapore / HK / Taipei) | **14 December 2026, 11:00 (11:00 AM)** |
+| **JST / KST** (Tokyo / Seoul, UTC+9) | **14 December 2026, 12:00 (Noon)** |
+
+The live countdown timer at the top of this page automatically converts **2026-12-14 11:00 (UTC+8)** into your browser’s local timezone. For event draw and claim cutoffs, use our [event reward worksheet](../../tools/event-rewards/).
 
 <div class="guide-section-anchor" id="choose-your-platform"></div>
 

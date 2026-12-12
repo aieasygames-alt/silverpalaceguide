@@ -96,7 +96,7 @@ for (const locale of ['en', 'ja']) {
   const roster = await readFile(`dist/${locale}/characters/index.html`, 'utf8');
   assert.equal(roster.includes('name="robots" content="noindex'), isPreview, 'Character indexing does not match the deployment environment');
   assert.equal((roster.match(/data-profile-card/g) || []).length, 20, 'Character dossier missing');
-  for (const suffix of ['guides/development-updates', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary']) {
+  for (const suffix of ['guides/development-updates', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/day-one-checklist', 'guides/version-1-events-packs', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary']) {
     const route = `/${locale}/${suffix}/`;
     assert.ok(sitemap.includes(`<loc>${site}${route}</loc>`), `${route}: missing from sitemap`);
     const html = await readFile(`dist${route}index.html`, 'utf8');

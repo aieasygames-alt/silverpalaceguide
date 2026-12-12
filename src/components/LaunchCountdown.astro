@@ -1,0 +1,86 @@
+---
+import type { Locale } from '../lib/i18n';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const en = locale === 'en';
+---
+<section class="launch-countdown" data-launch-target="2026-12-14T03:00:00Z" data-locale={locale} aria-label={en ? 'Global launch countdown' : 'グローバルリリース カウントダウン'}>
+  <div class="countdown-head">
+    <span class="eyebrow">{en ? 'CONFIRMED SERVER OPENING · 11 DEC FAQ' : '公式発表のサービス開始時刻 · 12月11日FAQ'}</span>
+    <span class="countdown-anchor">{en ? '2026-12-14 · 11:00 (UTC+8) / 12:00 (JST)' : '2026年12月14日 12:00 (JST) / 11:00 (UTC+8)'}</span>
+  </div>
+  <div class="countdown-grid" role="timer" aria-live="off">
+    <div class="cd-cell"><strong data-cd-days>--</strong><span>{en ? 'Days' : '日'}</span></div>
+    <div class="cd-cell"><strong data-cd-hours>--</strong><span>{en ? 'Hours' : '時間'}</span></div>
+    <div class="cd-cell"><strong data-cd-mins>--</strong><span>{en ? 'Minutes' : '分'}</span></div>
+    <div class="cd-cell"><strong data-cd-secs>--</strong><span>{en ? 'Seconds' : '秒'}</span></div>
+  </div>
+  <p class="countdown-status" data-cd-local>{en ? 'Simultaneous worldwide opening across PC, PS5, iOS and Android on 14 December 2026 at 11:00 (UTC+8).' : 'PC・PS5・iOS・Android 全プラットフォーム同時開始予定：2026年12月14日 12:00（JST）。'}</p>
+</section>
+<script>
+  const box = document.querySelector<HTMLElement>('.launch-countdown');
+  if (box) {
+    const targetMs = Date.parse(box.dataset.launchTarget ?? '');
+    const en = box.dataset.locale === 'en';
+    const dEl = box.querySelector<HTMLElement>('[data-cd-days]');
+    const hEl = box.querySelector<HTMLElement>('[data-cd-hours]');
+    const mEl = box.querySelector<HTMLElement>('[data-cd-mins]');
+    const sEl = box.querySelector<HTMLElement>('[data-cd-secs]');
+    const statusEl = box.querySelector<HTMLElement>('[data-cd-local]');
+    const pad = (n: number) => String(n).padStart(2, '0');
+    let timer = 0;
+
+    if (!Number.isNaN(targetMs) && statusEl) {
+      const formatted = new Intl.DateTimeFormat(en ? 'en-US' : 'ja-JP', {
+        dateStyle: 'full',
+        timeStyle: 'short',
+      }).format(new Date(targetMs));
+      const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      const localLabel = zone ? `${formatted} (${zone})` : formatted;
+
+      const tick = () => {
+        const diff = targetMs - Date.now();
+        if (diff <= 0) {
+          if (dEl) dEl.textContent = '00';
+          if (hEl) hEl.textContent = '00';
+          if (mEl) mEl.textContent = '00';
+          if (sEl) sEl.textContent = '00';
+          statusEl.textContent = en
+            ? `Scheduled global launch time reached (${localLabel}) — check server status in your game client.`
+            : `正式サービス開始予定時刻（${localLabel}）を迎えました。ゲーム内でサーバー状況をご確認ください。`;
+          if (timer) window.clearInterval(timer);
+          return;
+        }
+        const totalSecs = Math.floor(diff / 1000);
+        const days = Math.floor(totalSecs / 86400);
+        const hours = Math.floor((totalSecs % 86400) / 3600);
+        const mins = Math.floor((totalSecs % 3600) / 60);
+        const secs = totalSecs % 60;
+        if (dEl) dEl.textContent = pad(days);
+        if (hEl) hEl.textContent = pad(hours);
+        if (mEl) mEl.textContent = pad(mins);
+        if (sEl) sEl.textContent = pad(secs);
+        statusEl.textContent = en
+          ? `Your browser timezone: ${localLabel}`
+          : `お使いの端末の現地時間：${localLabel}`;
+      };
+      tick();
+      timer = window.setInterval(tick, 1000);
+    }
+  }
+</script>
+<style>
+  .launch-countdown { margin: 0 0 28px; padding: 22px 24px; border: 1px solid var(--line); border-top: 3px solid var(--copper); background: var(--paper-deep); }
+  .countdown-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; margin-bottom: 18px; }
+  .countdown-anchor { font: 500 12px/1.6 var(--sans); color: var(--muted); }
+  .countdown-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .cd-cell { border: 1px solid var(--line); background: var(--white); padding: 14px 10px; text-align: center; min-width: 0; }
+  .cd-cell strong { display: block; font: 500 2.5rem/1 var(--serif); color: var(--green); font-variant-numeric: tabular-nums; }
+  .cd-cell span { display: block; margin-top: 6px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .countdown-status { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font: 400 12.5px/1.7 var(--sans); color: var(--ink); overflow-wrap: anywhere; }
+  @media (max-width: 520px) {
+    .launch-countdown { padding: 16px; }
+    .countdown-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .cd-cell strong { font-size: 2rem; }
+  }
+</style>

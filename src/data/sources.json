@@ -358,5 +358,154 @@
     ],
     "limitations": "Morning status snapshot on 11 December (UTC+8). Pre-downloads and new official notices may go live later the same day. No exact preload hour, server-opening hour, storage size, system specs, cross-save or co-op rules established.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-faq-en",
+    "title": "Silver Palace Global Launch FAQs (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=244",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Official global launch scheduled simultaneously across PC, iOS, Android and PlayStation 5 on 2026/12/14 at 11:00 (UTC+8).",
+      "Pre-downloads are live; previous Dichotomy Beta Test and Dichotomy: Retrace Test launchers and clients must be completely uninstalled first.",
+      "Four servers (Americas, Asia, Europe, HK, MO, TW) with no data shared between servers; cross-save and cross-play supported within the same server across PC, iOS, Android and PS5 via Elementa Account, Google, PlayStation, Facebook or Apple ID.",
+      "Official storage & specs: PC 115 GB+ (SSD recommended), PS5 75 GB+, iOS 40 GB+ (iOS 16+/iPhone 13 Pro/6GB min), Android 35 GB+ (Android 12/SD 8 Gen 1 or Dimensity 9000/8GB min; Play Store v50.x+ recommended to avoid black screen). Includes PC troubleshooting for HDD warning, antivirus, decompression failure and download cache."
+    ],
+    "limitations": "Pre-launch FAQ notice. Co-op/friend unlock prerequisites and live server queue behavior require post-launch verification.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-faq-ja",
+    "title": "『白銀の城』リリースに関するよくある質問（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Official Japanese Global Launch FAQ confirms 2026年12月14日12:00（JST） simultaneous launch across PC, iOS, Android and PlayStation 5.",
+      "Confirms 4 independent servers (Americas, Asia, Europe, HK,MO,TW) with same-server cross-platform save sharing, 115GB+ PC / 75GB+ PS5 / 40GB+ iOS / 35GB+ Android storage, mandatory uninstall of 「二分法テスト」/「二分法：リトレース」 clients, Play Store v50.x+ note and PC launcher error steps."
+    ],
+    "limitations": "Pre-launch Japanese FAQ notice. Live server performance and co-op unlock timing require post-launch verification.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-starlight-en",
+    "title": "Silver Palace — \"Starlight Gleaning\" Event Details (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=304",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Runs from Version 1.0 update until 2027/01/25 05:59:59 (UTC+8). 10 non-repeating Treasure Eggs; 10 draws claim all rewards.",
+      "First draw is free; subsequent draws use Gleamdrift Keys (Philosopher's Stones ×90 = Gleamdrift Key ×1), with key cost increasing per draw.",
+      "Includes Silverium Pegasus: Nightstride (plus 3 bonus gifts), Night of Enchantment character outfit, Judgement Shot ×10, Simulation Shot ×5, Deduction Shot ×5, A Maiden's Wish S.T.A.T.S Business Card, New Raiment, Old Reveries title, Night Remembered Frame, The Science of All Things: Volume IV ×10 and Crystal Bookmark of Provenance ×10."
+    ],
+    "limitations": "Official notice does not state the exact escalating Gleamdrift Key cost per draw (directs to in-game rules page) or regional price of Philosopher's Stones.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-starlight-ja",
+    "title": "白銀の城 — 「宵闇の星」について（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=305",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Runs Ver.1.0開始後 ~ 2027/1/25 6:59:59（JST）. Confirms Japanese terms 宵闇の星, イースターエッグ (10), 流光の鍵, 賢者の石 (×90 = 流光の鍵×1), 馬「ノクス」, キャラクター衣装「魔法の夜」, 精査弾×10, 推理弾×5, 解明弾×5, 起源の結晶しおり×10."
+    ],
+    "limitations": "Exact per-draw escalating 流光の鍵 count is not listed in the notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-warrant-en",
+    "title": "Silver Palace — \"Truthfinder's Warrant\" Details (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=280",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Truthfinder's Warrant runs from Version 1.0 update until 2027/02/17 03:59:59 (server time); paid purchases close 2027/02/17 02:59:59 (server time).",
+      "Three tiers: free Traces of Truth (Simulation Shot ×5, materials), Beacon of Truth unlocking Path of Truth (Reactor Crystal ×680, Judgement Shot ×5, Simulation Shot ×2, Mysteries of the Truthfinder ×1, materials), and Vision of Truth (instant +10 Journal Levels, Reactor Crystal ×600, Portrait, Frame, Business Card, Volume II ×2, Crystal Bookmark of Provenance ×2, Legacy Cache Crate ×2)."
+    ],
+    "limitations": "Regional real-money prices and exact Mysteries of the Truthfinder selectable Motive stats are not specified in the notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-warrant-ja",
+    "title": "白銀の城 — 「探偵パス」について（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=281",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Japanese counterpart of Truthfinder's Warrant (探偵パス), running until 2027/2/17 3:59:59（サーバー時間）with purchase cutoff at 2:59:59. Confirms 真相の探求, 真理の道標 / 真理の追究, 真理の青写真, 行動レベル and 探偵パスの謎解き集."
+    ],
+    "limitations": "Regional Yen prices and full Motive stats are not listed in the notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-packs-en",
+    "title": "Silver Palace — New Discount Packs Overview (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=268",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Grand Opening (permanent, limit 1): 3-day login grants The Doppelganger Mystery (5-Star Motive) ×1, Steel Bookmark of Deceit ×3, Simulation Shot ×1, The Science of All Things: Volume II ×3, Reactor Crystal ×160 and Ounces ×6,000.",
+      "Verity's Box (Judgement Shot ×10, Ounces ×10,000) and Puzzler's Box (Deduction Shot ×10, Ounces ×10,000) run until 2027/01/25 05:59:59 (UTC+8), refreshing every 21 days (limit 1 per refresh)."
+    ],
+    "limitations": "Regional pack prices and Motive passive stats are not listed in the overview.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-packs-ja",
+    "title": "白銀の城 — お得パック一覧（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=269",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Japanese counterpart confirming 開幕特典 (★5モーティヴ「鏡に映る二人の謎」×1, 騙りの青鋼しおり×3, 推理弾×1, 『万物の研究』上級×3, リアクター結晶×160, オンス×6,000), 真相究明の箱 and 真実解明の箱 until 2027/1/25 6:59:59（JST）."
+    ],
+    "limitations": "Regional Yen prices and Motive stats are not listed in the overview.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-manual1-en",
+    "title": "Silver Palace — Detective's Field Manual I (EN)",
+    "url": "https://silverpalace.elementagames.com/en-us/newsDetail?id=220",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Launch combat manual detailing Stun Meter (turns red when Stunned; attacking extends Stun duration), Vulnerability Multiplier (up to 150%, boosts Execution DMG, displayed right of HP bar), Skill, Ultimate and Tactical Assault (Reactor Energy).",
+      "Defines all 7 Elemental Resonance Effects: Glacies (Zero Degrees), Ignis (Extreme Heat), Fulmen (Superconductivity), Gravitas (Dark Star), Radiatio (Decay), Alba (Purification) and Ferrugo (Disintegration)."
+    ],
+    "limitations": "Mechanics overview; does not provide character-specific skill multipliers, exact Stun build-up formulas or optimal team rotations.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-manual1-ja",
+    "title": "白銀の城 — 探偵の戦闘マニュアル その1（日本語）",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=221",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
+    "kind": "official-website",
+    "facts": [
+      "Japanese combat manual confirming ブレイクゲージ, 被ダメージ上昇効果の倍率 (上限150％), 致命攻撃, 奇襲 (リアクターエネルギー) and all 7 Resonance Effects: 凍結→極低温, 燃焼→超高温, 電撃→電界共振, 重力→高重力, 輝核→崩壊, 純化→浄化, 腐食→分解."
+    ],
+    "limitations": "Mechanics overview; does not provide character-specific numerical scaling or optimal rotations.",
+    "assets": "Factual reference only."
   }
 ]

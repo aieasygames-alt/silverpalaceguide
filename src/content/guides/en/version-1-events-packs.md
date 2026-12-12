@@ -1,0 +1,74 @@
+---
+translationId: version-1-events-packs
+locale: en
+slug: version-1-events-packs
+title: 'Silver Palace v1.0 events: Starlight Gleaning, Battle Pass & packs'
+summary: 'Official breakdown of Starlight Gleaning (Nightstride mount, free first draw), Truthfinder’s Warrant Battle Pass tiers and Grand Opening 5-star Motive pack.'
+category: preparation
+status: published
+verification: official-announcement
+gameVersion: '11–12 December official Version 1.0 notices'
+updatedAt: '2026-12-12'
+revision: 1
+sourceRevision: 1
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja]
+order: 3.3
+---
+**Three paid and progression notices published on 11–12 December detail Silver Palace Version 1.0’s cosmetic pool, Battle Pass and launch bundles.** This guide summarizes the exact rewards, draw rules and deadlines from the official announcements; regional real-money pricing and per-draw escalating key counts must be checked in the live shop after launch on 14 December.
+
+## Version 1.0 shop events and deadlines at a glance
+
+| Feature / offer | Official duration | Key highlights |
+| --- | --- | --- |
+| **Starlight Gleaning** (`id=304`) | Ver. 1.0 update – **2027/01/25 05:59:59 (UTC+8)** | 10-egg non-repeating pool; **1st draw free**; includes **Silverium Pegasus: Nightstride** & **20 Shots** |
+| **Truthfinder’s Warrant** (`id=280`) | Ver. 1.0 update – **2027/02/17 03:59:59 (server time)** *(paid closes 02:59:59)* | Free tier + 2 paid tiers (**Beacon of Truth** / **Vision of Truth**); Crystals, Shots & **Mysteries of the Truthfinder** |
+| **Grand Opening Pack** (`id=268`) | **Permanent** (limit 1 per account) | 3-day login bundle granting **5★ Motive: The Doppelganger Mystery**, **Reactor Crystal ×160** & **Simulation Shot ×1** |
+| **Verity’s Box & Puzzler’s Box** (`id=268`) | Ver. 1.0 update – **2027/01/25 05:59:59 (UTC+8)** | Refresh every **21 days** (limit 1 each per refresh); **10 Judgement Shots** or **10 Deduction Shots** |
+
+## Starlight Gleaning: 10-egg pool, free draw & all rewards
+
+Published on 12 December (`id=304` EN / `id=305` JA), **Starlight Gleaning** (`宵闇の星`) is a 10-reward non-repeating Treasure Egg draw running until **2027/01/25 05:59:59 (UTC+8)** (`06:59:59 JST`):
+
+- **First draw is free.** Drawing all 10 times guarantees every reward in the pool without duplicates; odds recalculate as rewards are removed.
+- **Currency conversion:** From draw 2 onward, draws require **Gleamdrift Keys** (`流光の鍵`), exchanged at **Philosopher’s Stones ×90 = Gleamdrift Key ×1**.
+- **Escalating key cost:** Official rules state the number of Gleamdrift Keys required increases with each draw, and refer players to the in-game rules page for the exact step-by-step table.
+
+| # | Official reward (EN) | Official Japanese name |
+| --- | --- | --- |
+| 1 | **Silverium Pegasus: Nightstride** *(plus Starlight of the Cosmos, Pathfinder of the Dawnstar, Starlit Ascent)* | **馬「ノクス」** *(特典：「宇宙の星光」「朝星の導き手」「夜を追う星」)* |
+| 2 | **Night of Enchantment** character outfit | **キャラクター衣装「魔法の夜」** |
+| 3 | **Judgement Shot ×10** | **「精査弾」×10** |
+| 4 | **Simulation Shot ×5** | **「推理弾」×5** |
+| 5 | **Deduction Shot ×5** | **「解明弾」×5** |
+| 6 | **A Maiden’s Wish** S.T.A.T.S Business Card | **事務所の名刺「少女の願い」** |
+| 7 | **New Raiment, Old Reveries** title | **称号「新たな服と変わらぬ面影」** |
+| 8 | **Night Remembered** Frame | **フレーム「忘れがたい夜」** |
+| 9 | **The Science of All Things: Volume IV ×10** | **『万物の研究』応用×10** |
+| 10 | **Crystal Bookmark of Provenance ×10** | **「起源の結晶しおり」×10** |
+
+## Truthfinder’s Warrant: Battle Pass tiers & cutoff
+
+Published on 11 December (`id=280` EN / `id=281` JA), **Truthfinder’s Warrant** (`探偵パス`) levels up via **Journal Records** (Daily, Weekly, Period Records). Progress runs until **2027/02/17 03:59:59 (server time)**, while paid upgrades close **one hour earlier** at **02:59:59 (server time)**.
+
+| Tier | Official EN / JA name | Announced rewards |
+| --- | --- | --- |
+| **Free track** | **Traces of Truth** / `真相の探求` | **Simulation Shot ×5** and character enhancement materials |
+| **Paid Tier 1** | **Beacon of Truth** → unlocks **Path of Truth** (`真理の道標` → `真理の追究`) | **Reactor Crystal ×680**, **Judgement Shot ×5**, **Simulation Shot ×2**, **Mysteries of the Truthfinder ×1**, enhancement materials |
+| **Paid Tier 2** | **Vision of Truth** / `真理の青写真` | Instant **+10 Journal Levels**, **Reactor Crystal ×600**, **Truth Seeker Portrait**, **The Ultimate Answer to Truth Frame**, **Golden Crescent S.T.A.T.S Business Card**, **Volume II ×2**, **Crystal Bookmark of Provenance ×2**, **Legacy Cache Crate ×2** |
+
+## Discount packs: Grand Opening, Verity’s Box & Puzzler’s Box
+
+The [New Discount Packs Overview (`id=268`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=268) introduces one permanent starter pack and two refreshing Shot bundles:
+
+- **Grand Opening (`開幕特典`, permanent, limit 1):** Rewards unlock across 3 login days:
+  - **Day 1 (on purchase):** **The Doppelganger Mystery (5-Star Motive) ×1** + **Steel Bookmark of Deceit ×3**
+  - **Day 2:** **Simulation Shot ×1** + **The Science of All Things: Volume II ×3**
+  - **Day 3:** **Reactor Crystal ×160** + **Ounces ×6,000**
+- **Verity’s Box (`真相究明の箱`):** **Judgement Shot ×10** + **Ounces ×10,000** (until `2027/01/25 05:59:59 UTC+8`, refreshes every 21 days, limit 1 per cycle).
+- **Puzzler’s Box (`真実解明の箱`):** **Deduction Shot ×10** + **Ounces ×10,000** (same 21-day refresh cycle until `2027/01/25 05:59:59 UTC+8`).
+
+## What to verify in the live client before buying
+
+- **Check real-money prices and direct crystal value:** The pre-launch notices do not list USD/JPY prices or exact **Philosopher’s Stone** top-up conversions.
+- **Check Starlight Gleaning’s escalating key curve:** Because each draw after the free pull costs more **Gleamdrift Keys**, inspect the in-game cost table before committing Philosopher’s Stones.
+- **Inspect Motive stats first:** Neither `The Doppelganger Mystery` nor `Mysteries of the Truthfinder` has full passive stats published in these announcements. Compare them against free launch rewards in our [launch rewards guide](../launch-rewards/) and [equipment reference](../equipment-system/).
