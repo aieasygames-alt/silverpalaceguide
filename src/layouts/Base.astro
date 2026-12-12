@@ -64,6 +64,7 @@ const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF
     <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     {locale === 'en' && <link rel="preload" href={serifFont} as="font" type="font/woff2" crossorigin />}
     {jsonLd && <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />}
+    {!noindex && !isPreview && <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6337383259370503" crossorigin="anonymous"></script>}
     <slot name="head" />
   </head>
   <body>
@@ -78,7 +79,7 @@ const isPreview = import.meta.env.PREVIEW_NOINDEX === '1' || (import.meta.env.CF
       <div class="nav-wrap"><nav id="main-nav" class="shell main-nav" aria-label={locale === 'en' ? 'Main navigation' : 'メインナビゲーション'}><a class:list={['home-link', { active: !section }]} href={path(locale)} aria-current={!section ? 'page' : undefined}>{t.home}</a><div class="nav-sections">{navPaths.map((navPath, i) => <a href={path(locale, navPath)} class:list={{ active: section === navPath }} aria-current={section === navPath ? 'page' : undefined}>{t.nav[i]}</a>)}</div><a class="official-link" href={`https://silverpalace.elementagames.com/${locale === 'en' ? 'en-us' : 'ja-jp'}/`} target="_blank" rel="noopener noreferrer">{t.official}<Icon name="diagonal" size={13}/></a></nav></div>
     </header>
     <main id="main"><slot /></main>
-    <footer data-pagefind-ignore><div class="shell footer-top"><SiteBrand locale={locale} footer/><p>{t.footer}</p><div><a href={path(locale, 'about')}>{t.about}</a><a href={path(locale, 'privacy')}>{t.privacy}</a></div></div><div class="shell footer-bottom"><p>{t.disclaimer}</p><span>© 2026 Silver Palace Guide</span></div></footer>
+    <footer data-pagefind-ignore><div class="shell footer-top"><SiteBrand locale={locale} footer/><p>{t.footer}</p><div><a href={path(locale, 'about')}>{t.about}</a><a href={path(locale, 'contact')}>{t.contact}</a><a href={path(locale, 'privacy')}>{t.privacy}</a><a href={path(locale, 'terms')}>{t.terms}</a></div></div><div class="shell footer-bottom"><p>{t.disclaimer}</p><span>© 2026 Silver Palace Guide</span></div></footer>
     <script>
       const menu = document.querySelector<HTMLButtonElement>('.menu-toggle');
       menu?.addEventListener('click', () => { const expanded = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-expanded', String(!expanded)); document.querySelector('.nav-wrap')?.classList.toggle('is-open', !expanded); });

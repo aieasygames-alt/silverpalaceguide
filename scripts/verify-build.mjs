@@ -162,5 +162,22 @@ for (const locale of ['en', 'ja']) {
     assert.ok(found, 'Social image dimensions not found');
   }
 }
+const adsTxt = (await readFile('dist/ads.txt', 'utf8')).trim();
+assert.equal(adsTxt, 'google.com, pub-6337383259370503, DIRECT, f08c47fec0942fa0', 'dist/ads.txt mismatch');
+const adsScriptUrl = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6337383259370503';
+for (const locale of ['en', 'ja']) {
+  const homeHtml = await readFile(`dist/${locale}/index.html`, 'utf8');
+  assert.equal(homeHtml.includes(adsScriptUrl), !isPreview, `${locale} home AdSense script does not match environment`);
+  const searchHtml = await readFile(`dist/${locale}/search/index.html`, 'utf8');
+  assert.ok(!searchHtml.includes('adsbygoogle.js'), `${locale} search page must not include AdSense script`);
+  const privacyHtml = await readFile(`dist/${locale}/privacy/index.html`, 'utf8');
+  assert.ok(privacyHtml.includes('policies.google.com/technologies/partner-sites') && privacyHtml.includes('myadcenter.google.com'), `${locale} privacy policy missing AdSense disclosures`);
+  for (const policySlug of ['about', 'contact', 'privacy', 'terms']) {
+    const policyRoute = `/${locale}/${policySlug}/`;
+    await access(`dist${policyRoute}index.html`);
+    assert.ok(sitemap.includes(`<loc>${site}${policyRoute}</loc>`), `${policyRoute}: missing from sitemap`);
+  }
+}
+assert.ok(!(await readFile('dist/404.html', 'utf8')).includes('adsbygoogle.js'), '404 page must not include AdSense script');
 assert.equal(failures.length, 0, failures.join('\n'));
 console.log(`Verified ${htmlFiles.length} HTML pages: CSP-compatible scripts, internal assets/links, language, canonical, draft exclusion, sitemap and terminology sources.`);

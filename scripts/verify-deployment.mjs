@@ -21,7 +21,7 @@ async function request(path) {
 
 const referenceRoutes = ['en', 'ja'].flatMap(locale => ['guides/development-updates', 'guides/game-overview', 'characters/lorin', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/day-one-checklist', 'guides/version-1-events-packs', 'guides/reroll-beginner-banner', 'guides/protagonist-choice', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary'].map(suffix => `/${locale}/${suffix}/`));
 const coverRoutes = Object.keys(socialImages).flatMap(key => ['en', 'ja'].map(locale => `/images/social/${key}-${locale}.jpg`));
-const routes = ['/', '/en/', '/ja/', '/en/search/', '/en/characters/', '/ja/characters/', '/en/tools/character-compare/', '/ja/tools/character-compare/', ...referenceRoutes, '/en/events/mystery-unveiled.ics', '/ja/events/mystery-unveiled.ics', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/__deployment_check_missing__/', '/images/social/default-en.jpg', '/images/social/default-ja.jpg', ...coverRoutes, '/en/cases/fixture-case/', '/en/exploration/fixture-route/', '/en/qa-preview/'];
+const routes = ['/', '/ads.txt', '/en/', '/ja/', '/en/about/', '/ja/about/', '/en/contact/', '/ja/contact/', '/en/privacy/', '/ja/privacy/', '/en/terms/', '/ja/terms/', '/en/search/', '/en/characters/', '/ja/characters/', '/en/tools/character-compare/', '/ja/tools/character-compare/', ...referenceRoutes, '/en/events/mystery-unveiled.ics', '/ja/events/mystery-unveiled.ics', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/__deployment_check_missing__/', '/images/social/default-en.jpg', '/images/social/default-ja.jpg', ...coverRoutes, '/en/cases/fixture-case/', '/en/exploration/fixture-route/', '/en/qa-preview/'];
 const results = await Promise.allSettled(routes.map(request));
 const failures = [];
 for (let index = 0; index < results.length; index++) {
@@ -46,7 +46,9 @@ for (let index = 0; index < results.length; index++) {
         assert.ok(body.includes(`hreflang="${alternate}" href="${canonical}/${alternate}/"`), 'Alternate language must use the canonical domain');
       }
       assert.equal(/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/.test(body), preview, 'Indexing metadata does not match the environment');
-      assert.ok(response.headers.get('content-security-policy')?.includes("script-src 'self' 'wasm-unsafe-eval'"), 'Pages CSP missing');
+      const csp = response.headers.get('content-security-policy') || '';
+      assert.ok(csp.includes("script-src 'self' 'wasm-unsafe-eval'") && csp.includes('frame-src'), 'Pages CSP missing or incomplete');
+      assert.equal(body.includes('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6337383259370503'), !preview, 'AdSense script presence does not match environment');
       assert.equal(response.headers.get('x-content-type-options'), 'nosniff');
       assert.ok(response.headers.get('cache-control')?.includes('no-transform'), 'HTML must prevent automatic analytics injection');
       assert.ok(!body.includes('static.cloudflareinsights.com/beacon'), 'Unexpected analytics script injected into HTML');
@@ -64,7 +66,14 @@ for (let index = 0; index < results.length; index++) {
       if (!preview && !path.includes('/search/')) assert.ok(body.includes('content="max-image-preview:large"'), 'Large image previews should be allowed');
     }
     if (path.startsWith('/images/social/')) assert.ok(response.headers.get('content-type')?.includes('image/jpeg'), 'Share image MIME type');
-    if (path === '/en/search/') assert.ok(body.includes('content="noindex, follow"'));
+    if (path === '/en/search/') {
+      assert.ok(body.includes('content="noindex, follow"'));
+      assert.ok(!body.includes('adsbygoogle.js'), 'Noindex search route must not include AdSense script');
+    }
+    if (path === '/ads.txt') {
+      assert.ok(response.headers.get('content-type')?.includes('text/plain'), 'ads.txt MIME type');
+      assert.equal(body.trim(), 'google.com, pub-6337383259370503, DIRECT, f08c47fec0942fa0');
+    }
     if (/^\/(en|ja)\/characters\/$/.test(path)) {
       assert.equal((body.match(/data-profile-card/g) || []).length, 20);
       assert.equal(body.includes('content="noindex, follow"'), preview);

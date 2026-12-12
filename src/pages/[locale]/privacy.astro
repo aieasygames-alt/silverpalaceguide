@@ -1,9 +1,64 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHeading from '../../components/PageHeading.astro';
-import { locales, type Locale } from '../../lib/i18n';
+import { locales, path, type Locale } from '../../lib/i18n';
 export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
 const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
 ---
-<Base locale={locale} title={en ? 'Privacy & local saves' : 'プライバシーと保存データ'} description={en ? 'How your personal plans and notes are stored, backed up and removed.' : '計画とメモの保存、バックアップ、削除について。'}><div class="shell" data-pagefind-body><PageHeading locale={locale} eyebrow={en ? 'YOUR DATA' : '保存データについて'} title={en ? 'Your notes stay with you.' : 'メモは、あなたの手元に。'} description={en ? 'No account is needed for the current tools. Updated 22 November 2026.' : '現在のツールは、アカウント登録なしで使えます。2026年11月22日更新。'}/><div class="page-grid"><article class="prose">{en ? <><h2>Plans and notes are local.</h2><p>Your material plan and exploration notes are saved in this browser using local storage. They are shared across the English and Japanese pages on the same site. They are not sent to a guide database or linked to a game account.</p><h2>Event reward worksheet.</h2><p>Your recorded draws, planned selection and self-reported claim note are saved under a separate local storage key, shared across English and Japanese. They are not checked against a game account or included in page URLs. This worksheet has its own JSON export, validated import and confirmed clearing action. Clearing it does not clear your other plans. The optional calendar download contains only public event deadlines.</p><h2>Character comparison links.</h2><p>The comparison tool puts selected character IDs in the page URL so you can copy or reopen a comparison. It does not put your material quantities or exploration notes in that link. The optional character reference in the material planner also uses a URL parameter and is not included in your worksheet backup.</p><h2>Keep a backup.</h2><p>Use Export in a worksheet or notebook to download a JSON copy. Import reads the file in your browser, checks its format and asks before replacing existing data. Imports are limited in size and number of entries. There is no cloud synchronization.</p><h2>Removing data.</h2><p>Use Clear in the relevant tool, which asks for confirmation. You can also remove this site's data in your browser settings. Private browsing, clearing site data or changing device can remove your notes. If browser storage is blocked, you can still use the tools and export your work.</p><h2>Search and site delivery.</h2><p>Search runs using an index delivered with the website. The current application includes no advertising pixels, third-party analytics scripts or account service. Hosting providers process requests needed to deliver pages, which can include technical request information such as IP address. A future analytics integration will require an update to this notice.</p><h2>External links.</h2><p>Official websites, stores and source references have their own privacy policies. Opening an external link makes a request to that website. Exported backup files remain under your control; share them only if you intend to share their contents.</p></> : <><h2>計画とメモは、ブラウザーに保存します。</h2><p>素材の計画と探索メモは、ブラウザーのローカルストレージを使って保存します。同じサイトの英語・日本語ページで共有します。攻略用のデータベースに送信したり、ゲームアカウントに紐付けたりはしません。</p><h2>イベント報酬の計画表。</h2><p>獲得済み、受け取り候補、自分で記録した受取状況は専用のローカルストレージに保存し、英語と日本語で共有します。ゲームアカウントとの照合やURLへの記録はしません。専用のJSON書き出し、形式確認付きの読み込み、確認後の消去を利用できます。この計画表の消去では、ほかの計画は消えません。カレンダーファイルには公開の期限だけを含みます。</p><h2>人物比較のリンク。</h2><p>人物比較ツールは、選択した人物のIDをページのURLに含めます。URLをコピーすると同じ比較を開けます。素材の所持数や探索メモは含みません。素材計画の任意の人物参照もURLを使い、計画のバックアップには保存されません。</p><h2>バックアップを残せます。</h2><p>ツールの「書き出す」でJSONファイルを保存できます。「読み込む」ではブラウザー内で形式を確認し、現在の内容を置き換える前に確認します。読み込みにはファイルサイズと件数の上限があります。クラウド同期は行いません。</p><h2>保存内容を消すには。</h2><p>各ツールの「消去」を使うと、確認後に内容を消去します。ブラウザーの設定からサイトデータを削除することもできます。プライベートブラウジング、サイトデータの削除、端末の変更によりメモを失う場合があります。保存機能が使えない場合も、ツールの使用と書き出しは可能です。</p><h2>検索とサイトの配信。</h2><p>検索はサイトと一緒に配信するインデックスを利用します。現在のアプリには、広告ピクセル、第三者のアクセス解析スクリプト、アカウント機能は含まれていません。ホスティング事業者はページ配信に必要なリクエストを処理します。そこにはIPアドレスなどの技術情報が含まれる場合があります。アクセス解析を追加する場合は、この説明も更新します。</p><h2>外部リンクについて。</h2><p>公式サイト、ストア、出典のリンク先には、それぞれのプライバシーポリシーがあります。外部リンクを開くと、リンク先への通信が発生します。書き出したファイルの管理はご自身で行ってください。共有する際は、中に書いた内容も共有されることを確認してください。</p></>}</article></div></div></Base>
+<Base locale={locale} title={en ? 'Privacy policy' : 'プライバシーポリシー'} description={en ? 'How Silver Palace Guide handles local browser saves, site delivery and Google AdSense advertising cookies.' : 'Silver Palace Guideにおけるブラウザー保存データ、サイト配信、Google AdSenseの広告Cookieの取り扱いについて。'}>
+  <div class="shell" data-pagefind-body>
+    <PageHeading locale={locale} eyebrow={en ? 'PRIVACY & COOKIES' : 'プライバシーとCookie'} title={en ? 'Your notes stay with you.' : 'メモは、あなたの手元に。'} description={en ? 'How personal browser saves, site delivery and advertising cookies work on Silver Palace Guide. Updated 12 December 2026.' : 'Silver Palace Guideにおけるローカル保存データ、サイト配信、広告Cookieの取り扱いについて。2026年12月12日更新。'}/>
+    <div class="page-grid">
+      <article class="prose">
+        {en ? <>
+          <h2>Plans and notes are local.</h2>
+          <p>Your material plan and exploration notes are saved in this browser using local storage. They are shared across the English and Japanese pages on the same site. They are not sent to a guide database or linked to a game account.</p>
+          <h2>Event reward worksheet.</h2>
+          <p>Your recorded draws, planned selection and self-reported claim note are saved under a separate local storage key, shared across English and Japanese. They are not checked against a game account or included in page URLs. This worksheet has its own JSON export, validated import and confirmed clearing action. Clearing it does not clear your other plans. The optional calendar download contains only public event deadlines.</p>
+          <h2>Character comparison links.</h2>
+          <p>The comparison tool puts selected character IDs in the page URL so you can copy or reopen a comparison. It does not put your material quantities or exploration notes in that link. The optional character reference in the material planner also uses a URL parameter and is not included in your worksheet backup.</p>
+          <h2>Keep a backup.</h2>
+          <p>Use Export in a worksheet or notebook to download a JSON copy. Import reads the file in your browser, checks its format and asks before replacing existing data. Imports are limited in size and number of entries. There is no cloud synchronization.</p>
+          <h2>Removing data.</h2>
+          <p>Use Clear in the relevant tool, which asks for confirmation. You can also remove this site's data in your browser settings. Private browsing, clearing site data or changing device can remove your notes. If browser storage is blocked, you can still use the tools and export your work.</p>
+          <h2>Advertising and cookies (Google AdSense).</h2>
+          <p>Silver Palace Guide uses Google AdSense to display advertising on public content pages. Third-party vendors, including Google, use cookies and similar technologies to serve ads based on your prior visits to this website or other websites.</p>
+          <p>Google's use of advertising cookies enables Google and its partners to serve ads to you based on your visits to Silver Palace Guide and/or other sites on the Internet. Your locally stored worksheets, material quantities and exploration notes are not sent to our servers or shared with advertisers by us.</p>
+          <p>You can opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>. You can also opt out of some third-party vendors' uses of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>, or manage cookies directly in your browser settings.</p>
+          <p>For more details on how Google collects and processes data, read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</p>
+          <p>Where required by applicable law — including for visitors in the European Economic Area (EEA), the United Kingdom, Switzerland and applicable U.S. states — consent and opt-out choices are presented through our consent management controls before personalized advertising cookies are used.</p>
+          <h2>Search and site delivery.</h2>
+          <p>Site search runs using a static index delivered with the website and does not require a site account. Hosting and content-delivery providers process technical request information needed to deliver pages, such as your IP address, browser headers and requested URL. No separate first-party user-tracking database is operated by Silver Palace Guide.</p>
+          <h2>External links.</h2>
+          <p>Official websites, stores and source references have their own privacy policies. Opening an external link makes a request to that website. Exported backup files remain under your control; share them only if you intend to share their contents.</p>
+          <h2>Contact.</h2>
+          <p>If you have questions about this privacy policy or advertising disclosures, please reach us through the <a href={path(locale, 'contact')}>Contact page</a>.</p>
+        </> : <>
+          <h2>計画とメモは、ブラウザーに保存します。</h2>
+          <p>素材の計画と探索メモは、ブラウザーのローカルストレージを使って保存します。同じサイトの英語・日本語ページで共有します。攻略用のデータベースに送信したり、ゲームアカウントに紐付けたりはしません。</p>
+          <h2>イベント報酬の計画表。</h2>
+          <p>獲得済み、受け取り候補、自分で記録した受取状況は専用のローカルストレージに保存し、英語と日本語で共有します。ゲームアカウントとの照合やURLへの記録はしません。専用のJSON書き出し、形式確認付きの読み込み、確認後の消去を利用できます。この計画表の消去では、ほかの計画は消えません。カレンダーファイルには公開の期限だけを含みます。</p>
+          <h2>人物比較のリンク。</h2>
+          <p>人物比較ツールは、選択した人物のIDをページのURLに含めます。URLをコピーすると同じ比較を開けます。素材の所持数や探索メモは含みません。素材計画の任意の人物参照もURLを使い、計画のバックアップには保存されません。</p>
+          <h2>バックアップを残せます。</h2>
+          <p>ツールの「書き出す」でJSONファイルを保存できます。「読み込む」ではブラウザー内で形式を確認し、現在の内容を置き換える前に確認します。読み込みにはファイルサイズと件数の上限があります。クラウド同期は行いません。</p>
+          <h2>保存内容を消すには。</h2>
+          <p>各ツールの「消去」を使うと、確認後に内容を消去します。ブラウザーの設定からサイトデータを削除することもできます。プライベートブラウジング、サイトデータの削除、端末の変更によりメモを失う場合があります。保存機能が使えない場合も、ツールの使用と書き出しは可能です。</p>
+          <h2>広告配信とCookie（Google AdSense）。</h2>
+          <p>Silver Palace Guideでは、公開コンテンツページでの広告配信にGoogle AdSenseを利用しています。Googleを含む第三者配信事業者は、当サイトや他のウェブサイトへの過去のアクセス情報に基づいて広告を配信するため、Cookieなどの技術を使用します。</p>
+          <p>Googleが広告Cookieを使用することにより、お客様が当サイトや他のウェブサイトにアクセスした際の情報に基づいて、Googleやそのパートナーが適切な広告を表示できます。ブラウザーに保存された計画表、所持素材数、探索メモの内容を当サイトからサーバーへ送信したり、広告主へ提供したりすることはありません。</p>
+          <p>パーソナライズ広告は、<a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Googleの広告設定</a>から無効にできます。また、<a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>にアクセスして、一部の第三者配信事業者のパーソナライズ広告用Cookieを無効にすることもできます。ブラウザーの設定からCookieを管理・削除することも可能です。</p>
+          <p>Googleによるデータの収集・利用方法の詳細は、<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用</a>をご確認ください。</p>
+          <p>欧州経済領域（EEA）、英国、スイスおよび米国各州などの適用法令で求められる地域からのアクセスでは、パーソナライズ広告用Cookieの使用前に、同意管理またはオプトアウトの選択肢が案内されます。</p>
+          <h2>検索とサイトの配信。</h2>
+          <p>サイト内検索はサイトと一緒に配信する静的インデックスを利用し、アカウント登録は不要です。ホスティングおよび配信事業者は、ページ配信に必要な技術情報（IPアドレス、ブラウザーのヘッダー、アクセス先URLなど）を処理する場合があります。当サイト独自のユーザー追跡データベースは運用していません。</p>
+          <h2>外部リンクについて。</h2>
+          <p>公式サイト、ストア、出典のリンク先には、それぞれのプライバシーポリシーがあります。外部リンクを開くと、リンク先への通信が発生します。書き出したファイルの管理はご自身で行ってください。共有する際は、中に書いた内容も共有されることを確認してください。</p>
+          <h2>お問い合わせ。</h2>
+          <p>このプライバシーポリシーや広告表示に関するご質問は、<a href={path(locale, 'contact')}>お問い合わせページ</a>からご連絡ください。</p>
+        </>}
+      </article>
+    </div>
+  </div>
+</Base>

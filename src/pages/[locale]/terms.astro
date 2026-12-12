@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import { locales, path, type Locale } from '../../lib/i18n';
+export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
+const locale = Astro.params.locale as Locale;
+const en = locale === 'en';
+---
+<Base locale={locale} title={en ? 'Terms of use' : '利用規約'} description={en ? 'Terms of use, intellectual property notices, disclaimers and advertising disclosures for Silver Palace Guide.' : 'Silver Palace Guideの利用規約、知的財産権の表示、免責事項、広告表示について。'}>
+  <div class="shell" data-pagefind-body>
+    <PageHeading locale={locale} eyebrow={en ? 'TERMS OF USE' : '利用規約'} title={en ? 'Using the archive.' : '当サイトのご利用について。'} description={en ? 'Conditions, intellectual property notices and disclaimers for Silver Palace Guide. Updated 12 December 2026.' : 'Silver Palace Guideの利用条件、権利表記および免責事項について。2026年12月12日更新。'}/>
+    <div class="page-grid">
+      <article class="prose">
+        {en ? <>
+          <h2>Independent fan-made website.</h2>
+          <p>Silver Palace Guide is an unofficial, fan-made informational resource and planning toolkit for <em>Silver Palace</em>. It is not affiliated with, endorsed by, sponsored by or operated by Silver Studio, Happy Elements or Elementa.</p>
+          <h2>Intellectual property and trademarks.</h2>
+          <p>All game titles, character names, official artwork, promotional scenes, portraits and trademarks related to <em>Silver Palace</em> belong to their respective rights holders. Original editorial guides, translations, site graphics, architectural illustrations and planning tools on this website are published by Silver Palace Guide for personal, non-commercial reference. You may link to our pages, but you may not republish or redistribute our guides or tools as your own work without permission.</p>
+          <h2>Informational accuracy and disclaimers.</h2>
+          <p>Guides, event schedules, currency notes, banner details and redeem codes are compiled from public official announcements and verified observations at the time of checking. Game specifications, schedules and terms may change at any time by the official publisher. All content and planning tools are provided on an "as is" basis without warranties of completeness, uninterrupted availability or fitness for a particular purpose.</p>
+          <h2>Browser-based planning tools.</h2>
+          <p>Interactive worksheets, checklists and exploration notes store data locally in your browser. You are responsible for keeping your own exported JSON backups. We are not liable for loss of locally stored browser notes caused by browser settings, device changes or cleared site data.</p>
+          <h2>External links and advertising.</h2>
+          <p>This website contains links to external sites, including official game pages and source references, as well as third-party advertisements served via Google AdSense. We do not control the content or privacy practices of external websites or advertised third-party services. For information on advertising cookies and data handling, see our <a href={path(locale, 'privacy')}>Privacy policy</a>.</p>
+          <h2>Changes to these terms.</h2>
+          <p>We may update these terms as the site evolves or as game coverage expands. Continued use of the website after updates constitutes acceptance of the revised terms. Questions or rights-holder requests can be submitted via our <a href={path(locale, 'contact')}>Contact page</a>.</p>
+        </> : <>
+          <h2>非公式ファンサイトとしての位置づけ。</h2>
+          <p>Silver Palace Guideは、『白銀の城（Silver Palace）』に関する情報整理および計画支援を目的とした非公式のファンサイトです。Silver Studio、Happy Elements、Elementaとは一切関係がなく、公式による提携・承認・後援を受けるものではありません。</p>
+          <h2>知的財産権および商標について。</h2>
+          <p>『白銀の城（Silver Palace）』に関連するゲームタイトル、登場人物名、公式イラスト、宣伝ビジュアル、肖像および商標などの権利は、すべて各権利者に帰属します。当サイト独自の解説文、翻訳、サイト用図案、街並みイラスト、各種ツールは個人の参考用途として公開しています。ページへのリンクは自由ですが、許可なく記事やツールを転載・再配布することはご遠慮ください。</p>
+          <h2>情報の正確性と免責事項。</h2>
+          <p>当サイトのガイド、イベント日程、通貨・ガチャ情報、引換コード等は、確認時点の公式発表および検証記録に基づいて作成しています。ゲーム内の仕様、開催期間、配布条件は運営会社の判断により変更される場合があります。すべての記事およびツールは現状有姿で提供され、完全性、継続的な利用可能性、特定目的への適合性について保証するものではありません。</p>
+          <h2>ブラウザー保存ツールの利用。</h2>
+          <p>計画表やチェックリスト、探索メモなどの対話型ツールは、お使いのブラウザーのローカルストレージにデータを保存します。JSON形式でのバックアップ管理はご自身の責任で行ってください。ブラウザーの設定変更、端末の移行、サイトデータの削除等による保存データの消失について、当サイトは責任を負いません。</p>
+          <h2>外部リンクおよび広告について。</h2>
+          <p>当サイトには公式サイトや出典資料などの外部リンクのほか、Google AdSenseを通じた第三者配信の広告が含まれます。外部サイトや広告先サービスの内容、プライバシー保護方針について当サイトは管理しておらず、責任を負いません。広告Cookieの取り扱いについては<a href={path(locale, 'privacy')}>プライバシーポリシー</a>をご確認ください。</p>
+          <h2>規約の改定。</h2>
+          <p>当サイトは、サイトの更新や掲載範囲の拡大に応じて本規約を改定することがあります。改定後に当サイトを継続利用された場合、改定後の規約に同意したものとみなします。ご質問や権利に関するご連絡は<a href={path(locale, 'contact')}>お問い合わせページ</a>よりお送りください。</p>
+        </>}
+      </article>
+      <aside class="panel">
+        <h3>{en ? 'Related pages' : '関連ページ'}</h3>
+        <ol class="source-list">
+          <li><a href={path(locale, 'about')}>{en ? 'About & editorial policy' : '運営・編集方針'}</a></li>
+          <li><a href={path(locale, 'privacy')}>{en ? 'Privacy policy' : 'プライバシーポリシー'}</a></li>
+          <li><a href={path(locale, 'contact')}>{en ? 'Contact' : 'お問い合わせ'}</a></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</Base>

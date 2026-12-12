@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import { locales, path, type Locale } from '../../lib/i18n';
+export const getStaticPaths = () => locales.map((locale) => ({ params: { locale } }));
+const locale = Astro.params.locale as Locale;
+const en = locale === 'en';
+const officialUrl = `https://silverpalace.elementagames.com/${en ? 'en-us' : 'ja-jp'}/`;
+---
+<Base locale={locale} title={en ? 'Contact' : 'お問い合わせ'} description={en ? 'How to report factual corrections, translation notes, rights-holder requests or general inquiries for Silver Palace Guide.' : 'Silver Palace Guideへの記事訂正、翻訳の指摘、権利者からのご連絡、一般的なお問い合わせ方法。'}>
+  <div class="shell" data-pagefind-body>
+    <PageHeading locale={locale} eyebrow={en ? 'CONTACT & CORRECTIONS' : 'お問い合わせ・訂正'} title={en ? 'Reach the editors.' : '編集部へのご連絡。'} description={en ? 'Report factual corrections, translation notes, tool bugs or policy questions. Updated 12 December 2026.' : '事実の訂正、翻訳のご指摘、ツールの不具合、各種ポリシーに関するご連絡窓口です。2026年12月12日更新。'}/>
+    <div class="page-grid">
+      <article class="prose">
+        {en ? <>
+          <h2>Content corrections and tool issues.</h2>
+          <p>If you spot an inaccurate date, translation discrepancy, broken link or calculation issue, please submit a report through our <a href="https://github.com/aieasygames-alt/silverpalaceguide/issues/new?template=content-correction.yml" target="_blank" rel="noopener noreferrer">public correction form on GitHub</a>.</p>
+          <p>To help us verify and resolve the report quickly, please include:</p>
+          <ul>
+            <li>The full page URL and language edition (`en` or `ja`).</li>
+            <li>An official announcement link, source reference or reproducible observation.</li>
+            <li>The relevant server or game version when applicable.</li>
+          </ul>
+          <h2>General inquiries, privacy and rights-holder requests.</h2>
+          <p>For general site feedback, privacy or advertising questions, or copyright and rights-holder notices, please open a thread on the <a href="https://github.com/aieasygames-alt/silverpalaceguide/issues" target="_blank" rel="noopener noreferrer">Silver Palace Guide repository issues page</a>.</p>
+          <p>Reports on GitHub are public and require a GitHub account. Do not attach personal contact details, game account credentials, payment receipts or exported save backups, and keep story spoilers out of issue titles.</p>
+          <h2>Official game support.</h2>
+          <p>Silver Palace Guide is an independent, fan-made archive and is not affiliated with Silver Studio, Happy Elements or Elementa. We cannot assist with in-game accounts, pre-registration rewards delivery, purchases, redemption errors or game client support. For official customer support, visit the <a href={officialUrl} target="_blank" rel="noopener noreferrer">official Silver Palace website</a>.</p>
+        </> : <>
+          <h2>記事内容の訂正・ツールの不具合報告。</h2>
+          <p>記載日時の誤り、翻訳の相違、リンク切れ、ツールの計算不具合を見つけた場合は、<a href="https://github.com/aieasygames-alt/silverpalaceguide/issues/new?template=content-correction.yml" target="_blank" rel="noopener noreferrer">GitHubの公開訂正フォーム</a>よりご報告ください。</p>
+          <p>迅速に確認・修正するため、以下の情報をご記入ください。</p>
+          <ul>
+            <li>該当ページのURLと言語版（英語または日本語）。</li>
+            <li>公式発表のリンク、出典情報、または再現手順。</li>
+            <li>該当するサーバーやゲームバージョン（関係する場合）。</li>
+          </ul>
+          <h2>一般的なお問い合わせ・プライバシー・権利に関するご連絡。</h2>
+          <p>サイト全般へのご意見、プライバシーや広告表示に関するご質問、著作権や権利者様からのご連絡は、<a href="https://github.com/aieasygames-alt/silverpalaceguide/issues" target="_blank" rel="noopener noreferrer">Silver Palace Guide 公開リポジトリのIssuesページ</a>よりお送りください。</p>
+          <p>GitHubでの報告は公開され、GitHubアカウントが必要です。個人情報、ゲームアカウントの認証情報、課金明細、ツールのバックアップファイルなどは添付しないでください。また、タイトルには物語のネタバレを含めないでください。</p>
+          <h2>ゲーム公式のサポートについて。</h2>
+          <p>Silver Palace Guideはファンによる非公式サイトであり、Silver Studio、Happy Elements、Elementaとは関係ありません。ゲームアカウント、事前登録特典の配布、課金・決済、コード引換エラー、ゲーム本体の動作に関するサポートは対応できません。公式サポートは<a href={officialUrl} target="_blank" rel="noopener noreferrer">白銀の城 公式サイト</a>をご利用ください。</p>
+        </>}
+      </article>
+      <aside class="panel">
+        <h3>{en ? 'Site policies' : 'サイト方針・規約'}</h3>
+        <ol class="source-list">
+          <li><a href={path(locale, 'about')}>{en ? 'About & editorial policy' : '運営・編集方針'}</a></li>
+          <li><a href={path(locale, 'privacy')}>{en ? 'Privacy policy' : 'プライバシーポリシー'}</a></li>
+          <li><a href={path(locale, 'terms')}>{en ? 'Terms of use' : '利用規約'}</a></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</Base>

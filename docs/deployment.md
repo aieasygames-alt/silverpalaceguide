@@ -58,10 +58,10 @@ Git 仓库和 Pages 项目已创建并关联。本地目录可独立完成构建
 1. 在 Pages 项目的 Custom domains 中添加 `silverpalaceguide.com`，按 Cloudflare 提示完成 DNS 验证与绑定。
 2. 如使用 `www`，同时添加并验证 `www.silverpalaceguide.com`；只创建 DNS 记录不足以完成 Pages 域名绑定。
 3. `public/_redirects` 将根路径 302 定向到 `/en/`。Pages 不支持域名级 `_redirects` 源地址；`www` 到主域由 Cloudflare 区级 Single Redirect `WWW to canonical HTTPS` 负责。
-4. `public/_headers` 配置安全头和带内容哈希资源的长缓存；允许搜索使用 WebAssembly，但不开放任意脚本求值。
-5. 如以后增加统计或外部资源，需同时审阅 CSP 与隐私说明。
+4. `public/_headers` 配置安全头（含兼容 Google AdSense 广告与同意管理平台的 CSP 策略）和带内容哈希资源的长缓存；允许搜索使用 WebAssembly。
+5. `public/ads.txt` 声明 Google AdSense 发布商授权记录；隐私政策（`/[locale]/privacy/`）、联系页面（`/[locale]/contact/`）和使用条款（`/[locale]/terms/`）已与广告 Cookie 披露同步，预览构建与 `noindex` 页面不输出 AdSense 脚本。
 
-Astro 的 `vite.build.assetsInlineLimit` 设置为 `0`，避免小型脚本内联后被 CSP 拦截。构建验证会拒绝可执行的内联脚本。
+Astro 的 `vite.build.assetsInlineLimit` 设置为 `0`，避免小型脚本内联后影响构建期对自研内联脚本的拦截。构建验证会拒绝未标记来源的可执行内联脚本。
 
 ## 发布前验证
 
