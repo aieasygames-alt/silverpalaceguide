@@ -7,14 +7,14 @@ summary: 'Avoid irreversible day-one mistakes in Silver Palace: 4 isolated serve
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '11 December Global Launch FAQs and 5 December launch preview'
-updatedAt: '2026-12-12'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja]
+gameVersion: '14 December Global Launch Live & 11 December FAQs'
+updatedAt: '2026-12-14'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 0.6
 ---
-**Before you press Start on 14 December at 11:00 (UTC+8), check the irreversible choices first.** Official launch announcements confirm four isolated regional servers with no cross-server transfers, a one-time unchangeable claim on the *Mystery Unveiled* web event, and a mandatory uninstall of old beta clients.
+**Global servers are live now (opened 14 December at 11:00 UTC+8 / 12:00 JST)—check these irreversible choices before locking in your server and rewards.** Official launch announcements confirm four isolated regional servers with no cross-server transfers, a one-time unchangeable claim on *Mystery Unveiled*, and a mandatory uninstall of old beta clients.
 
 ## Irreversible and high-impact choices at a glance
 
@@ -37,11 +37,11 @@ The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-u
 
 ## How to claim Mystery Unveiled and launch mail without losing rewards
 
-1. **Finish web-event draws before 13 December, 23:59 (UTC+8):** Unused Mind Lenses and Evidence Keys expire when draws close. Track your 6 planned slots in our [event reward planner](../../tools/event-rewards/).
-2. **Create your in-game character first on 14 December:** You must have an active character on your final server before claiming external rewards.
-3. **Complete the Mystery Unveiled claim once:** Return to the [official event page](https://silverpalace.elementagames.com/special/overture/) before **29 December, 10:00 (UTC+8)**, select up to 6 entries, confirm the target character, and submit carefully—**the recipient and chosen items cannot be changed afterward**.
-4. **Collect 35M milestone mail:** All players receive `Cordelia | Delinquent`, `Simulation Shot ×20`, `The Science of All Things: Volume III ×10` and `Ounces ×80,000` via in-game mail after launch (once mailbox unlocks).
-5. **Redeem `SILVERPALACE1214` before 21 December, 23:59 (UTC+8):** Follow the [redeem code guide](../redeem-codes/) on the official website and check your mail within 30 days.
+1. **Create your in-game character first on your final server:** You must have an active character before claiming external web rewards or redeem codes.
+2. **Complete the Mystery Unveiled claim once (draws closed 13 Dec):** Return to the [official event page](https://silverpalace.elementagames.com/special/overture/) before **29 December, 10:00 (UTC+8)** (`11:00 JST`), select up to 6 drawn entries (review in our [event reward planner](../../tools/event-rewards/)), confirm the target character, and submit carefully—**the recipient and chosen items cannot be changed afterward**.
+3. **Collect 35M milestone mail:** All players receive **4★ `Cordelia | Delinquent`**, `Simulation Shot ×20`, `The Science of All Things: Volume III ×10` and `Ounces ×80,000` via in-game mail (once mailbox unlocks).
+4. **Redeem `SILVERPALACE1214` before 21 December, 23:59 (UTC+8):** Follow the [redeem code guide](../redeem-codes/) on the official website (active now) and collect the mail within 30 days.
+5. **Unlock City Events for Opening Sign In (+10 Judgement Shots):** Newly added on 14 December, unlock **City Events** in-game and sign in for 7 days to claim **Judgement Shot ×10**, alongside **Fortnight of Deduction** (`5★ Cynthia II`).
 
 ## Clean install and pre-download checklist
 
@@ -51,6 +51,6 @@ The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-u
 
 ## Check these before spending pulls or picking your protagonist
 
-- **Do not overlook free 5-star Cynthia II:** *Fortnight of Deduction* (14-day launch login) awards **5★ Cynthia II | Luna's Scion**, her Motive **The Daydream Mystery**, and **Silverium Pegasus: Zephyr**. Notice she is also shown in the **Debut Performance** beginner banner (5★ within 50 Revelations)—factor that in before rerolling or picking early targets. See [all 146 free pull equivalents](../launch-rewards/).
+- **Do not overlook free 5-star Cynthia II:** *Fortnight of Deduction* (14-day launch login) awards **5★ Cynthia II | Luna's Scion**, her Motive **The Daydream Mystery**, and **Silverium Pegasus: Zephyr**. Notice she is also shown in the **Debut Performance** beginner banner (5★ within 50 Revelations)—factor that in before rerolling or picking early targets. See [all 156 free pull equivalents](../launch-rewards/).
 - **Hold Reactor Crystals until checking the target banner:** Confirm whether a banner uses **Judgement Shot**, **Deduction Shot** or **Simulation Shot** before converting crystals. Read the [gacha & currency rules](../gacha-currencies-banners/).
 - **Check Detective portrait rules on live launch:** Our [character archive](../../characters/#main-character) groups both Detective identities (*The Raven's Claws* and *The Raven's Beak*). Pre-launch profiles do not establish whether your initial Detective choice can be changed later—read the on-screen prompt carefully when starting.

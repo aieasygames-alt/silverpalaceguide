@@ -3,26 +3,26 @@ translationId: redeem-codes
 locale: en
 slug: redeem-codes
 title: 'Silver Palace codes: rewards, expiry and redemption'
-summary: 'SILVERPALACE1214 opens after launch on December 14. Check its rewards, December 21 expiry, official website redemption and mailbox rules.'
+summary: 'SILVERPALACE1214 is ACTIVE NOW (14 Dec launch – 21 Dec 23:59 UTC+8 / 22 Dec 00:59 JST). Check all verified codes, rewards, expiry and official website-to-mail redemption steps.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '5 December 2026 official launch preview; pre-launch'
-updatedAt: '2026-12-10'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja]
+gameVersion: '14 December 2026 global launch check'
+updatedAt: '2026-12-14'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 0.5
 ---
-**SILVERPALACE1214** is the redemption code announced in the **5 December 2026 official launch preview**. It becomes usable **after launch on 14 December** and expires **21 December 2026 at 23:59 (UTC+8)**. As of this guide’s **10 December** check across the official news overview and visible 10 December official X posts, `SILVERPALACE1214` remains the only verified code and its redemption window has not started.
+**`SILVERPALACE1214` is ACTIVE NOW** following Silver Palace’s **14 December 2026 (11:00 UTC+8 / 12:00 JST)** global launch, and expires **21 December 2026 at 23:59 (UTC+8)** (**22 December, 00:59 JST**). Based on our **14 December launch-morning check** of `@SilverPalace_EN`, `@SilverPalace_JA` and the live official website bundle, `SILVERPALACE1214` remains the **only verified official redeem code**—no additional launch-day codes have been posted yet.
 
 ## Silver Palace code and validity
 
-| Code / rule | Official announcement |
+| Code / rule | Official launch status (checked 14 December) |
 | --- | --- |
-| Code | `SILVERPALACE1214` |
-| Opens | 14 December, following launch; no separate opening hour supplied |
-| Expires | 21 December 2026, 23:59 UTC+8 / 15:59 UTC |
+| Code | `SILVERPALACE1214` (**ACTIVE NOW**) |
+| Opened | **14 December 2026, 11:00 UTC+8 / 12:00 JST** (with global launch) |
+| Expires | **21 December 2026, 23:59 UTC+8** / **22 December, 00:59 JST** / **15:59 UTC** |
 | Where to redeem | Official Silver Palace website |
 | Limit | Once per character |
 | Delivery | In-game mail; redeemed reward mail remains valid for 30 days |
@@ -39,24 +39,26 @@ The overview separately states that **160 Reactor Crystals exchange for one Judg
 
 The announced route is the **official website**, with rewards sent through **in-game mail**:
 
-1. Wait until the code window opens after launch, then open the [official Silver Palace website](https://silverpalace.elementagames.com/en-us/).
-2. Follow its redemption instructions and check the account and receiving character displayed there.
-3. Enter `SILVERPALACE1214` exactly and review the website’s result.
-4. Check the receiving character’s in-game mailbox and collect the rewards before the mail expires.
+1. Create your in-game character on your intended server first (servers do not share data).
+2. Open the [official Silver Palace website](https://silverpalace.elementagames.com/en-us/) and navigate to its code redemption option.
+3. Log in with the same account and confirm the account and receiving character displayed there.
+4. Enter `SILVERPALACE1214` exactly and review the website’s confirmation message.
+5. Check the receiving character’s in-game mailbox and collect the rewards before the 30-day mail timer expires.
 
-The preview does not show every login, server-selection or menu step. This guide has not tested the live redemption form. We will add interface screenshots once it is available; the guide itself does not collect account details or redeem codes.
+During our **14 December launch-morning check**, the official website portal experienced heavy launch traffic (pages stalled before hydrating). If the site loads slowly, wait briefly and retry rather than entering your credentials on third-party sites. We will add direct redemption form screenshots and subpage details once the portal responds consistently; this guide itself never collects account details or redeems codes.
 
 ## Why might the code not work?
 
-- **Before launch:** the announced validity begins after the 14 December opening, rather than immediately after the broadcast.
-- **After the deadline:** use the complete UTC+8 date and time above, not just “December 21” in your timezone.
-- **Already used:** the official limit is once per character.
-- **No mail visible:** confirm the receiving character, successful website result and mailbox. A saved code is not confirmation that a redemption completed.
+- **No character created yet:** Create your character on your chosen server before redeeming; external rewards need a recipient character.
+- **Official site traffic spike:** Heavy launch-day load can delay page rendering—reload the official website rather than using unverified mirrors.
+- **After the deadline:** Use the complete UTC+8 date and time above (`21 December, 23:59 UTC+8` / `22 December, 00:59 JST`), not just “December 21” in your timezone.
+- **Already used:** The official limit is once per character.
+- **No mail visible:** Confirm the receiving server/character, successful website result and in-game mailbox unlock status. A saved code is not confirmation that a redemption completed.
 
 The card does not establish every region or server exception. If the website reports a restriction, use its current notice and official support guidance rather than assuming another account will fix it.
 
 ## Is this the same as Mystery Unveiled rewards?
 
-**No.** This code is a separate launch-preview reward. [Mystery Unveiled](../mystery-unveiled/) requires drawing entries and making a one-time selection of up to six on the event website, with a claim deadline of **29 December, 10:00 UTC+8**. The newly unlocked **35M pre-registration milestone rewards** (announced 10 December: Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent) are also separate and arrive via in-game mail after launch without needing a code. None of these deadlines extend `SILVERPALACE1214`’s validity.
+**No.** This code is a separate launch-preview reward. [Mystery Unveiled](../mystery-unveiled/) draws are now closed (**13 December, 23:59 UTC+8**), and its one-time manual claim of up to six drawn entries is **open now until 29 December, 10:00 UTC+8**. Both the **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and **4★ Cordelia | Delinquent**, sent via in-game mail) and the newly added **Opening Sign In** 7-day event (**Judgement Shot ×10**, unlocked via **City Events**) are also separate campaigns—see our [launch rewards guide](../launch-rewards/) for the full **156-pull** breakdown. None of these deadlines extend `SILVERPALACE1214`’s validity.
 
 Keep the [launch dates](../launch-preparation/), code deadline and event claim deadline separate. Downloading the game or pre-registering alone does not complete either claim.

@@ -579,5 +579,53 @@
     ],
     "limitations": "Pre-launch website check. Official in-game voice credits and protagonist creation options may add details on 14 December.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-launch-en-20261214",
+    "title": "Silver Palace — Global Launch Live & Opening Sign In Announcement (EN)",
+    "url": "https://x.com/SilverPalace_EN/status/2132302055117332825",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-14",
+    "checkedAt": "2026-12-14",
+    "kind": "official-social",
+    "facts": [
+      "Announces Silver Palace is now available worldwide (14 December 2026), alongside the Official Launch Trailer - The Hour of Unveiling.",
+      "Announces the Opening Sign In event (added after pre-download began) is live now: after unlocking the City Events function, sign in for 7 days to claim Judgement Shot ×10.",
+      "Public @SilverPalace_EN posts checked 14 December morning show no new redemption codes beyond SILVERPALACE1214."
+    ],
+    "limitations": "Official launch-morning social announcement. Does not supply exact chapter/rank prerequisite for City Events, banner drop probabilities or a standalone web code-redemption subpage URL.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-launch-ja-20261214",
+    "title": "白銀の城 — 正式サービス開始＆「開幕ログイン」告知（日本語）",
+    "url": "https://x.com/SilverPalace_JA/status/2132302056824140165",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-14",
+    "checkedAt": "2026-12-14",
+    "kind": "official-social",
+    "facts": [
+      "Confirms 『白銀の城』正式サービス開始 alongside Official Launch Trailer 「幕を破るとき」.",
+      "Confirms Opening Sign In Japanese terms 「開幕ログイン」 and 「街の行事」: unlock 【街の行事】 and log in for 7 days to claim 「精査弾」×10.",
+      "Includes Dec 14-only hashtag campaign 「フウのお出迎え大作戦！」 ending 2026/12/14 23:59 JST; no additional redeem codes beyond SILVERPALACE1214 visible."
+    ],
+    "limitations": "Official Japanese launch-morning social announcement. Does not publish in-game unlock chapters, drop rates or standalone patch notes.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-site-20261214",
+    "title": "Silver Palace — live launch website bundle check (14 December)",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa",
+    "checkedAt": "2026-12-14",
+    "kind": "official-website",
+    "facts": [
+      "Live official EN site bundle updated to 'Silver Palace - 12/14 GLOBAL LAUNCH' with live 'Download Now' and 'PC Download' states linking to PC, Epic Games Store, PS5, App Store and Google Play / Google Play PC.",
+      "Explicitly confirms Cordelia | Delinquent is a 'New 4-Star Character' paired with Simulation Shot ×20 in the Global Pre-Registration Milestone.",
+      "Documents Revelation (gacha) history behavior: records span the last 6 months, new entries may take approximately 1 hour to appear, and all times follow the server's timezone.",
+      "Publishes Bunsen | Sanitiser (Twilight Morningstar) official biography: Adviser to the Office of Frontier Exploration of the United Mining Industry handling special contamination incidents in Gravelkin and surrounding areas, with a body permanently frozen at age 12."
+    ],
+    "limitations": "Live launch-morning check of s.elementagames.com EN UI/config bundle while /news hydration and /special/overture/ stalled under heavy launch-day load. No live code-redemption subpage URL or post-launch Mystery Unveiled claim screen could be inspected.",
+    "assets": "Factual reference only."
   }
 ]

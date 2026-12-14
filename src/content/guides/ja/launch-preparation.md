@@ -3,38 +3,38 @@ translationId: launch-preparation
 locale: ja
 slug: launch-preparation
 title: '白銀の城のリリース日・開始時刻（12/14 12:00 JST）・カウントダウン'
-summary: '白銀の城の正式サービス開始は2026年12月14日12:00 JST（11:00 UTC+8）で全機種同時。リアルタイムカウントダウン、4サーバー、事前DLと期限を整理します。'
+summary: '『白銀の城』は2026年12月14日12:00 JST（11:00 UTC+8）に全4機種で正式サービス開始！世界時刻、4サーバー区分、開幕ログインや引換期限を整理。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '12月11日公式FAQおよび12月5日リリース予告'
-updatedAt: '2026-12-12'
-revision: 9
-sourceRevision: 8
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
+gameVersion: '12月14日正式サービス開始告知・12月11日公式FAQ'
+updatedAt: '2026-12-14'
+revision: 10
+sourceRevision: 9
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 1
 ---
 ## リリース情報：日付があるもの・確認が必要なもの
 
-**12月12日確認：** 公式の[『白銀の城』リリースに関するよくある質問（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)により、**2026年12月14日12:00（JST）**（11:00 UTC+8）に **PC・iOS・Android・PlayStation 5** で全世界同時リリースすることが確定し、**事前ダウンロードも配信中**です。
+**正式サービス開始（2026年12月14日）：** 公式Xとライブ版公式サイトにより、**『白銀の城』は2026年12月14日12:00（JST）**（11:00 UTC+8）に **PC・iOS・Android・PlayStation 5** で全世界同時リリースされました。開服にあわせて7日間ログインで**精査弾×10**がもらえる新イベント**「開幕ログイン」**も開催中です。
 
-| 項目 | 公式FAQで確定した内容 |
+| 項目 | 12月14日時点の公式状況 |
 | --- | --- |
-| リリース日時 | **2026年12月14日 12:00（JST）** / **11:00（UTC+8）**。4機種同時リリース |
-| 事前ダウンロード | **配信中**（12月11日開始）。旧「二分法テスト」「二分法：リトレース」のランチャー・本体は完全アンインストールが必須 |
-| サーバー区分 | **4つの独立サーバー：** `Americas`、`Asia`、`Europe`、`HK,MO,TW`。**異なるサーバー間でデータは非共有。** 詳細は[サーバー選び・取り返しのつかない要素](../day-one-checklist/)へ |
+| サービス状況 | **正式サービス開始済み**（**2026年12月14日 12:00 JST** / **11:00 UTC+8** に4機種同時オープン） |
+| ダウンロード | **配信中**（公式サイト「Download Now」・各ストアで提供中）。旧「二分法テスト」「二分法：リトレース」は完全アンインストール必須 |
+| サーバー区分 | **4つの独立サーバー：** `Americas`、`Asia`、`Europe`、`HK,MO,TW`。**異なるサーバー間でデータは非共有。** 詳細は[サーバー選び・取り返しチェック](../day-one-checklist/)へ |
 | クロスセーブ | **同じサーバー内**であれば PC・iOS・Android・PS5 でデータ共有可能（Elementa、Google、PlayStation、Facebook、Apple ID対応） |
 | PC・Steam | 公式PCランチャーと Epic Games Store を案内。Steam 配信は未確認。[PC容量115GB・動作環境とSteamの説明](../platforms-downloads/#白銀の城はsteamで配信される) |
 
-### 準備と受け取りの日程を確認
+### リリース後の日程と受け取り期限
 
-1. **事前ダウンロード：配信中（12月11日〜）。** 旧テスト版のランチャーとゲーム本体をアンインストールしてから導入してください（空き容量目安：PC **115GB以上**・PS5 **75GB以上**・iOS **40GB以上**・Android **35GB以上**）。
-2. **「難事件発生」抽選終了：12月14日00:59 JST**（12月13日23:59 UTC+8）。抽選アイテムはこの期限までに使い切ってください。
-3. **正式サービス開始：12月14日12:00 JST**（11:00 UTC+8）。先にサーバーを選んでキャラクターを作成してから外部報酬を受け取ります。
-4. **引換コード終了：12月22日00:59 JST**（12月21日23:59 UTC+8）。[SILVERPALACE1214](../redeem-codes/)を公式サイトで入力します（メール有効期間30日）。
-5. **事前イベント受取終了：12月29日11:00 JST**（同日10:00 UTC+8）。公式イベントへ戻り、1回限りの手動受け取りを完了します。
+1. **ゲーム本体ダウンロード：配信中。** 旧テスト版のランチャーとゲーム本体をアンインストールしてから導入してください（空き容量目安：PC **115GB以上**・PS5 **75GB以上**・iOS **40GB以上**・Android **35GB以上**）。
+2. **「難事件発生」抽選：終了済み（12月14日00:59 JST）。** キャラ作成後、**12月29日11:00 JST**までに1回限りの手動受け取りを完了してください。
+3. **「開幕ログイン」（12/14追加）：開催中。** ゲーム内で【**街の行事**】機能を解放し、7日間ログインで**精査弾×10**を獲得できます（14日間の再演も同時開催）。
+4. **引換コード終了：12月22日00:59 JST**（12月21日23:59 UTC+8）。[SILVERPALACE1214](../redeem-codes/)は現在公式サイトで入力可能です（メール有効期間30日）。
+5. **限定ピックアップ第1弾「復讐の蟻」：12月14日〜1月4日開催中。** ★5シンデレラのほか、初心者ガチャ（50回以内に★5確定）も開始しています。
 
-解放された**事前登録3,500万人達成報酬**（オンス×80,000、『万物の研究』発展×10、推理弾×20、コーディリア・不良生徒）はリリース後の**ゲーム内メール**で配布され、`SILVERPALACE1214` や「難事件発生」の手動受け取りとは別手続きです。[リリース特典まとめ](../launch-rewards/)、[Ver.1.0イベント「宵闇の星」・探偵パス](../version-1-events-packs/)、[サーバー選び・開服チェックリスト](../day-one-checklist/)、[対応機種・容量・対処法](../platforms-downloads/)もあわせてご覧ください。
+解放された**事前登録3,500万人報酬**（★4 `コーディリア・不良生徒`、推理弾×20、`『万物の研究』発展×10`、オンス×80,000）は**ゲーム内メール**で配布され、合計は**156連相当**になりました。[リリース特典まとめ](../launch-rewards/)、[Ver.1.0イベント「宵闇の星」・探偵パス](../version-1-events-packs/)、[開服チェックリスト](../day-one-checklist/)、[対応機種・容量・対処法](../platforms-downloads/)もご覧ください。
 
 <div class="guide-section-anchor" id="日付と詳細を確認しましょう"></div>
 
@@ -91,6 +91,6 @@ Elementaが[2026年10月31日に公開した発表](https://www.gamespress.com/S
 
 ## リリース当日まで事前イベントの抽選ができる？
 
-**公式「難事件発生」の抽選期限は2026年12月13日23:59（UTC+8）で、発表されたリリース日の前です。** 正式サービス開始後の受け取り期限は別に設定され、2026年12月29日10:00（UTC+8）です。抽選と受け取りは別の手続きなので、抽選をリリース当日まで待たないようにしましょう。
+**抽選期間は2026年12月14日00:59（JST）（12月13日23:59 UTC+8）で終了し、現在は2026年12月29日11:00（JST）（同日10:00 UTC+8）までの受け取り期間に入っています。**
 
-[イベントガイド](../mystery-unveiled/)でルールを確認し、[報酬選択プランナー](../../tools/event-rewards/)で獲得済みから最大6点の候補を整理できます。実際の受け取りは公式サイトで手動で行ってください。
+[イベントガイド](../mystery-unveiled/)で手順を確認し、[報酬選択プランナー](../../tools/event-rewards/)で候補を整理できます。ゲーム内キャラクター作成後、公式イベントサイトで手動受け取りを確定してください。

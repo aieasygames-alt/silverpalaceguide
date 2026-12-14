@@ -3,33 +3,33 @@ translationId: mystery-unveiled
 locale: ja
 slug: mystery-unveiled
 title: '白銀の城「難事件発生」報酬・抽選期限・受け取り方法'
-summary: '抽選終了と受け取り期限の違い、同名報酬の枠数、最大6点を一度だけ受け取る手順を公式ルールに沿って整理します。'
+summary: '「難事件発生」の抽選は12月14日00:59 JSTで終了し、現在は最大6点を選ぶ1回限りの手動受け取り期間（12月29日11:00 JSTまで）です。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '公式事前イベント / 2026年11月29日確認'
-updatedAt: '2026-12-11'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
+gameVersion: '公式事前イベント / 2026年12月14日開服時の受取案内'
+updatedAt: '2026-12-14'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 0
 ---
-**要点：2026年11月29日に英日公式ルールを再確認**
+**要点：2026年12月14日（正式サービス開始時点）の進行状況**
 
-| 手続き | 日本時間（JST）での期限・条件 |
+| 手続き | 日本時間（JST）での期限・状態 |
 | --- | --- |
-| 11月29日時点 | 正式サービス前の抽選期間。ゲームアイテムの受け取りは正式サービス開始後 |
-| 抽選を終える | **2026年12月14日00:59 JST**（公式表記：12月13日23:59 UTC+8） |
-| 手動で受け取る | **2026年12月29日11:00 JST**（公式表記：同日10:00 UTC+8）。開始時刻の記載はなし |
+| 12月14日時点 | **抽選は終了／正式サービス開始後の手動受け取り期間**（キャラ作成後に実行） |
+| 抽選期間（終了） | **2026年12月14日00:59 JST**（公式表記：12月13日23:59 UTC+8） |
+| 手動で受け取る | **2026年12月29日11:00 JSTまで**（公式表記：同日10:00 UTC+8） |
 | 最終確定 | **獲得済みから最大6点、1回限り**。確定後は内容と配布先を変更できません |
 
-抽選済みでも受け取れない場合は、[受け取り手順](#受け取れるのは最大6点)で、ゲーム内キャラクターの作成と正式サービス開始後の開放を確認してください。抽選だけでは自動配布されません。[公式イベントへ](https://silverpalace.elementagames.com/special/overture/)／[6点の候補を計画する](../../tools/event-rewards/)。
+抽選済みの報酬を受け取る場合は、[受け取り手順](#受け取れるのは最大6点)を確認してください。本プレイするサーバーでゲーム内キャラクターを作成してから、イベントサイトで手動操作を行います（抽選だけでは自動配布されません）。[公式イベントへ](https://silverpalace.elementagames.com/special/overture/)（開服直後の混雑で表示が止まる場合は時間を置いて再試行）／[6点の候補を確認する](../../tools/event-rewards/)。
 
 ## 引換コードと事前イベントは別の受け取り
 
-12月5日の番組では[SILVERPALACE1214](../redeem-codes/)も発表されました。サービス開始後に公式サイトで交換でき、期限は**12月22日00:59 JST**です。コード報酬や**事前登録3,500万人報酬**（**コーディリア・不良生徒**、**推理弾×20**など）、**14日間の再演**ログイン特典は、最大6点を選ぶ本イベント（受取期限：**12月29日11:00 JST**）とは別の受け取りです。全体の内訳は[リリース記念特典まとめ](../launch-rewards/)に整理しています。
+[SILVERPALACE1214](../redeem-codes/)も正式サービス開始にあわせて**利用可能**になりました（期限：**12月22日00:59 JST**）。コード報酬、**事前登録3,500万人報酬**（★4 **コーディリア・不良生徒**、**推理弾×20**など・メール配布）、**開幕ログイン**（【街の行事】解放で**精査弾×10**）、および**14日間の再演**は、最大6点を選ぶ本イベント（受取期限：**12月29日11:00 JST**）とは別の受け取りです。合計**156連相当**の内訳は[リリース記念特典まとめ](../launch-rewards/)へ。
 
-開始前は抽選と利用アカウントの確認を済ませ、開始後はキャラクターを確認して、それぞれの公式手続きを完了してください。[リリース準備](../launch-preparation/)には、**12月11日**予定の事前ダウンロードも追加しました。
+先にサーバーを決めてキャラクターを作成し、各公式窓口で受け取りを進めてください。取り消せない選択の整理は[開服チェックリスト](../day-one-checklist/)もご覧ください。
 
 <div class="guide-section-anchor" id="抽選終了と受け取り期限を分けて確認"></div>
 

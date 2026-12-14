@@ -3,38 +3,38 @@ translationId: launch-preparation
 locale: en
 slug: launch-preparation
 title: 'Silver Palace release date, launch time & countdown'
-summary: 'Silver Palace launches simultaneously worldwide on 14 December 2026 at 11:00 (UTC+8) / 12:00 (JST). Check live countdown, timezone table, 4 servers and pre-downloads.'
+summary: 'Silver Palace launched worldwide on 14 December 2026 at 11:00 (UTC+8) / 12:00 (JST) across PC, PS5, iOS and Android. Check servers, launch rewards, codes and deadlines.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '11 December Global Launch FAQs and 5 December launch preview'
-updatedAt: '2026-12-12'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
+gameVersion: '14 December 2026 Global Launch Live & 11 December FAQs'
+updatedAt: '2026-12-14'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 1
 ---
 ## Launch status: what has a date?
 
-Checked **12 December**: the [Silver Palace Global Launch FAQs (`id=244`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) confirm the exact global server-opening time—**14 December 2026 at 11:00 (UTC+8)**—simultaneously across **PC, iOS, Android and PlayStation 5**, with **pre-downloads live now**.
+**Global launch is LIVE NOW (14 December 2026):** Elementa confirmed on both official X accounts and the live website launch bundle that **Silver Palace** opened worldwide on **14 December 2026 at 11:00 (UTC+8) / 12:00 (JST)** simultaneously across **PC, iOS, Android and PlayStation 5**, alongside the new **Opening Sign In** 7-day event (`Judgement Shot ×10` via **City Events**).
 
-| Check | Confirmed official status |
+| Check | Live launch status (checked 14 December) |
 | --- | --- |
-| Release date & time | **2026/12/14 at 11:00 (UTC+8)** (**12:00 JST** / **13 Dec, 19:00 PST** / **22:00 EST**), simultaneous across all 4 platforms |
-| Pre-download | **Live now** (started 11 December); old *Dichotomy Beta Test* / *Dichotomy: Retrace Test* launchers and clients must be completely uninstalled first |
+| Global launch status | **LIVE NOW** — opened **2026/12/14 at 11:00 (UTC+8)** (**12:00 JST** / **13 Dec, 19:00 PST** / **22:00 EST**) across all 4 platforms |
+| Client downloads | **Live now** (live `Download Now` / `PC Download` links and regional stores); old *Dichotomy Beta Test* / *Dichotomy: Retrace Test* launchers and clients must be completely uninstalled first |
 | Servers | **4 independent servers:** `Americas`, `Asia`, `Europe`, `HK, MO, TW`. **Data is NOT shared between servers.** See [server & day-one checklist](../day-one-checklist/) |
 | Cross-save / cross-play | **Supported within the same server** across PC, iOS, Android and PS5 via Elementa Account, Google, PlayStation, Facebook or Apple ID |
 | PC / Steam | Official website PC launcher and Epic Games Store linked; Steam release unverified here. [PC specs, 115 GB storage & Steam answer](../platforms-downloads/#is-silver-palace-on-steam) |
 
-### Preparation dates to keep separate
+### Launch & claim dates to keep separate
 
-1. **Pre-downloads: live now (from 11 December).** Uninstall any older *Dichotomy* test launcher/client first, then leave **115 GB+ (PC SSD)**, **75 GB+ (PS5)**, **40 GB+ (iOS)** or **35 GB+ (Android)** free. Downloading does not open the servers early.
-2. **Mystery Unveiled draws end: 13 December, 23:59 (UTC+8).** Finish drawing on the web event before this cutoff.
-3. **Global game launch: 14 December, 11:00 (UTC+8).** Create your character on your chosen server first before claiming external rewards.
-4. **Redemption code ends: 21 December, 23:59 (UTC+8).** Use [SILVERPALACE1214](../redeem-codes/) on the official website after launch; mail stays valid 30 days.
-5. **Web-event reward claims end: 29 December, 10:00 (UTC+8).** Return to Mystery Unveiled and complete the irreversible one-time manual claim.
+1. **Client downloads: live now.** Uninstall any older *Dichotomy* test launcher/client first, and reserve **115 GB+ (PC SSD)**, **75 GB+ (PS5)**, **40 GB+ (iOS)** or **35 GB+ (Android)**.
+2. **Mystery Unveiled draws: closed (`13 December, 23:59 UTC+8`).** Web-event draws have ended; return to the event site **now through 29 December, 10:00 (UTC+8)** to complete your irreversible one-time claim after creating a character.
+3. **Opening Sign In (new 14 Dec event): live now.** Unlock **City Events** in-game and sign in for 7 days to claim **Judgement Shot ×10**, alongside **Fortnight of Deduction** (`5★ Cynthia II`).
+4. **Redemption code ends: 21 December, 23:59 (UTC+8) / 22 Dec, 00:59 (JST).** [SILVERPALACE1214](../redeem-codes/) is **active now** on the official website; mail stays valid 30 days.
+5. **Phase 1 Limited Banner (`The Ant’s Revenge`): live 14 Dec – 4 Jan.** Features **5★ Cinderella**, plus **Debut Performance** beginner 5★ within 50 Revelations.
 
-The unlocked **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and Cordelia | Delinquent) arrive via **in-game mail after launch**—separate from `SILVERPALACE1214` and Mystery Unveiled. Read our [launch rewards & free pulls summary](../launch-rewards/), [v1.0 events, Starlight Gleaning & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).
+The **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent**, Simulation Shot ×20, Volume III ×10, Ounces ×80,000) arrive via **in-game mail**—bringing fixed launch totals to **156 Shot equivalents**. Read our [launch rewards summary](../launch-rewards/), [v1.0 events & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).
 
 <div class="guide-section-anchor" id="mark-the-date-check-the-details"></div>
 
@@ -91,6 +91,6 @@ We have not established final launch-version material costs, drop rates, reroll 
 
 ## Can I keep drawing web-event rewards until launch?
 
-**The published draw deadline is 13 December 2026, 23:59 (UTC+8), before the announced launch date.** The official Mystery Unveiled event has a separate post-launch claim deadline of 29 December 2026, 10:00 (UTC+8). Drawing rewards and claiming them are different steps; do not wait until launch to finish your draws.
+**Draws ended on 13 December 2026, 23:59 (UTC+8) (`14 December, 00:59 JST`), and the post-launch claim window is now open until 29 December 2026, 10:00 (UTC+8) (`11:00 JST`).**
 
-Read the [event guide](../mystery-unveiled/) for the rules, then use the [reward worksheet](../../tools/event-rewards/) to plan up to six drawn entries. Claiming happens manually on the official event site.
+Read the [event guide](../mystery-unveiled/) for the claim rules, then check the [reward worksheet](../../tools/event-rewards/) for up to six drawn entries. Claiming happens manually on the official event site after you create an in-game character.

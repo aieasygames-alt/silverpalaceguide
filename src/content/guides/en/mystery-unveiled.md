@@ -3,33 +3,33 @@ translationId: mystery-unveiled
 locale: en
 slug: mystery-unveiled
 title: 'Mystery Unveiled: rewards & claim guide'
-summary: 'Check the separate draw and claim deadlines, count duplicate reward entries and prepare the one-time claim of up to six drawn entries on the official event site.'
+summary: 'Mystery Unveiled draws are closed (13 Dec); post-launch manual claiming of up to six drawn entries is OPEN until 29 December (10:00 UTC+8 / 11:00 JST) on the official event site.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official pre-launch event / checked 29 November 2026'
-updatedAt: '2026-12-11'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja]
+gameVersion: 'Official pre-launch event / Launch Day claim window (14 Dec 2026)'
+updatedAt: '2026-12-14'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 0
 ---
-**At a glance · rules rechecked 29 November 2026**
+**At a glance · Launch Day status (14 December 2026)**
 
-| Step | Published timing or limit |
+| Step | Published timing or status |
 | --- | --- |
-| Current stage on 29 November | Pre-launch draws; in-game claiming opens after launch |
-| Finish draws | **13 December 2026, 23:59 (UTC+8)** |
-| Finish the manual claim | **29 December 2026, 10:00 (UTC+8)**; exact opening hour not specified |
+| Current stage on 14 December | **Draws CLOSED; post-launch claiming OPEN** (after character creation) |
+| Draw deadline (ended) | **13 December 2026, 23:59 (UTC+8)** (**14 Dec, 00:59 JST**) |
+| Finish the manual claim | **Until 29 December 2026, 10:00 (UTC+8)** (**11:00 JST**) |
 | Final confirmation | **Once only, up to six drawn entries**; items and recipient cannot be changed afterward |
 
-Already drew items but cannot claim? Check the [claim steps](#how-do-i-claim-my-mystery-unveiled-rewards): you need a game character and the post-launch claim window. Drawing alone does not deliver rewards. [Open the official event](https://silverpalace.elementagames.com/special/overture/) or [plan your six entries](../../tools/event-rewards/).
+Already drew items and ready to claim? Check the [claim steps](#how-do-i-claim-my-mystery-unveiled-rewards): you need an active in-game character on your chosen server first, then return to the event site during the post-launch claim window. Drawing alone does not deliver rewards. [Open the official event](https://silverpalace.elementagames.com/special/overture/) (if heavy launch-day load delays the page, wait briefly and retry) or [review your six planned entries](../../tools/event-rewards/).
 
 ## A separate launch code to keep track of
 
-The 5 December preview announces [SILVERPALACE1214](../redeem-codes/), redeemable on the official website after launch until **21 December, 23:59 UTC+8**. Code rewards arrive through game mail, and the **35M pre-registration milestone rewards** (including **Cordelia | Delinquent** and **Simulation Shot ×20**) plus **Fortnight of Deduction** login rewards are also separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full breakdown across all campaigns.
+[SILVERPALACE1214](../redeem-codes/) is **active now** on the official website until **21 December, 23:59 UTC+8** (`22 Dec, 00:59 JST`). Code rewards, the **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent** and **Simulation Shot ×20** via game mail), **Opening Sign In** (`Judgement Shot ×10` via **City Events**), and **Fortnight of Deduction** login rewards are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **156-pull** breakdown across all launch campaigns.
 
-Before launch, finish draws and record the receiving account. After launch, create/check the character and complete each official claim separately. The [launch checklist](../launch-preparation/) now also includes the announced **11 December** pre-download date.
+Create and verify your in-game character on the intended server first, then complete each official claim separately. Check our [day-one server checklist](../day-one-checklist/) before confirming any irreversible selection.
 
 <div class="guide-section-anchor" id="keep-the-two-deadlines-separate"></div>
 

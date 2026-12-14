@@ -3,30 +3,30 @@ translationId: platforms-downloads
 locale: ja
 slug: platforms-downloads
 title: '白銀の城のダウンロード先・必要スペック・容量・エラー対処法'
-summary: '事前ダウンロード配信中（PC 115GB・PS5 75GB・iOS 40GB・Android 35GB）。公式推奨スペック、4サーバーのクロスセーブ条件、旧テスト削除と黒画面対策を整理。'
+summary: '『白銀の城』PC・PS5・iOS・Androidで配信開始！必要容量（PC 115GB・PS5 75GB・iOS 40GB・Android 35GB）、公式スペック、クロスセーブと起動トラブル対処法を整理。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '12月11日公式FAQ・対応機種と容量一覧'
-updatedAt: '2026-12-12'
-revision: 8
-sourceRevision: 7
-sourceIds: [official-faq-en, official-faq-ja, elementa-launch-20261031, official-global, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211]
+gameVersion: '12月14日正式サービス開始・12月11日公式FAQ'
+updatedAt: '2026-12-14'
+revision: 9
+sourceRevision: 8
+sourceIds: [official-faq-en, official-faq-ja, elementa-launch-20261031, official-global, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 2
 ---
-**PC版の案内：** [12月11日の公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)により、**事前ダウンロードは配信中**です。PCは[公式サイト](https://silverpalace.elementagames.com/ja-jp/)または[Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb)から導入でき、**115GB以上の空き容量（SSD推奨）**が必要です。**Steamでの配信は当ガイドでは未確認です。** 詳細は[Steamの説明](#白銀の城はsteamで配信される)へ。
+**PC版の案内：** **『白銀の城』は12月14日に正式サービス開始しました。** PCは[公式サイト](https://silverpalace.elementagames.com/ja-jp/)または[Epic Games Store](https://store.epicgames.com/p/silver-palace-9c18fb)から導入でき、[12月11日の公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)のとおり **115GB以上の空き容量（SSD推奨）** が必要です。**Steamでの配信は当ガイドでは未確認です。** 詳細は[Steamの説明](#白銀の城はsteamで配信される)へ。
 
 ## ストア・端末の確認表
 
-| 項目 | 公式FAQで確認できた内容（12月12日確認） |
+| 項目 | 12月14日時点の公式状況 |
 | --- | --- |
-| 対応機種 | PC・PS5・iOS・Android（**12月14日12:00 JST** に4機種同時リリース） |
-| 事前ダウンロード | **配信中**（12月11日開始）。旧「二分法テスト」「二分法：リトレース」のランチャー・本体は完全アンインストールが必須 |
+| 対応機種・配信 | **配信中**：PC・PS5・iOS・Android（**12月14日12:00 JST** に4機種同時リリース） |
+| クリーン導入条件 | 旧「二分法テスト」「二分法：リトレース」のランチャー・本体は完全アンインストールが必須 |
 | 必要空き容量 | **PC：** 115GB以上（SSD推奨） / **PS5：** 75GB以上 / **iOS：** 40GB以上 / **Android：** 35GB以上 |
 | Steam | 当ガイドでは未確認。公式PCランチャーまたは Epic Games Store を利用 |
 | サーバー | **4つの独立サーバー：** `Americas`、`Asia`、`Europe`、`HK,MO,TW`（**サーバー間データ非共有**） |
 | クロスセーブ | **同じサーバー内**であれば PC・PS5・iOS・Android 間でデータ共有可能 |
-| 事前DL時の主な対処法 | Android の長時間黒画面は Play ストア **v50.x以上**へ更新。PC の解凍エラーやキャッシュ削除手順は[下部へ](#事前登録・事前ダウンロードができないときは) |
+| 起動・DL時の対処法 | Android の長時間黒画面は Play ストア **v50.x以上**へ更新。PC の解凍エラーやキャッシュ削除手順は[下部へ](#事前登録・事前ダウンロードができないときは) |
 
 開始カウントダウンと世界時刻の対照は[リリース準備](../launch-preparation/)、サーバー選びの注意点は[取り返しのつかない要素チェックリスト](../day-one-checklist/)をご覧ください。
 
@@ -48,7 +48,7 @@ PlayStationのリンクは、発表文に掲載された米国向けストアで
 
 **掲載や事前登録のリンクだけでは、今すぐダウンロード・プレイできるとは判断できません。** アカウントの地域に対応する公式ストアを開き、現在表示されている操作が事前登録、事前ダウンロード、インストールのどれなのか確認しましょう。事前ダウンロードが可能でも、サーバーの開始時刻は別です。
 
-**事前ダウンロードは全プラットフォームで配信中**です（[12月11日公式FAQ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)確認）。ただしゲームファイルの導入後も、ログイン開始は **12月14日12:00（JST）** となります。時間とタイムゾーンは[リリース準備とカウントダウン](../launch-preparation/)で確認してください。
+**現在は全4プラットフォームで正式版が配信中**で、12月14日の公式サイト更新でも「Download Now」「PC Download」および Google Play PC 版の案内が確認できました。世界時刻の確認は[リリース準備](../launch-preparation/)、キャラクター作成前のサーバー注意点は[開服チェックリスト](../day-one-checklist/)をご覧ください。
 
 ## 事前ダウンロードの前に確認することは？
 

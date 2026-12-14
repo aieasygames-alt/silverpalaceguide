@@ -7,14 +7,14 @@ summary: 'Check confirmed Version 1.0 banner dates (12/14 Cinderella, 01/04 Red 
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '5 December launch preview & 12 December Version Calendar'
-updatedAt: '2026-12-12'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja]
+gameVersion: '14 December launch live check, 12 Dec Version Calendar & 5 Dec preview'
+updatedAt: '2026-12-14'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 3.1
 ---
-**Silver Palace’s 5 December launch preview and 12 December Version Calendar (`id=208`) separate Limited-Time Repertoire banners, Limited-Time Monologue (Motive) banners, Standard banners and the beginner banner.** They also confirm that **160 Reactor Crystals can be exchanged for one Judgement Shot, Deduction Shot or Simulation Shot**. Start by identifying the banner you want before converting crystals into a particular ticket.
+**Silver Palace Version 1.0 Phase 1 is live now (from 14 December 2026), with Limited-Time Repertoire (*The Ant’s Revenge* — Cinderella), Limited-Time Monologue, Standard banners and the Debut Performance beginner banner.** Official announcements also confirm **160 Reactor Crystals = 1 Judgement Shot, Deduction Shot or Simulation Shot**, plus **Judgement Shot ×10** from the newly launched **Opening Sign In** event. Check the target banner’s accepted ticket before converting crystals.
 
 This guide covers the [official English (`id=228`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [Japanese (`id=229`)](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) launch overviews and the [12 December Version Calendar (`id=208`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=208). Full launch probability and carryover rules need the live banner details.
 
@@ -49,7 +49,7 @@ A character pictured in a Motive illustration does not mean that the Motive bann
 
 The exchange is **160 crystals → one Shot of one chosen type**. For example, **1,600 crystals → 10 exchanges in total**. Splitting that amount between ticket types reduces what remains for the others. The overview does not show a reverse exchange, so do not rely on converting unwanted tickets back.
 
-The [SILVERPALACE1214 code](../redeem-codes/) includes 1,600 Reactor Crystals. The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full count across all pre-launch campaigns, and keep crystals, actual tickets and reward-preview totals distinct when budgeting.
+The [SILVERPALACE1214 code](../redeem-codes/) (now active) includes 1,600 Reactor Crystals, and the live **Opening Sign In** event grants an extra **Judgement Shot ×10** after unlocking **City Events**. The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full **156-pull** count across all launch campaigns, and keep crystals, actual tickets and reward totals distinct when budgeting.
 
 ## Which rules should I check before pulling?
 
@@ -60,6 +60,8 @@ Before spending, open the current banner’s details and check:
 3. **Guarantee:** the number of pulls, whether the featured item is guaranteed, and any counter reset conditions.
 4. **Carryover:** which later banners share the counter and which guarantees expire.
 5. **Timing:** the banner’s own end time and timezone.
+
+**Revelation history rule (14 December live website check):** Official Revelation records display pulls spanning the **last 6 months**; new records may take **approximately 1 hour** to appear, and all timestamps are shown in **your server's timezone**. Keep that ~1-hour delay in mind when verifying pity counts after a pull session.
 
 Only the beginner **5-star within 50 Revelations** statement is established here. This preview does not supply the full limited-banner pity count, rates or carryover wording. We do not apply a rule from another game or an older test to fill that gap.
 
