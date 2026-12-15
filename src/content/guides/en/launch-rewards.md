@@ -3,15 +3,15 @@ translationId: launch-rewards
 locale: en
 slug: launch-rewards
 title: 'Silver Palace launch rewards: free characters, pulls & crystals'
-summary: 'Live Dec 14 launch rewards total: free 5★ Cynthia II, 4★ Cordelia, 20 Judgement Shots (incl. Opening Sign In), 110 Simulation Shots & 4,200 Reactor Crystals (156 Shot equivalents).'
+summary: 'Live launch rewards breakdown: free 5★ Cynthia II, 4★ Cordelia, 20 Judgement Shots, 110 Simulation Shots, 4,200+ Reactor Crystals (156+ pull equivalents), 6 redeem codes & Twitch Drops.'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: '14 December launch notices (Opening Sign In live), 5 Dec preview & 10 Dec 35M milestone'
-updatedAt: '2026-12-14'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-overture-en, official-overture-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+verification: editorial
+gameVersion: 'Version 1.0 launch check (15 December 2026)'
+updatedAt: '2026-12-15'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-overture-en, official-overture-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-codes-20261215, community-twitch-drops-20261215]
 order: 0.4
 ---
 **Across Silver Palace’s live Version 1.0 launch campaigns, players can unlock 2 free characters (5-star Cynthia II | Luna's Scion and 4-star Cordelia | Delinquent), 20 Judgement Shots, 110 Simulation Shots and 4,200 Reactor Crystals** (plus up to **1 additional Simulation Shot** if chosen from [Mystery Unveiled](../mystery-unveiled/)). At **160 Reactor Crystals = 1 Shot**, 4,200 crystals convert to **26 flexible Shot exchanges** with 40 crystals remaining—**156 Shot equivalents total** across all fixed launch campaigns, up from 146 after the 14 December launch posts added the **Opening Sign In** event.
@@ -27,7 +27,8 @@ These totals combine the [5 December launch overview](https://silverpalace.eleme
 | **A Tale of Growth** | **Reactor Crystal ×1,200**, **Simulation Shot ×50** | In-game progression campaign |
 | **Vestigia** | **Reactor Crystal ×1,400**, **Simulation Shot ×20** | In-game progression campaign |
 | **35M Pre-Registration Milestone** | **4★ Cordelia \| Delinquent**, **Simulation Shot ×20**, **Ounces ×80,000**, **The Science of All Things: Volume III ×10** | Unlocked across all platforms; delivered via **in-game mail** |
-| **Redemption Code (`SILVERPALACE1214`)** | **Reactor Crystal ×1,600**, **Ounces ×30,000**, growth materials & 3 ×1 items | **Active now** on the official website until **21 December, 23:59 UTC+8** (`22 Dec 00:59 JST`); mail valid 30 days |
+| **Redemption Codes (`6 active`)** | `SILVERPALACE1214` (**Reactor Crystal ×1,600**, Ounce ×30,000, growth materials) + 5 promo codes (`SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`: Ounces, Vol. III & Gold Bookmarks) | Redeem via in-game **Settings → Account → Redemption Code** or website (`SILVERPALACE1214` ends **21 Dec, 23:59 UTC+8**). See [all 6 codes](../redeem-codes/) |
+| **Version 1.0 Twitch Drops** | 15m: **Ounce ×25,000** · 30m: **Science of All Things ×5** · 1h: **Steel Bookmark ×5** · 1.5h: **Threads ×10** · 2h: **Reactor Crystal ×50** | **14 Dec 2026, 11:00 – 4 Jan 2027, 12:00 (UTC+8)** — link Twitch & game account after Mail unlocks |
 | **Mystery Unveiled** (web event) | Up to 6 drawn entries from the 10-slot pool, including **4★ Motive: The Curiosity Mystery** and up to **Simulation Shot ×1** | Draws **closed 13 Dec**; manual one-time claim **open now until 29 December, 10:00 UTC+8** (`11:00 JST`) |
 
 ## Free characters, Motive and mount
@@ -56,8 +57,8 @@ Do not lump all 156 equivalents into “156 limited-banner pulls.” Silver Pala
 
 1. **Finish your Mystery Unveiled manual claim by 29 December (10:00 UTC+8 / 11:00 JST):** Draws closed on **13 December, 23:59 UTC+8**. Now that launch is live, create your character first, return to [Mystery Unveiled](../mystery-unveiled/) (track slots in our [event reward planner](../../tools/event-rewards/)), and complete the irreversible one-time claim.
 2. **Collect 35M pre-registration mail:** **4★ Cordelia | Delinquent** and **Simulation Shot ×20** arrive via in-game mail without needing a code.
-3. **Redeem `SILVERPALACE1214` now before 21 December (23:59 UTC+8 / 22 Dec 00:59 JST):** Enter it on the official website once per character (mail valid 30 days). See the [redeem code guide](../redeem-codes/).
-4. **Unlock City Events & sign in daily:** Unlock **City Events** to start the 7-day **Opening Sign In** (`Judgement Shot ×10`), alongside **Fortnight of Deduction**, **A Tale of Growth** and **Vestigia**. Also check [Starlight Gleaning](../version-1-events-packs/) for its free first draw.
+3. **Redeem all 6 codes now:** `SILVERPALACE1214` is valid until **21 December (23:59 UTC+8 / 22 Dec 00:59 JST)** alongside 5 launch promo codes (`SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`). See the [6-code guide](../redeem-codes/).
+4. **Unlock City Events & link Twitch Drops:** Unlock **City Events** to start the 7-day **Opening Sign In** (`Judgement Shot ×10`), alongside **Fortnight of Deduction**, **A Tale of Growth** and **Vestigia**. Also link Twitch for Version 1.0 Twitch Drops (until `4 Jan 2027`) and check [Starlight Gleaning](../version-1-events-packs/) for its free first draw.
 
 ## What still needs launch-day confirmation
 

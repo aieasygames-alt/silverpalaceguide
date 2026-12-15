@@ -627,5 +627,75 @@
     ],
     "limitations": "Live launch-morning check of s.elementagames.com EN UI/config bundle while /news hydration and /special/overture/ stalled under heavy launch-day load. No live code-redemption subpage URL or post-launch Mystery Unveiled claim screen could be inspected.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "community-codes-20261215",
+    "title": "Silver Palace — additional launch promotional codes & in-game redemption check",
+    "url": "https://www.ign.com/wikis/silver-palace",
+    "publisher": "IGN / Eurogamer / Mobalytics / AppMedia launch code roundups",
+    "checkedAt": "2026-12-15",
+    "kind": "community-guide",
+    "facts": [
+      "Reports 5 additional launch codes alongside SILVERPALACE1214: SP1214, SP777, SP888 and SILVERGIFT (each awarding Ounce ×20,000, The Science of All Things: Volume III ×2 and Gold Bookmark of Simulation ×2), plus SILVERPALACESPB (Ounce ×20,000, Volume III ×3, Gold Bookmark of Simulation ×3, with an Americas server restriction noted in community reports).",
+      "Documents in-game code redemption path after completing the opening tutorial and unlocking Mail: Menu → Settings (gear icon) → Account Settings → Redemption Code → claim in Mail (plus web portal fallback for iOS devices)."
+    ],
+    "limitations": "Secondary launch verification; promotional codes may expire or enforce region/server limits without advance notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-gacha-pity-20261215",
+    "title": "Silver Palace — live-client Revelation pity, rates & currency mapping",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Game8 / Gamerch / AppMedia / Kamigame launch guides",
+    "checkedAt": "2026-12-15",
+    "kind": "community-guide",
+    "facts": [
+      "Documents banner currency mapping: Judgement Shot (精査弾) for Limited-Time Repertoire characters, Deduction Shot (解明弾) for Limited-Time Monologue Motives, and Simulation Shot (推理弾) for Standard Repertoire/Monologue and Debut Performance.",
+      "Documents live-client pity and rates: 0.8% base 5-star (6% 4-star, 93.2% 3-star); Limited Character banners enforce a 50/50 at 80 pulls and a 100-pull hard guarantee for the featured 5-star with counter carryover; Limited Motive banners enforce an 80-pull featured guarantee; Standard banners carry an 80-pull pity and Debut Performance guarantees a 5-star within 50 pulls (~20–30 minutes per reroll cycle)."
+    ],
+    "limitations": "Secondary live-client community verification; players should confirm exact in-game banner Details wording before pulling.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-twitch-drops-20261215",
+    "title": "Silver Palace — Version 1.0 Twitch Drops campaign summary",
+    "url": "https://www.twitch.tv/directory/category/silver-palace",
+    "publisher": "Twitch / GamingOnPhone Version 1.0 Twitch Drops coverage",
+    "checkedAt": "2026-12-15",
+    "kind": "community-guide",
+    "facts": [
+      "Version 1.0 Twitch Drops run 2026/12/14 11:00 to 2027/01/04 12:00 (UTC+8) (12:00–13:00 JST) on participating channels after linking Twitch and Silver Palace accounts and unlocking in-game Mail.",
+      "Watch-time milestones grant: 15m Ounce ×25,000, 30m The Science of All Things ×5, 1h Steel Bookmark of Deceit ×5, 1h30m Threads of the Narrative ×10, and 2h Reactor Crystal ×50."
+    ],
+    "limitations": "Secondary campaign summary; check the official account-linking portal and live Twitch inventory before claiming.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-crash-fixes-20261215",
+    "title": "Silver Palace — launch crash, UE Fatal Error & startup troubleshooting reports",
+    "url": "https://www.reddit.com/r/SilverPalace/",
+    "publisher": "Silver Palace launch community troubleshooting reports",
+    "checkedAt": "2026-12-15",
+    "kind": "community-guide",
+    "facts": [
+      "Documents PC Unreal Engine crashes around 60%/80% loading or transitions ('The UE-SilverPalace Game has crashed' / 'Fatal error: PipelineStateCache.cpp') and launcher recovery via Elementa Launcher → Game Settings → More Actions → Quick Fix / Verify Files (alongside avoiding direct raw .exe launches and double-suffixed engine.ini.ini edits).",
+      "Documents D3D12Submission.cpp ('GetClockCalibration failed') crashes on AMD Ryzen and dual-GPU laptops resolved by assigning Silver PalaceClient-Win64-Shipping.exe to High Performance (dedicated GPU) in Windows Graphics Settings, alongside iOS/Android startup black-screen reports."
+    ],
+    "limitations": "Community launch troubleshooting patterns compiled alongside Elementa's official Launch FAQs (official-faq-en/ja).",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-meta-20261215",
+    "title": "Silver Palace — Day 1–2 Cinderella build, launch meta & progression consensus",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Kamigame / AppMedia / Game8 launch meta guides",
+    "checkedAt": "2026-12-15",
+    "kind": "community-guide",
+    "facts": [
+      "Identifies Phase 1 Cinderella (5-star Ignis Outlaw Main DPS) launch setup patterns: signature 5-star Motive The Burning Stone Mystery, F2P options TLRRH Mystery / 4-star The Buried Coffin Mystery, 4-piece Embers and Flame Implements, Crit Rate / Crit DMG / ATK% Epiphanies, and F2P launch synergy with free 4-star Cordelia or Tinsley plus free 5-star Cynthia II (and future Red Rose Ignis synergy).",
+      "Identifies early launch standouts (Gratia, Tinsley, Rex, Firtho, Argos) and Day 1–3 progression steps: Main Story unlocks for Mail/Revelations/City Events, Mind Nodes fast travel, Fame Rank progression, City Property Intel Zones (Antique Coins for Info Exchange Motives) and daily Butler affinity buffs."
+    ],
+    "limitations": "Early launch community consensus; not independent first-hand DPS math or permanent character rankings.",
+    "assets": "Factual reference only."
   }
 ]

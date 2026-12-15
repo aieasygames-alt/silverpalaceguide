@@ -3,31 +3,29 @@ translationId: reroll-beginner-banner
 locale: en
 slug: reroll-beginner-banner
 title: 'Silver Palace reroll guide & Debut Performance 5-star banner'
-summary: 'Should you reroll in Silver Palace? Compare all 5 Debut Performance 5-star characters, free Cynthia II, Phase 1 Cinderella timing and account/server rules.'
+summary: 'Should you reroll in Silver Palace (live Day 2)? 20–30 min run breakdown, all 5 Debut Performance 5★ characters vs Cinderella Phase 1, free Cynthia II and account rules.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: '11–12 December official notices & pre-launch editorial assessment'
-updatedAt: '2026-12-12'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-faq-en, official-faq-ja, official-fairplay-en, official-fairplay-ja, official-35m-en, official-35m-ja, official-roles-en, official-roles-ja]
+gameVersion: 'Version 1.0 launch check (15 December 2026)'
+updatedAt: '2026-12-15'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-faq-en, official-faq-ja, official-fairplay-en, official-fairplay-ja, official-35m-en, official-35m-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-gacha-pity-20261215, community-meta-20261215]
 order: 0.7
 ---
-**Most players do not need heavy rerolling in Silver Palace at launch.** Between **5-star Cynthia II | Luna's Scion** from *Fortnight of Deduction*, **4-star Cordelia | Delinquent** from the 35M pre-registration mail, **146 Shot equivalents** across launch campaigns, and a guaranteed **5-star character within 50 Revelations** on *Debut Performance: A New Curtain Rises*, starting smoothly on your main account is generally safer than juggling multiple accounts.
-
-Because pre-launch announcements do not confirm a guest-login reset button or exact tutorial-to-gacha unlock time, this guide separates **verified official banner and account rules** from **what still needs 14 December live verification**.
+**Most players do not need heavy rerolling in Silver Palace at launch.** Between **5-star Cynthia II | Luna's Scion** from *Fortnight of Deduction*, **4-star Cordelia | Delinquent** from the 35M pre-registration mail, **156 Shot equivalents** across live launch campaigns, and a guaranteed **5-star character within 50 Revelations** on *Debut Performance: A New Curtain Rises*, live launch guides (`Prydwen`) note a full reroll cycle takes roughly **20–30 minutes** for limited day-one pulls—making smooth progression on your main account practical for most players.
 
 ## Should you reroll at launch?
 
-| Factor | Official pre-launch fact | Impact on rerolling |
+| Factor | Verified Day-2 launch reality | Impact on rerolling |
 | --- | --- | --- |
-| **Free 5-star character** | **Cynthia II \| Luna's Scion** + Motive + Zephyr via *Fortnight of Deduction* | Gives every account a guaranteed 5★ and signature-paired Motive without pulling |
-| **Beginner guarantee** | **Debut Performance: A New Curtain Rises** guarantees a 5★ within **50 Revelations** | Combined with 110 Simulation Shots + 4,200 Reactor Crystals, early 5★ access is built in |
-| **Account & claim locks** | Logins use Elementa, Google, PlayStation, Facebook or Apple ID; *Mystery Unveiled* is **1 claim only** | Switching accounts risks misplacing web-event rewards, `SILVERPALACE1214` or PS5 links |
-| **Guest reset / reroll speed** | Not stated in the 11 Dec Global Launch FAQs (`id=244`) | **Wait for 14 Dec check** before planning multi-account rerolls |
+| **Reroll speed** | ~**20–30 minutes** through the opening investigative tutorial to unlock *Revelations* & Mail | Slow for multi-account farming; reserve heavy rerolling only for chasing an early **Cinderella** |
+| **Free launch 5★ & 4★** | **5★ Cynthia II** (*Fortnight of Deduction*) + **4★ Cordelia** (35M mail) + **156 Shot equivalents** | Every account already starts with a 5★ + Motive + core Ignis breaker |
+| **Beginner vs limited banner** | *Debut Performance* uses **Simulation Shots** (50 pity); *Cinderella* uses **Judgement Shots** (80/100 pity) | Save Reactor Crystals for **Judgement Shots**; see our [80/100 pity guide](../gacha-currencies-banners/) |
+| **Account & claim locks** | *Mystery Unveiled* claiming is **once only**; `SILVERPALACE1214` is **1 per character**; Fair Play bans account trading | Only claim external codes and web rewards after settling on your final server and account |
 
-Read our [launch rewards breakdown](../launch-rewards/) for the full currency math, and check the [day-one checklist](../day-one-checklist/) before linking external accounts.
+Read our [156-pull launch rewards breakdown](../launch-rewards/), compare all launch units in our [v1.0 tier list & progression guide](../launch-tier-list-progression/), and check our [Cinderella build guide](../cinderella-build-guide/).
 
 ## Debut Performance: all 5 pictured 5-star characters
 
@@ -61,8 +59,8 @@ Before exchanging any **Reactor Crystals**, check which Shot type (**Judgement S
 
 ## What we will verify on 14 December
 
-After servers open at **14 December, 11:00 (UTC+8)**, we will test and update this guide with:
+**Live-client updates recorded 15 December:**
 
-- Whether a guest account, salted-email alias or server-switch option supports practical rerolling.
-- Which story step unlocks the mailbox, *Mystery Unveiled* claim eligibility, and gacha banners—and how many minutes one run takes.
-- Exact 10-pull discount (if any) and currency accepted on *Debut Performance: A New Curtain Rises*.
+- **Tutorial-to-gacha timing:** Expect **~20–30 minutes** per run through the prologue to unlock Mail and *Revelations*. If you decide to reroll regardless, pull *Debut Performance* with free **Simulation Shots** and aim **Judgement Shots** / **Reactor Crystals** at **Cinderella** (*The Ant’s Revenge*).
+- **Standout standard targets on Debut Performance:** Launch tier consensus highlights **Gratia** (shield/sustain buff Guardian), **Tinsley** (versatile Breaker) and **Rex** (Fulmen DPS), while **Cynthia II** overlaps with *Fortnight of Deduction*.
+- **Exact 10-pull discount rules:** Still verify any in-game 20% discounted multi-pull text on the live *Debut Performance* screen before pulling.

@@ -3,6 +3,9 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'crash-error-fixes': { image: 'skyline', caption: { en: 'Silvernia skyline. Check PC Unreal Engine, Ryzen GPU and Android Play Store v50.x+ troubleshooting steps inside.', ja: 'シルバニアの街並み。PC版UEエラー、RyzenノートGPU設定、Android黒画面などの対処手順を本文で解説しています。' } },
+  'cinderella-build-guide': { image: 'ensemble', caption: { en: 'Silver Palace promotional artwork. Cinderella Phase 1 banner dates (12/14–01/04) and Motive titles come from official notices alongside Day 1–2 build consensus.', ja: '白銀の城のプロモーションアート。第1弾（12/14〜1/4）シンデレラの日程・装備名は公式発表、編成評価は開服後の検証傾向に基づきます。' } },
+  'launch-tier-list-progression': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Free Cynthia II and Cordelia form a launch-week F2P core alongside Phase 1 banner picks.', ja: 'シンシア2世「Moonlit Court」ビジュアル。無料配布のシンシア2世とコーディリアが序盤無課金編成の軸になります。' } },
   'reroll-beginner-banner': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Cynthia II is scheduled free in Fortnight of Deduction alongside her Debut Performance appearance.', ja: 'シンシア2世「Moonlit Court」ビジュアル。初心者ガチャの5名に含まれるほか、「14日間の再演」でも配布予定です。' } },
   'protagonist-choice': { image: 'detective', caption: { en: 'Silver Palace Detective illustration. Official profiles display two identities under the same Detective title.', ja: '『白銀の城』探偵のビジュアル。公式人物紹介では「大鴉の鉤爪」「大鴉の白嘴」の2つが同じ「探偵」名義で掲載されています。' } },
   'day-one-checklist': { image: 'skyline', caption: { en: 'Silvernia overview. Verify your server choice and one-time claim rules before starting on 14 December.', ja: 'シルバニアの街並み。12月14日の開始前にサーバー選択と1回限りの受取条件を確認しましょう。' } },

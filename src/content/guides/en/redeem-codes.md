@@ -2,30 +2,32 @@
 translationId: redeem-codes
 locale: en
 slug: redeem-codes
-title: 'Silver Palace codes: rewards, expiry and redemption'
-summary: 'SILVERPALACE1214 is ACTIVE NOW (14 Dec launch – 21 Dec 23:59 UTC+8 / 22 Dec 00:59 JST). Check all verified codes, rewards, expiry and official website-to-mail redemption steps.'
+title: 'Silver Palace codes (Dec 2026): all 6 active codes & how to redeem'
+summary: 'All 6 active Silver Palace codes for December 2026 (SILVERPALACE1214, SP1214, SP777, SP888, SILVERGIFT, SILVERPALACESPB), rewards, in-game Menu steps and web fallback.'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: '14 December 2026 global launch check'
-updatedAt: '2026-12-14'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+verification: editorial
+gameVersion: 'Version 1.0 launch check (15 December 2026)'
+updatedAt: '2026-12-15'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-codes-20261215]
 order: 0.5
 ---
-**`SILVERPALACE1214` is ACTIVE NOW** following Silver Palace’s **14 December 2026 (11:00 UTC+8 / 12:00 JST)** global launch, and expires **21 December 2026 at 23:59 (UTC+8)** (**22 December, 00:59 JST**). Based on our **14 December launch-morning check** of `@SilverPalace_EN`, `@SilverPalace_JA` and the live official website bundle, `SILVERPALACE1214` remains the **only verified official redeem code**—no additional launch-day codes have been posted yet.
+**Six Silver Palace launch codes are active as of 15 December 2026**: Elementa’s official launch-preview code **`SILVERPALACE1214`** (1,600 Reactor Crystals, valid until **21 December, 23:59 UTC+8** / **22 Dec, 00:59 JST**), plus five launch promotional codes (**`SP1214`**, **`SP777`**, **`SP888`**, **`SILVERGIFT`**, and **`SILVERPALACESPB`**) verified across IGN, Eurogamer, Mobalytics and AppMedia launch roundups. Note that players report **`SILVERPALACESPB`** may be restricted primarily to the **Americas** server.
 
 ## Silver Palace code and validity
 
-| Code / rule | Official launch status (checked 14 December) |
-| --- | --- |
-| Code | `SILVERPALACE1214` (**ACTIVE NOW**) |
-| Opened | **14 December 2026, 11:00 UTC+8 / 12:00 JST** (with global launch) |
-| Expires | **21 December 2026, 23:59 UTC+8** / **22 December, 00:59 JST** / **15:59 UTC** |
-| Where to redeem | Official Silver Palace website |
-| Limit | Once per character |
-| Delivery | In-game mail; redeemed reward mail remains valid for 30 days |
+| Code | Rewards | Expiry / server status (checked 15 December) | Source type |
+| --- | --- | --- | --- |
+| **`SILVERPALACE1214`** | **Reactor Crystal ×1,600**, Ounce ×30,000, Vol. I ×40, Paper Bookmark ×40, Instinct Cache Crate ×10, Standard Polymerized Concentrate ×4 + 3 ×1 items | **Active now** — expires **21 Dec 2026, 23:59 UTC+8** (`22 Dec, 00:59 JST`), once per character | Official launch preview (`id=228`) |
+| **`SP1214`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (no announced cutoff; redeem promptly) | Launch press & community roundups |
+| **`SP777`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
+| **`SP888`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
+| **`SILVERGIFT`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
+| **`SILVERPALACESPB`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×3, Gold Bookmark of Simulation ×3 | **Regional note:** Reported **Americas server** restriction; check your server response | Launch press & community roundups |
+
+Unlike `SILVERPALACE1214` (backed by Elementa’s [official reward card](https://silverpalace.elementagames.com/en-us/newsDetail?id=228)), the five promotional codes come from launch press/community tracking and may expire or carry server restrictions without prior notice. Mail from `SILVERPALACE1214` remains valid for **30 days** once sent.
 
 The [official English reward card](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) is the source. The [Japanese overview](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) gives the same code and UTC+8 deadline. These are announcement rules, rather than a successful redemption test.
 
@@ -37,25 +39,31 @@ The overview separately states that **160 Reactor Crystals exchange for one Judg
 
 ## How do I redeem a Silver Palace code?
 
-The announced route is the **official website**, with rewards sent through **in-game mail**:
+You can redeem codes either **inside the game client** (once the prologue unlocks the Mail system) or through the **official website** (especially if the code box does not appear on iOS):
 
-1. Create your in-game character on your intended server first (servers do not share data).
-2. Open the [official Silver Palace website](https://silverpalace.elementagames.com/en-us/) and navigate to its code redemption option.
-3. Log in with the same account and confirm the account and receiving character displayed there.
-4. Enter `SILVERPALACE1214` exactly and review the website’s confirmation message.
-5. Check the receiving character’s in-game mailbox and collect the rewards before the 30-day mail timer expires.
+### Method 1: In-game Redemption Menu (PC, Android & PS5)
 
-During our **14 December launch-morning check**, the official website portal experienced heavy launch traffic (pages stalled before hydrating). If the site loads slowly, wait briefly and retry rather than entering your credentials on third-party sites. We will add direct redemption form screenshots and subpage details once the portal responds consistently; this guide itself never collects account details or redeems codes.
+1. Finish the opening tutorial/prologue so your character is active and **Mail** is unlocked.
+2. Open the main/pause **Menu** → select **Settings** (gear icon).
+3. Switch to **Account Settings** (ID card / profile icon) → choose **Redemption Code**.
+4. Enter or paste each code (`SILVERPALACE1214`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`) and confirm.
+5. Open your in-game **Mail** (envelope icon) and claim rewards before the mail timer expires.
+
+### Method 2: Official Website Portal (Recommended Fallback for iOS)
+
+1. Ensure you have created your in-game character on your intended server (`Americas`, `Asia`, `Europe`, `HK, MO, TW`).
+2. Open the [official Silver Palace website](https://silverpalace.elementagames.com/en-us/) and log in with your game account.
+3. Confirm the server and receiving character, submit the code, and collect rewards from your in-game **Mail**.
+
+During launch traffic spikes, the official web portal can load slowly; if so, retry briefly or use the in-game Settings menu on PC/Android instead of entering account details on third-party sites. This guide never collects account details or redeems codes.
 
 ## Why might the code not work?
 
-- **No character created yet:** Create your character on your chosen server before redeeming; external rewards need a recipient character.
-- **Official site traffic spike:** Heavy launch-day load can delay page rendering—reload the official website rather than using unverified mirrors.
-- **After the deadline:** Use the complete UTC+8 date and time above (`21 December, 23:59 UTC+8` / `22 December, 00:59 JST`), not just “December 21” in your timezone.
-- **Already used:** The official limit is once per character.
-- **No mail visible:** Confirm the receiving server/character, successful website result and in-game mailbox unlock status. A saved code is not confirmation that a redemption completed.
-
-The card does not establish every region or server exception. If the website reports a restriction, use its current notice and official support guidance rather than assuming another account will fix it.
+- **Prologue / Mailbox not unlocked yet:** Finish the opening tutorial and create your character on your chosen server before redeeming.
+- **Server restriction (`SILVERPALACESPB`):** Players report `SILVERPALACESPB` primarily works on the **Americas** server (`Asia` / `Europe` / `HK, MO, TW` may reject it).
+- **Promo batch expired:** Unlike `SILVERPALACE1214` (`21 Dec 23:59 UTC+8`), community promo codes can end early or hit claim caps.
+- **Already used:** Codes are limited to once per character.
+- **Official site traffic spike:** Reload the official site or switch to the in-game Settings → Account menu.
 
 ## Is this the same as Mystery Unveiled rewards?
 
