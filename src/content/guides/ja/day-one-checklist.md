@@ -6,12 +6,12 @@ title: '白銀の城 取り返しのつかない要素・サーバー選び＆�
 summary: '4つの独立サーバーはデータ非共有、難事件発生の1回限定受け取り、旧テスト版アンインストール、結晶交換前の注意点など、白銀の城で取り返しのつかない要素を総整理。'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: '12月14日正式サービス開始・12月11日公式FAQ'
-updatedAt: '2026-12-14'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+verification: editorial
+gameVersion: 'Ver.1.0 開服後確認（2026年12月16日）'
+updatedAt: '2026-12-16'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-protagonist-20261216]
 order: 0.6
 ---
 **12月14日12:00（JST）に全世界同時サービスが開始しました。本プレイ前に取り返しのつかない要素を確認しましょう。** 公式FAQでは、4つのサーバー間でのデータ非共有、「難事件発生」の1回限定受け取り、旧テスト版の完全削除などが明記されています。
@@ -21,6 +21,8 @@ order: 0.6
 | 項目 | 公式ルール | 後から変更できる？ |
 | --- | --- | --- |
 | **サーバー選択** | `Americas`、`Asia`、`Europe`、`HK,MO,TW` の4区分 | **不可。** 異なるサーバー間でプレイデータは共有されません |
+| **主人公の性別・見た目** | 男性（**フギン**）または女性（**ムニン**）を選択（キャラメイクなし） | **不可。** 作成後の性別・姿の切り替えはできません |
+| **主人公（探偵）の名前** | プレイヤーが設定した名前 | **変更可能**（再変更まで **72時間クールダウン** あり） |
 | **ログイン連携** | Elementa、Google、PlayStation、Facebook、Apple ID | クロスセーブ用に、キャラ作成前に使うアカウントを統一 |
 | **「難事件発生」受取** | 獲得済みから最大6点と配布先キャラを選択 | **不可。** **1回限り**で、確定後は内容も配布先も変更不可 |
 | **コード `SILVERPALACE1214`** | 開始後〜12月22日00:59 JSTに公式サイトで交換 | **同一キャラにつき1回のみ。** サーバーとキャラを要確認 |
@@ -53,4 +55,4 @@ order: 0.6
 
 - **配布の ★5 シンシア2世を見落とさない：** 「14日間の再演」ログインボーナスで **★5 シンシア2世・令嬢**、モーティヴ **「白昼夢の謎」**、シルバー馬 **「アリゼ」** が配布予定。初心者ガチャ（50回以内に★5保証）の画像にも含まれているため、リセマラや初期目標を決める前に[全156連相当の配布まとめ](../launch-rewards/)を確認してください。
 - **リアクター結晶は対象ガチャを確認してから交換：** 弾は「精査弾」「解明弾」「推理弾」の3種類に分かれます。先にガチャ画面で消費アイテム名を確認してから交換しましょう（[ガチャ・通貨ガイド](../gacha-currencies-banners/)）。
-- **主人公の姿選択は画面説明をよく読む：** [キャラクター資料室](../../characters/#main-character)に「大鴉の鉤爪」「大鴉の白嘴」の2つの紹介を掲載していますが、リリース前資料では後から姿や音声を変更できるかが未確認です。選択画面の注記を確認して決定してください。
+- **主人公の性別は変更不可（名前のみ72時間制限付きで変更可能）：** 正式版では男性「フギン」（大鴉の鉤爪）と女性「ムニン」（大鴉の白嘴）を選んだあと、**性別・見た目の変更はできません**（名前変更のみ可能）。詳細は[主人公の名前変更・性別・CV解説](../protagonist-choice/)をご覧ください。

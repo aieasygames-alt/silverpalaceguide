@@ -697,5 +697,47 @@
     ],
     "limitations": "Early launch community consensus; not independent first-hand DPS math or permanent character rankings.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "community-protagonist-20261216",
+    "title": "Silver Palace — live Detective naming cooldown, gender lock & Japanese CV notes",
+    "url": "https://game8.jp/",
+    "publisher": "Game8 / Kamigame / AppMedia launch protagonist guides",
+    "checkedAt": "2026-12-16",
+    "kind": "community-guide",
+    "facts": [
+      "Reports live-client protagonist rules: player-entered Detective name can be changed later (subject to a 72-hour cooldown), whereas chosen gender/body model cannot be changed after creation and no granular facial/hair customization is provided.",
+      "Reports live Japanese voice cast and default pair names in the release client: male Detective Hugin / フギン (CV: 小林裕介 / Yusuke Kobayashi) and female Detective Munin / ムニン (CV: 長谷川育美 / Ikumi Hasegawa)."
+    ],
+    "limitations": "Secondary launch-client reports; Elementa's website /roles pages list only Detective (探偵) with The Raven's Claws / The Raven's Beak epithets and omit cast lists.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-puzzles-20261216",
+    "title": "Silver Palace — Corner Clinic garden Challenger's Lockbox (Corner-Set Note) walkthrough",
+    "url": "https://www.reddit.com/r/SilverPalace/",
+    "publisher": "Showgamer / Reddit Silver Palace puzzle walkthroughs",
+    "checkedAt": "2026-12-16",
+    "kind": "community-guide",
+    "facts": [
+      "Documents the Challenger's Lockbox puzzle near The Corner Clinic garden (South Church Quarter) solved using Pattern-Sketched Note (symbol number grid) and Corner-Set Note (four circled pairs read vertical-row then horizontal-column).",
+      "Confirmed pair intersections: Scales + Chest = 0, Pocket Watch + Keys = 3, Chest + Pocket Watch = 2, Scales + Pocket Watch = 2, giving 4-digit passcode 0322 (leading zero required)."
+    ],
+    "limitations": "Secondary walkthrough observation for one specific lockbox puzzle; story cases remain spoiler-gated pending direct capture verification.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-streaming-support-20261216",
+    "title": "Silver Palace — Official Streaming & Derivative Guidelines and Global Player Support",
+    "url": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=68",
+    "publisher": "Elementa",
+    "checkedAt": "2026-12-16",
+    "kind": "official-website",
+    "facts": [
+      "Official streaming and derivative fan-work guidelines (newsDetail?id=68) permit personal non-commercial gameplay broadcasts, videos and fan creations within published guidelines, distinct from NDA-restricted closed-beta tests.",
+      "Official global customer support operates via service_global@elementagames.com and the Player Support button inside the PC launcher sidebar for account, billing, redemption and bug inquiries."
+    ],
+    "limitations": "Guidelines apply only to non-commercial personal creators unless separately approved; always check the current official notice text on elementagames.com before monetized or corporate campaigns.",
+    "assets": "Factual reference only."
   }
 ]

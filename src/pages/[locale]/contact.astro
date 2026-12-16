@@ -10,6 +10,7 @@ const officialUrl = `https://silverpalace.elementagames.com/${en ? 'en-us' : 'ja
 <Base locale={locale} title={en ? 'Contact' : 'お問い合わせ'} description={en ? 'How to report factual corrections, translation notes, rights-holder requests or general inquiries for Silver Palace Guide.' : 'Silver Palace Guideへの記事訂正、翻訳の指摘、権利者からのご連絡、一般的なお問い合わせ方法。'}>
   <div class="shell" data-pagefind-body>
     <PageHeading locale={locale} eyebrow={en ? 'CONTACT & CORRECTIONS' : 'お問い合わせ・訂正'} title={en ? 'Reach the editors.' : '編集部へのご連絡。'} description={en ? 'Report factual corrections, translation notes, tool bugs or policy questions. Updated 12 December 2026.' : '事実の訂正、翻訳のご指摘、ツールの不具合、各種ポリシーに関するご連絡窓口です。2026年12月12日更新。'}/>
+    <div class="notice" style="margin-bottom:24px"><strong>{en ? 'Looking for official Elementa game support? · ' : 'ゲームの公式サポート・お問い合わせをお探しですか？ · '}</strong>{en ? 'We are an unofficial guide site. For in-game bugs, billing, missing mail or official streaming guidelines, use Elementa’s direct support email & policy links.' : '当サイトは非公式攻略サイトです。課金・報酬未着・アカウント・不具合に関する運営へのご連絡や配信規約は公式窓口をご利用ください。'} <a class="text-link" href={path(locale, 'guides/official-support-streaming-rules')}>{en ? 'Official support email & streaming rules →' : '公式お問い合わせ窓口＆配信規約まとめ →'}</a></div>
     <div class="page-grid">
       <article class="prose">
         {en ? <>

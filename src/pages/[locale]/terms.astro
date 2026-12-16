@@ -9,6 +9,7 @@ const en = locale === 'en';
 <Base locale={locale} title={en ? 'Terms of use' : '利用規約'} description={en ? 'Terms of use, intellectual property notices, disclaimers and advertising disclosures for Silver Palace Guide.' : 'Silver Palace Guideの利用規約、知的財産権の表示、免責事項、広告表示について。'}>
   <div class="shell" data-pagefind-body>
     <PageHeading locale={locale} eyebrow={en ? 'TERMS OF USE' : '利用規約'} title={en ? 'Using the archive.' : '当サイトのご利用について。'} description={en ? 'Conditions, intellectual property notices and disclaimers for Silver Palace Guide. Updated 12 December 2026.' : 'Silver Palace Guideの利用条件、権利表記および免責事項について。2026年12月12日更新。'}/>
+    <div class="notice" style="margin-bottom:24px"><strong>{en ? 'Looking for Silver Palace official streaming or derivative-work rules? · ' : '公式の「配信・二次創作ガイドライン（配信規約）」をお探しですか？ · '}</strong>{en ? 'This page covers this fan website’s own terms. See our dedicated summary of Elementa’s official streaming rules and player support email.' : 'こちらは非公式ファンサイト自体の利用規約です。Elementa公式の動画配信・二次創作規約やサポートメールは専用ページをご確認ください。'} <a class="text-link" href={path(locale, 'guides/official-support-streaming-rules')}>{en ? 'Official streaming guidelines & support →' : '公式の配信規約＆問い合わせ窓口を見る →'}</a></div>
     <div class="page-grid">
       <article class="prose">
         {en ? <>

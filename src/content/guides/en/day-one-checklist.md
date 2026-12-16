@@ -6,12 +6,12 @@ title: 'Silver Palace server choice, irreversible rules & day-one checklist'
 summary: 'Avoid irreversible day-one mistakes in Silver Palace: 4 isolated servers, cross-save login choice, Mystery Unveiled one-time claim, CBT uninstall and free 5-star Cynthia II.'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: '14 December Global Launch Live & 11 December FAQs'
-updatedAt: '2026-12-14'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+verification: editorial
+gameVersion: 'Version 1.0 launch check (16 December 2026)'
+updatedAt: '2026-12-16'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-protagonist-20261216]
 order: 0.6
 ---
 **Global servers are live now (opened 14 December at 11:00 UTC+8 / 12:00 JST)—check these irreversible choices before locking in your server and rewards.** Official launch announcements confirm four isolated regional servers with no cross-server transfers, a one-time unchangeable claim on *Mystery Unveiled*, and a mandatory uninstall of old beta clients.
@@ -21,6 +21,8 @@ order: 0.6
 | Decision | Official rule | Can it be changed later? |
 | --- | --- | --- |
 | **Server selection** | Choose between `Americas`, `Asia`, `Europe`, `HK, MO, TW` | **No.** Data is not shared between servers |
+| **Protagonist gender / look** | Pick between male (**Hugin**) & female (**Munin**); no face/hair creator | **No.** Gender & model cannot be changed after creation |
+| **Detective name** | Player-chosen protagonist name | **Yes**, with a **72-hour cooldown** between changes |
 | **Login account** | Elementa Account, Google, PlayStation, Facebook or Apple ID | Link carefully before creating your character for cross-save |
 | **Mystery Unveiled claim** | Select up to 6 drawn entries and choose a recipient character | **No.** Official claim is **once only** and irreversible afterward |
 | **`SILVERPALACE1214` code** | Redeem on the official website after launch (until 21 Dec, 23:59 UTC+8) | **Once per character**; confirm the receiving server & character |
@@ -53,4 +55,4 @@ The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-u
 
 - **Do not overlook free 5-star Cynthia II:** *Fortnight of Deduction* (14-day launch login) awards **5★ Cynthia II | Luna's Scion**, her Motive **The Daydream Mystery**, and **Silverium Pegasus: Zephyr**. Notice she is also shown in the **Debut Performance** beginner banner (5★ within 50 Revelations)—factor that in before rerolling or picking early targets. See [all 156 free pull equivalents](../launch-rewards/).
 - **Hold Reactor Crystals until checking the target banner:** Confirm whether a banner uses **Judgement Shot**, **Deduction Shot** or **Simulation Shot** before converting crystals. Read the [gacha & currency rules](../gacha-currencies-banners/).
-- **Check Detective portrait rules on live launch:** Our [character archive](../../characters/#main-character) groups both Detective identities (*The Raven's Claws* and *The Raven's Beak*). Pre-launch profiles do not establish whether your initial Detective choice can be changed later—read the on-screen prompt carefully when starting.
+- **Protagonist gender is permanent (names have a 72h cooldown):** In the live client, you can change your Detective name later (72-hour cooldown), **but you cannot change gender or appearance** between **Hugin** (*The Raven's Claws*) and **Munin** (*The Raven's Beak*). Read our [protagonist & CV guide](../protagonist-choice/).

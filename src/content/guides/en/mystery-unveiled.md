@@ -2,15 +2,15 @@
 translationId: mystery-unveiled
 locale: en
 slug: mystery-unveiled
-title: 'Mystery Unveiled: rewards & claim guide'
-summary: 'Mystery Unveiled draws are closed (13 Dec); post-launch manual claiming of up to six drawn entries is OPEN until 29 December (10:00 UTC+8 / 11:00 JST) on the official event site.'
+title: 'Mystery Unveiled claim guide: fix missing rewards & best 6 picks (Dec 29)'
+summary: 'How to claim Mystery Unveiled rewards after launch (until 29 Dec 10:00 UTC+8): fix missing mail, understand Hero’s Instinct / Paper Bookmark and prioritize your 6 slots.'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: 'Official pre-launch event / Launch Day claim window (14 Dec 2026)'
-updatedAt: '2026-12-14'
-revision: 7
-sourceRevision: 7
+verification: editorial
+gameVersion: 'Official pre-launch event / Post-launch claiming & Hero’s Instinct FAQ (16 Dec 2026)'
+updatedAt: '2026-12-16'
+revision: 8
+sourceRevision: 8
 sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 0
 ---
@@ -97,12 +97,18 @@ The Event Inventory stores the items you have drawn. You may select **up to six 
 
 Before the official claim:
 
-1. Create a character in the game on your Silver Palace account.
+1. Create a character in the game on your Silver Palace account and finish the opening tutorial until Mail unlocks.
 2. Return to the official event page after claiming becomes available and open Event Inventory.
 3. Select up to six drawn entries, checking separately listed copies.
-4. Choose the character to receive them and review the final confirmation.
+4. Choose the character and server to receive them and review the final confirmation.
 
-**The official claim is available only once. After confirmation, neither the selected items nor the recipient character can be changed.** Complete the manual claim before the published claim deadline. Some English rule wording refers broadly to the “event period”; the dedicated duration and claiming sections explicitly give the post-launch claim period above. Recheck the official Rules dialog for updates.
+**Can't claim or rewards didn't arrive?** Check these four causes:
+- **Account or server mismatch:** Confirm you logged into the event site with the exact login method (Elementa / Google / Apple ID) and picked the right character on your actual server.
+- **Mailbox not unlocked yet:** Progress the opening story (~20–30 minutes) until in-game Mail is active before checking for delivery.
+- **Wrong campaign channel:** `SILVERPALACE1214` (code), `4★ Cordelia + 20 Shots` (35M mail), and **Opening Sign In** (`10 Judgement Shots` via City Events) are separate from Mystery Unveiled.
+- **Official portal traffic:** If the event page stalls under launch-week load, wait briefly and retry on the official URL rather than using mirrors.
+
+**The official claim is available only once. After confirmation, neither the selected items nor the recipient character can be changed.** Complete the manual claim before **29 December 2026, 10:00 (UTC+8)** (`11:00 JST`). Recheck the official Rules dialog for updates.
 
 ## Do duplicate rewards use more than one claim slot?
 
@@ -136,9 +142,12 @@ Use these checks to keep the three actions separate:
 
 ## Which six rewards should I choose?
 
-**The event rules do not establish one best selection for every player.** A comparison needs your drawn entries and the relevant items' confirmed uses. The rules alone do not supply complete upgrade costs or an exchange-value ranking, so this guide does not assign one.
+**The official event rules do not establish one mandatory ranking for every player.** If you collected all 10 Clue Archives entries and want a clean rule of thumb before locking your irreversible 6 slots:
 
-Before the one-time official confirmation, check the account, recipient character, selected copies and quantities. Recording a selection in our worksheet does not claim it; complete the manual step on the official event site and review its confirmation.
+1. **Lock the 2 unique high-impact entries first (if drawn):** **Simulation Shot ×1** (`推理弾×1`, gacha currency) and **4-Star Motive: The Curiosity Mystery ×1** (`探求者の謎`, early equipment piece).
+2. **Use the remaining 4 slots for your immediate bottleneck:** Early launch accounts typically benefit from **Ounce ×20,000** (up to 40,000 across 2 slots) and upgrade materials (**The Science of All Things: Volume I**, **Paper Bookmark of Conspiracy**, or **Hero’s Instinct**) depending on what your inventory actually holds. Remember `SILVERPALACE1214` already delivers 40 Volume I, 40 Paper Bookmarks and 30,000 Ounces once redeemed.
+
+Before the one-time official confirmation, double-check the account, recipient character, selected copies and quantities. Recording a selection in our worksheet does not claim it; complete the manual step on the official event site and review its confirmation.
 
 ## Physical prizes have separate rules
 

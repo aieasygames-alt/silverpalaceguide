@@ -2,15 +2,15 @@
 translationId: launch-preparation
 locale: en
 slug: launch-preparation
-title: 'Silver Palace release date, launch time & countdown'
-summary: 'Silver Palace launched worldwide on 14 December 2026 at 11:00 (UTC+8) / 12:00 (JST) across PC, PS5, iOS and Android. Check servers, launch rewards, codes and deadlines.'
+title: 'Silver Palace launch status: live now, server times & claim deadlines'
+summary: 'Silver Palace is live worldwide (launched Dec 14, 11:00 UTC+8 / 12:00 JST) on PC, PS5, iOS & Android. Check 4 isolated servers, active launch codes and Mystery Unveiled Dec 29 claim deadline.'
 category: preparation
 status: published
 verification: official-announcement
 gameVersion: '14 December 2026 Global Launch Live & 11 December FAQs'
-updatedAt: '2026-12-14'
-revision: 9
-sourceRevision: 9
+updatedAt: '2026-12-16'
+revision: 10
+sourceRevision: 10
 sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 1
 ---

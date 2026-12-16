@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: official-announcement
 gameVersion: '12月14日正式サービス開始告知・12月11日公式FAQ'
-updatedAt: '2026-12-14'
-revision: 10
-sourceRevision: 9
+updatedAt: '2026-12-16'
+revision: 11
+sourceRevision: 10
 sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
 order: 1
 ---

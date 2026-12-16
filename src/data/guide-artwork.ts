@@ -3,6 +3,8 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'puzzles-lockbox-codes': { image: 'parlour', caption: { en: 'Silver Palace parlour scene. Expand staged hints carefully to solve city lockboxes without spoiling story deductions.', ja: '白銀の城の応接室ビジュアル。街中の金庫や謎解きを段階式ヒントでネタバレを避けながら確認できます。' } },
+  'official-support-streaming-rules': { image: 'skyline', caption: { en: 'Silvernia skyline. Summarizes official Elementa support channels and published streaming guidelines.', ja: 'シルバニアの街並み。Elementa公式のサポート窓口と配信・二次創作ガイドラインを整理しています。' } },
   'crash-error-fixes': { image: 'skyline', caption: { en: 'Silvernia skyline. Check PC Unreal Engine, Ryzen GPU and Android Play Store v50.x+ troubleshooting steps inside.', ja: 'シルバニアの街並み。PC版UEエラー、RyzenノートGPU設定、Android黒画面などの対処手順を本文で解説しています。' } },
   'cinderella-build-guide': { image: 'ensemble', caption: { en: 'Silver Palace promotional artwork. Cinderella Phase 1 banner dates (12/14–01/04) and Motive titles come from official notices alongside Day 1–2 build consensus.', ja: '白銀の城のプロモーションアート。第1弾（12/14〜1/4）シンデレラの日程・装備名は公式発表、編成評価は開服後の検証傾向に基づきます。' } },
   'launch-tier-list-progression': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Free Cynthia II and Cordelia form a launch-week F2P core alongside Phase 1 banner picks.', ja: 'シンシア2世「Moonlit Court」ビジュアル。無料配布のシンシア2世とコーディリアが序盤無課金編成の軸になります。' } },
