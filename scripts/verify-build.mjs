@@ -164,6 +164,9 @@ for (const locale of ['en', 'ja']) {
 }
 const adsTxt = (await readFile('dist/ads.txt', 'utf8')).trim();
 assert.equal(adsTxt, 'google.com, pub-6337383259370503, DIRECT, f08c47fec0942fa0', 'dist/ads.txt mismatch');
+const indexNow = JSON.parse(await readFile('scripts/indexnow.config.json', 'utf8'));
+const indexNowKey = (await readFile(`dist/${indexNow.key}.txt`, 'utf8')).trim();
+assert.equal(indexNowKey, indexNow.key, `dist/${indexNow.key}.txt mismatch`);
 const adsScriptUrl = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6337383259370503';
 for (const locale of ['en', 'ja']) {
   const homeHtml = await readFile(`dist/${locale}/index.html`, 'utf8');

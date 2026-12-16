@@ -12,6 +12,7 @@ const socialRoutes = JSON.parse(await readFile(new URL('../src/data/social-route
 const socialImages = JSON.parse(await readFile(new URL('../src/data/social-images.json', import.meta.url), 'utf8'));
 const glossary = JSON.parse(await readFile(new URL('../src/data/glossary.json', import.meta.url), 'utf8'));
 const profiles = JSON.parse(await readFile(new URL('../src/data/character-profiles.json', import.meta.url), 'utf8'));
+const indexNow = JSON.parse(await readFile(new URL('./indexnow.config.json', import.meta.url), 'utf8'));
 const expectedReferenceCount = glossary.filter(term => term.kind === 'official').length + profiles.length;
 
 async function request(path) {
@@ -21,7 +22,7 @@ async function request(path) {
 
 const referenceRoutes = ['en', 'ja'].flatMap(locale => ['guides/development-updates', 'guides/game-overview', 'characters/lorin', 'guides/beginner-guide', 'guides/launch-rewards', 'guides/day-one-checklist', 'guides/version-1-events-packs', 'guides/reroll-beginner-banner', 'guides/protagonist-choice', 'guides/crash-error-fixes', 'guides/cinderella-build-guide', 'guides/launch-tier-list-progression', 'guides/puzzles-lockbox-codes', 'guides/official-support-streaming-rules', 'guides/mystery-unveiled', 'guides/combat-basics', 'guides/curious-deductions', 'guides/morgue-street', 'guides/redeem-codes', 'guides/gacha-currencies-banners', 'guides/equipment-system', 'tools/event-rewards', 'tools/glossary'].map(suffix => `/${locale}/${suffix}/`));
 const coverRoutes = Object.keys(socialImages).flatMap(key => ['en', 'ja'].map(locale => `/images/social/${key}-${locale}.jpg`));
-const routes = ['/', '/ads.txt', '/en/', '/ja/', '/en/about/', '/ja/about/', '/en/contact/', '/ja/contact/', '/en/privacy/', '/ja/privacy/', '/en/terms/', '/ja/terms/', '/en/search/', '/en/characters/', '/ja/characters/', '/en/tools/character-compare/', '/ja/tools/character-compare/', ...referenceRoutes, '/en/events/mystery-unveiled.ics', '/ja/events/mystery-unveiled.ics', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/__deployment_check_missing__/', '/images/social/default-en.jpg', '/images/social/default-ja.jpg', ...coverRoutes, '/en/cases/fixture-case/', '/en/exploration/fixture-route/', '/en/qa-preview/'];
+const routes = ['/', '/ads.txt', `/${indexNow.key}.txt`, '/en/', '/ja/', '/en/about/', '/ja/about/', '/en/contact/', '/ja/contact/', '/en/privacy/', '/ja/privacy/', '/en/terms/', '/ja/terms/', '/en/search/', '/en/characters/', '/ja/characters/', '/en/tools/character-compare/', '/ja/tools/character-compare/', ...referenceRoutes, '/en/events/mystery-unveiled.ics', '/ja/events/mystery-unveiled.ics', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/__deployment_check_missing__/', '/images/social/default-en.jpg', '/images/social/default-ja.jpg', ...coverRoutes, '/en/cases/fixture-case/', '/en/exploration/fixture-route/', '/en/qa-preview/'];
 const results = await Promise.allSettled(routes.map(request));
 const failures = [];
 for (let index = 0; index < results.length; index++) {
@@ -73,6 +74,10 @@ for (let index = 0; index < results.length; index++) {
     if (path === '/ads.txt') {
       assert.ok(response.headers.get('content-type')?.includes('text/plain'), 'ads.txt MIME type');
       assert.equal(body.trim(), 'google.com, pub-6337383259370503, DIRECT, f08c47fec0942fa0');
+    }
+    if (path === `/${indexNow.key}.txt`) {
+      assert.ok(response.headers.get('content-type')?.includes('text/plain'), 'IndexNow key MIME type');
+      assert.equal(body.trim(), indexNow.key);
     }
     if (/^\/(en|ja)\/characters\/$/.test(path)) {
       assert.equal((body.match(/data-profile-card/g) || []).length, 20);
