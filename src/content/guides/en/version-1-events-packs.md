@@ -2,28 +2,32 @@
 translationId: version-1-events-packs
 locale: en
 slug: version-1-events-packs
-title: 'Silver Palace v1.0 events: Starlight Gleaning, Battle Pass & packs'
-summary: 'Official breakdown of Starlight Gleaning (Nightstride mount, free first draw), Truthfinder’s Warrant Battle Pass tiers and Grand Opening 5-star Motive pack.'
+title: 'Silver Palace v1.0 events: Starlight Gleaning, Battle Pass, free gifts & packs'
+summary: 'Live Version 1.0 Silver Palace events & shop breakdown: 11M Welcome Gift (+30 Shots), The Resurrection Mystery (free 4★ Motive), Starlight Gleaning, Truthfinder’s Warrant Battle Pass & packs.'
 category: preparation
 status: published
-verification: official-announcement
-gameVersion: '11–12 December official Version 1.0 notices'
-updatedAt: '2026-12-12'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja]
+verification: editorial
+gameVersion: 'Live Version 1.0 events & shop notices (18 December 2026)'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218]
 order: 3.3
 ---
-**Three paid and progression notices published on 11–12 December detail Silver Palace Version 1.0’s cosmetic pool, Battle Pass and launch bundles.** This guide summarizes the exact rewards, draw rules and deadlines from the official announcements; regional real-money pricing and per-draw escalating key counts must be checked in the live shop after launch on 14 December.
+**Silver Palace Version 1.0 (*Burned to Cinders*, `2026/12/14 – 2027/01/24`) is live across all platforms with free mail campaigns, the limited *The Resurrection Mystery* deduction event, the *Starlight Gleaning* cosmetic draw, *Truthfinder’s Warrant* Battle Pass and rotating 21-day Shot bundles.** Check regional store pricing and escalating key counts in the live shop before spending **Philosopher’s Stones**.
 
 ## Version 1.0 shop events and deadlines at a glance
 
 | Feature / offer | Official duration | Key highlights |
 | --- | --- | --- |
-| **Starlight Gleaning** (`id=304`) | Ver. 1.0 update – **2027/01/25 05:59:59 (UTC+8)** | 10-egg non-repeating pool; **1st draw free**; includes **Silverium Pegasus: Nightstride** & **20 Shots** |
-| **Truthfinder’s Warrant** (`id=280`) | Ver. 1.0 update – **2027/02/17 03:59:59 (server time)** *(paid closes 02:59:59)* | Free tier + 2 paid tiers (**Beacon of Truth** / **Vision of Truth**); Crystals, Shots & **Mysteries of the Truthfinder** |
+| **11M Downloads Welcome Gift** | Live – **2027/01/25 05:59:59 (UTC+8)** | Free via Mail: **Judgement Shot ×20** + **Deduction Shot ×10** (all [186 launch pulls](../launch-rewards/)) |
+| **Opening Sign In & Fortnight** | Live in **City Events** | **Judgement Shot ×10** (7-day login) + **5★ Cynthia II**, **The Daydream Mystery** & **20 Simulation Shots** |
+| **The Resurrection Mystery** | **2026/12/14 – 2027/01/24** | Unlocks after Ch.1 Act 2; True Ending awards **4★ Guardian Motive: The Resurrection Mystery** ([3-ending guide](../curious-deductions/)) |
+| **Version 1.0 Twitch Drops** | **2026/12/14 – 2027/01/04 12:00 (UTC+8)** | Watch 2h total for Ounce ×25,000, Bookmarks, Threads & Reactor Crystal ×50 |
+| **Starlight Gleaning** (`id=304`) | Live – **2027/01/25 05:59:59 (UTC+8)** | 10-egg non-repeating pool; **1st draw free**; includes **Silverium Pegasus: Nightstride** & **20 Shots** |
+| **Truthfinder’s Warrant** (`id=280`) | Live – **2027/02/17 03:59:59 (server time)** *(paid closes 02:59:59)* | Free tier + 2 paid tiers (**Beacon of Truth** / **Vision of Truth**); Crystals, Shots & **Mysteries of the Truthfinder** |
 | **Grand Opening Pack** (`id=268`) | **Permanent** (limit 1 per account) | 3-day login bundle granting **5★ Motive: The Doppelganger Mystery**, **Reactor Crystal ×160** & **Simulation Shot ×1** |
-| **Verity’s Box & Puzzler’s Box** (`id=268`) | Ver. 1.0 update – **2027/01/25 05:59:59 (UTC+8)** | Refresh every **21 days** (limit 1 each per refresh); **10 Judgement Shots** or **10 Deduction Shots** |
+| **Verity’s Box & Puzzler’s Box** (`id=268`) | Live – **2027/01/25 05:59:59 (UTC+8)** | Refresh every **21 days** (limit 1 each per refresh); **10 Judgement Shots** or **10 Deduction Shots** |
 
 ## Starlight Gleaning: 10-egg pool, free draw & all rewards
 
@@ -71,4 +75,4 @@ The [New Discount Packs Overview (`id=268`)](https://silverpalace.elementagames.
 
 - **Check real-money prices and direct crystal value:** The pre-launch notices do not list USD/JPY prices or exact **Philosopher’s Stone** top-up conversions.
 - **Check Starlight Gleaning’s escalating key curve:** Because each draw after the free pull costs more **Gleamdrift Keys**, inspect the in-game cost table before committing Philosopher’s Stones.
-- **Inspect Motive stats first:** Neither `The Doppelganger Mystery` nor `Mysteries of the Truthfinder` has full passive stats published in these announcements. Compare them against free launch rewards in our [launch rewards guide](../launch-rewards/) and [equipment reference](../equipment-system/).
+- **Inspect Motive stats first:** Before buying *Grand Opening* or *Truthfinder’s Warrant*, compare `The Doppelganger Mystery` and `Mysteries of the Truthfinder` in-game against free launch Motives (**5★ The Daydream Mystery** and **4★ The Resurrection Mystery**) in our [launch rewards guide](../launch-rewards/), [equipment guide](../equipment-system/) and [daily/weekly routine](../daily-weekly-routine-stamina/).

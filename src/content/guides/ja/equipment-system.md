@@ -2,59 +2,51 @@
 translationId: equipment-system
 locale: ja
 slug: equipment-system
-title: '白銀の城の装備用語：モーティヴとテスト期資料'
-summary: '公式報酬のモーティヴを確認し、Implements・Epiphanies・CatalystsのコミュニティCBT2資料と区別して装備情報を読み解きます。'
+title: '白銀の城 装備システム解説：モーティヴ・Implements・Epiphany・触媒の違い'
+summary: 'Ver.1.0正式版の装備4区分を整理。無料配布の★5モーティヴ「白昼夢の謎」＆★4「死者蘇生の謎」、4セット装備（Implements）、ヒルベルトホテルのEpiphany、重複不可の触媒（Catalyst）を解説。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'CBT2コミュニティ資料と公式予告 / 正式版は未検証'
-updatedAt: '2026-12-06'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2]
+gameVersion: 'Ver.1.0 開服後装備ガイド（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2, community-meta-20261215, community-cynthia-build-20261218, community-daily-stamina-20261218]
 order: 3.2
 ---
-**モーティヴは、白銀の城の公式報酬に登場する装備の区分です。** 事前イベントでは**「探求者の謎」が★4モーティヴ**として掲載され、12月のリリース直前情報にもモーティヴの報酬予告があります。テスト期の攻略では、ほかに **Implements、Epiphanies、Catalysts** という語も使われます。
-
-この資料は、公式に確認した報酬名と、コミュニティが整理したCBT2の説明を区別しています。正式版の装備構成や強化ルートを実測した攻略ではありません。
+**『白銀の城』の正式版装備システムは、「モーティヴ（武器枠）」「Implements（4セット装備）」「Epiphany」「触媒（Catalyst）」の4層で構成されています。** 開服初週から **★5「白昼夢の謎」**（14日間の再演）や **★4「死者蘇生の謎」**（奇事件の再演真エンド）など優秀な無料モーティヴが手に入るため、仕組みと周回優先度を把握しておくと育成資源を無駄にしません。
 
 ## 公式に確認できるモーティヴの情報は？
 
-[難事件発生の公式ルール](https://silverpalace.elementagames.com/special/overture/)では、「探求者の謎」が★4モーティヴとして示されています。[12月5日の公式まとめ](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)にも報酬と別区分のガチャ予告があります。**絵に描かれた人物と、モーティヴそのものは別の報酬です。**
+**モーティヴ（Motive）**はキャラクターの武器に相当する中核装備です。限定ピックアップは**解明弾**（80連確定）で狙うほか、イベント報酬や[都市資産（不動産）](../daily-weekly-routine-stamina/)のアンティークコイン交換所（情報交換所）でも入手できます：
 
-英語の区分名は **Motive**、「探求者の謎」は **The Curiosity Mystery** に対応します。[イベントガイド](../mystery-unveiled/)では最大6点の選択枠との関係、[ガチャガイド](../gacha-currencies-banners/)では人物とモーティヴの予告の違いを説明しています。
+- **燃える石の謎（★5）：** シンデレラの専用モーティヴ（[シンデレラ評価＆ビルド](../cinderella-build-guide/)）。
+- **白昼夢の謎（★5・無料配布）：** 「14日間の再演」で貰えるシンシア2世専用装備（[シンシア2世ビルド](../cynthia-ii-build-guide/)）。
+- **死者蘇生の謎（★4・無料配布）：** 期間限定事件[「死者蘇生の謎」真エンディング](../curious-deductions/#紹介されている事件死者蘇生の謎)で獲得できる守護者向け装備。
+- **探求者の謎（★4）：** 事前イベント[難事件発生](../mystery-unveiled/)の選択報酬枠。
 
 ## コミュニティのCBT2資料ではどう分類されている？
 
-[英語コミュニティの装備総覧](https://silverpalacegame.wiki/guides/equipment-system-overview/)は、以下のように説明しています。これは**当該サイトによるCBT2の整理**であり、当サイトで正式版の動作を再現確認した情報ではありません。
+CBT2期の用語区分と、Ver.1.0正式版の実機コンテンツの対応は以下のとおりです：
 
-- **Motive：** 武器に相当する枠として説明され、能力値に加えて効果の適合が重要とされています。
-- **Implements：** セットを組み、その効果を利用する装備として整理されています。
-- **Epiphany：** 能力値と追加効果を持つ、本の形の装備として説明されています。
-- **Catalyst：** リアクターに関連し、Tactical Assaultの効果や共通の容量制限に関わるとされています。
-
-この区分は、攻略が何の話をしているかを見分ける手がかりです。正式版の枠数、条件値、必要素材が同じという保証ではありません。参照元の数値例や入手場所は、追加の根拠がそろうまで採用していません。
+- **モーティヴ（Motive）：** 基礎ステータスと固有パッシブを持つ武器枠（イラストに人物が描かれていてもキャラ本体ではない点に注意）。
+- **Implements（4セット防具系）：** スタミナを使う `Implement Overhaul` で厳選。環境主要セットには **Embers and Flame**（シンデレラ燃焼火力）や **Born With a Silver Spoon**（シンシア2世支援・チャージ効率）などがあります。
+- **Epiphany：** 週常コンテンツの**ヒルベルトホテル**等で獲得できる強化書系枠。`スキルLv+1` や固有効果（`Cinderella` / `The Metamorphosis` など）を付与します。
+- **触媒（Catalyst）：** リアクターや奇襲（Tactical Assault）連携に関わる補助モジュール。**同種の触媒効果はパーティ内で重複しない**ため、4人編成では種類を分けるのが基本です。
 
 ## 触媒とモーティヴは同じもの？
 
-**同じ名前として扱わないでください。** 公式の8月の改善方針では、戦闘情報を見やすくする項目で **Catalysts／触媒** に言及しています。一方、報酬告知ではMotive／モーティヴを別に表記しています。この改善方針だけでは、装備枠の全仕様までは確認できません。
-
-ImplementsとEpiphaniesは、このページでは英語のコミュニティ表記を残しています。日本語の説明は編集上の要約で、正式な日本語名として登録したものではありません。確認済みの対訳は[英日用語集](../../tools/glossary/)をご覧ください。
+**別枠の装備です。** モーティヴは個別の武器カードであり、触媒は奇襲・リアクター枠に装着するサポートモジュールです。英日表記の照合には[英日用語集](../../tools/glossary/)もご活用ください。
 
 ## 強化前に何を確認すればいい？
 
-正式版の画面を開けるようになったら、次の順番で読むと判断しやすくなります。
+貴重な強化しおりやスタミナ回復薬（Stabiliser）を使う前に、以下を確認してください：
 
-1. **種類と適合：** 誰が装備できるか、どの区分に入るかを確認する。
-2. **効果条件：** レアリティや絵柄だけでなく、発動条件、対象、持続を読む。
-3. **強化プレビュー：** 増える値と消費素材を確認してから決定する。
-4. **重複品：** 別の人物や別の強化に使えるかを確認してから消費する。
-5. **保護：** ロック機能があれば、残したい装備に設定する。
-
-これは編集上の確認手順です。正式版にすべてのメニューや保護機能があると保証するものではありません。
+1. **スタミナ回復薬は「危機レベル」上昇後まで温存：** 装備（Implements）の本格厳選は、名声ランクと危機レベルが上がって紫レアが安定ドロップしてからが効率的です（[日課・週課＆スタミナ攻略](../daily-weekly-routine-stamina/)）。
+2. **セット効果の発動条件を確認：** 一部セット（例：レッドローズ向け `The Pre-Argent Light`）は一定以上の会心ダメージ等の条件達成が必要です。
+3. **触媒の重複を避ける：** 編成メンバー間で同じ触媒効果が被っていないか先に確認します。
+4. **モノローグガチャの弾種に注意：** モーティヴ限定ガチャは**解明弾**を使用し、精査弾・推理弾とは別枠です（[ガチャ仕様ガイド](../gacha-currencies-banners/)）。
 
 ## 今から素材を計画できる？
 
-確認できた必要数は[素材プランナー](../../tools/material-planner/)に手入力できます。ただし「しおり10個」という報酬数だけでは、強化1回の費用はわかりません。CBT2の数値も正式版の必要数とは区別してください。
-
-まず装備の区分を見分け、最新の効果と費用を読めるようになってから消費を判断しましょう。今後は正式版の画面と再現記録をもとに、Implements、Epiphanies、触媒の容量などを詳しく追加します。
+実機の強化画面で確認した必要数を[素材プランナー](../../tools/material-planner/)に入力すれば、不足数を手元で管理できます。各キャラの優先装備は[シンデレラビルド](../cinderella-build-guide/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[最強キャラ＆序盤攻略](../launch-tier-list-progression/)をご覧ください。

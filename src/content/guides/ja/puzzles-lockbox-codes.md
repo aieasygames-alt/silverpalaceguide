@@ -2,19 +2,19 @@
 translationId: puzzles-lockbox-codes
 locale: ja
 slug: puzzles-lockbox-codes
-title: '白銀の城 謎解き・金庫パスコード＆奇事件の再演ヒント（Corner-Set Note）'
-summary: '白銀の城（Silver Palace）の街中謎解き・金庫パスワードの段階式ヒント。Corner Clinic庭園のチャレンジ宝箱（Corner-Set Note / Pattern-Sketched Note・暗証番号0322）や奇事件の再演の考え方を掲載。'
+title: '白銀の城 金庫（謎解き宝箱）暗証番号・パスコード全街区一覧（0322ほか）'
+summary: '白銀の城（Silver Palace）の街中金庫・謎解き宝箱の暗証番号を街区別にネタバレ配慮の折りたたみ形式で整理。Corner-Set Note（0322）や北部/南部教会区・ファイナンス・リングタワー等を網羅。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 謎解き・奇事件の再演ガイド（2026年12月16日）'
-updatedAt: '2026-12-16'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216]
+gameVersion: 'Ver.1.0 金庫パスコード＆奇事件の再演ガイド（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
-**街探索の金庫・暗証番号ギミックや「奇事件の再演」で手がかりが繋がらないときは、以下の段階式ヒントをご確認ください。** ネタバレを最小限に抑えるため、考え方から確認できるよう折りたたみ形式で整理しています。
+**街探索の金庫（謎解き宝箱・全約31箇所）や「奇事件の再演」で手がかりが繋がらないときは、以下の折りたたみヒント・暗証番号一覧をご利用ください。** まずは `Corner-Set Note`（`0322`）の解き方を確認し、必要な街区だけを開いて入力できます（先頭の `0` は省略せず入力／一部は事前のピッキングや電源ギミック解除が必要です）。
 
 ## The Corner Clinic 庭園の金庫パスコード（Corner-Set Note）
 
@@ -44,9 +44,68 @@ order: 4.1
 
 </details>
 
+## シルバニア全街区の金庫（謎解き宝箱）暗証番号一覧
+
+必要な街区のみ開いて確認できます。金庫の開錠はリアクター結晶やオンスに加え、[名声ランク・危機レベル上げ](../daily-weekly-routine-stamina/)にも直結します。
+
+<details>
+<summary>南部教会区（South Church）・北部教会区（North Church）の金庫</summary>
+
+- **南部教会区 — Corner Clinic庭園：** `0322` *(上記のCorner-Set Note)*
+- **南部教会区 — 金庫2：** `0319`
+- **南部教会区 — 金庫3：** `0617`
+- **北部教会区 — 墓地（Cemetery）：** `1748`
+- **北部教会区 — 倉庫（Warehouse）：** `2513`
+- **北部教会区 — キッチン（Kitchen）：** `4726` *(食材個数の手がかり：タマネギ4・ジャガイモ7・ニンジン2・キャベツ6)*
+- **北部教会区 — 保管庫（Storage）：** `3748`
+
+</details>
+
+<details>
+<summary>リングタワー（Central Toroid）・ブリッジ（Bridgehead）の金庫</summary>
+
+- **リングタワー — Sparrow Post：** `1004`
+- **リングタワー — 家具配置のヒント：** `1476`
+- **リングタワー — 数字当て：** `5280`
+- **リングタワー — 止まった時計：** `1030`
+- **ブリッジブロック — 1（馬車の波）：** `2468`
+- **ブリッジブロック — 2：** `9527`
+- **ブリッジブロック — 3：** `1025`
+- **ブリッジブロック — 4：** `1235`
+
+</details>
+
+<details>
+<summary>ファイナンス・ミネラル支社・Meadow（草原）の金庫</summary>
+
+- **ファイナンス — 金庫1：** `0315`
+- **ファイナンス — 下水道入口付近：** `5418`
+- **ファイナンス — 特別任務対策の金庫：** `8471` *(奥の執務室で革張り椅子側から机の下を覗き込む)*
+- **UMI支社 — 取引台帳の金庫：** `5263` *(5日目・客2名・6オンス・リアクター3)*
+- **ミネラル支社ブロック：** `1120`
+- **Meadow — 数式パズル：** `2026`
+- **Meadow — 金庫2：** `0009`
+- **Meadow — 金庫3：** `4869`
+
+</details>
+
+<details>
+<summary>Sentinel・Boutique・ファーストクラウン・Felix・Riversideの金庫</summary>
+
+- **Sentinel — 1：** `8432`
+- **Sentinel — 2：** `2193`
+- **Boutique — 1：** `0004`
+- **Boutique — 2：** `3652`
+- **ファーストクラウン — 1：** `2468`
+- **ファーストクラウン — 2：** `0009`
+- **Felix（フェリックス）：** `3842`
+- **Riverside（リバーサイド）：** `0421`
+
+</details>
+
 ## 「奇事件の再演」捜査ボードと再推理の進め方
 
-物語の核心的な結末を避けつつ分岐エンディングを回収するには、[奇事件の再演ガイド](../curious-deductions/)の仕組みを押さえておくと安心です。
+期間限定の**「死者蘇生の謎」（12/14〜1/24）**を攻略中の方は、段階式ネタバレ防止つきの[「死者蘇生の謎」全3エンディング・捜査ボード攻略](../curious-deductions/#紹介されている事件死者蘇生の謎)をあわせてご覧ください。
 
 - **1つの事件に複数の結末がある：** 捜査ボードで1つの結論に到達しても、別の推理ルートが消滅するわけではありません。
 - **「再推理（Restart Deduction）」でやり直し可能：** 公式機能として、ボードの状態を戻して別の選択肢や結論を試すことができます。

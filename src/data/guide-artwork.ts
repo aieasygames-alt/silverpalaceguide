@@ -3,6 +3,8 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'daily-weekly-routine-stamina': { image: 'city', caption: { en: 'Silvernia city streets. Balance Vitality, Free Time, Fame Rank, weekly Case Review bosses and City Property payouts.', ja: 'シルバニアの街並み。戦闘スタミナ・空き時間・名声ランク・週間ボス・不動産の循環を整理しています。' } },
+  'cynthia-ii-build-guide': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Free 5★ Cynthia II and her signature Motive The Daydream Mystery lead F2P launch teams.', ja: 'シンシア2世「Moonlit Court」ビジュアル。無料配布の★5シンシア2世と専用モーティヴ「白昼夢の謎」の運用ガイドです。' } },
   'puzzles-lockbox-codes': { image: 'parlour', caption: { en: 'Silver Palace parlour scene. Expand staged hints carefully to solve city lockboxes without spoiling story deductions.', ja: '白銀の城の応接室ビジュアル。街中の金庫や謎解きを段階式ヒントでネタバレを避けながら確認できます。' } },
   'official-support-streaming-rules': { image: 'skyline', caption: { en: 'Silvernia skyline. Summarizes official Elementa support channels and published streaming guidelines.', ja: 'シルバニアの街並み。Elementa公式のサポート窓口と配信・二次創作ガイドラインを整理しています。' } },
   'crash-error-fixes': { image: 'skyline', caption: { en: 'Silvernia skyline. Check PC Unreal Engine, Ryzen GPU and Android Play Store v50.x+ troubleshooting steps inside.', ja: 'シルバニアの街並み。PC版UEエラー、RyzenノートGPU設定、Android黒画面などの対処手順を本文で解説しています。' } },

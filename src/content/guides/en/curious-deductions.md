@@ -2,16 +2,16 @@
 translationId: curious-deductions
 locale: en
 slug: curious-deductions
-title: 'Curious Deductions: evidence, endings and restarting'
-summary: 'What the official deduction preview establishes about branching endings and Evidence Board progress, without revealing a case solution.'
+title: 'The Resurrection Mystery & Curious Deductions: all 3 endings & Evidence Board'
+summary: 'Live Version 1.0 guide to Curious Deductions and The Resurrection Mystery (12/14–01/24): spoiler-gated True Ending Evidence Board answers, all 3 endings, 4★ Motive reward & Restart Deduction.'
 category: field-notes
 status: published
-verification: official-announcement
-gameVersion: 'July deduction preview and August dialogue-history plan; no walkthrough verified'
-updatedAt: '2026-11-24'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-deductions-en, official-deductions-ja, official-beta-feedback-en, official-beta-feedback-ja]
+verification: editorial
+gameVersion: 'Version 1.0 live event (18 December 2026) & July/August official previews'
+updatedAt: '2026-12-18'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-deductions-en, official-deductions-ja, official-beta-feedback-en, official-beta-feedback-ja, community-resurrection-mystery-20261218]
 order: 4
 ---
 ## A case can lead to more than one conclusion
@@ -28,9 +28,36 @@ The preview also says that revealing the case's truth unlocks a particular colle
 
 ## An announced case: The Resurrection Mystery
 
-The preview names **The Resurrection Mystery** and introduces a cemetery investigation and a scholar's death. We keep this introduction brief to preserve the mystery. The official article contains further premise details and screenshots.
+**Live Version 1.0 status (`2026/12/14 – 2027/01/24`):** **The Resurrection Mystery** (`死者蘇生の謎`) unlocks after clearing **Main Story Chapter 1, Act 2**. Story dialogue choices during the quest **do not lock endings**—which of the **3 endings** you get depends strictly on the clues placed on the final **Evidence Board**. Clearing the **True Ending** awards the **4★ Guardian Motive: The Resurrection Mystery**, **Reactor Crystals**, and **Fame EXP**.
 
-Its Japanese title is **死者蘇生の謎**. The mode is **奇事件の再演**, the board is **捜査ボード**, and the restart action is **再推理**. These localized terms can help when following a video or discussing a case across languages.
+Expand only the spoiler level you want below:
+
+<details>
+<summary>Level 1 Hint — All 3 ending names & how Restart Deduction works</summary>
+
+1. **The Shadow Lurking Behind the Scenes (True Ending):** Unlocks the full truth and grants the **4★ Guardian Motive: The Resurrection Mystery** and completion rewards.
+2. **A Daring Ploy (Alternative Ending):** Reached when using incomplete timeline assumptions (specifically relying on **Jekyll’s Testimony** on the corpse-return slot).
+3. **The Paranoid Heart of Evil (Bad Ending):** Reached when Evidence Board cards point the blame at **Boris** and the vampire-ritual theory.
+
+After viewing any ending, trigger **Restart Deduction (`再推理`)** on the Evidence Board to swap clues freely and collect all 3 branches.
+
+</details>
+
+<details>
+<summary>Level 2 Solution — True Ending & alternative branch Evidence Board pairings</summary>
+
+**True Ending (`The Shadow Lurking Behind the Scenes`) Evidence Board sequence:**
+1. **Rejecting the Vampire Theory:** **Cause of Bruising** + **Masked Corpse**
+2. **Physical Anomalies:** **Another "Body"** + **White Markings Inside the Closet**
+3. **Crime Details:** **Used Syringe** + **Reduced to Ashes** + **A Scream From Elsewhere**
+4. **Firtho’s Status:** **Firtho’s Physical State** *(do NOT pick Jekyll’s Testimony here for the True Ending)*
+5. **Final Clues & Conclusion:** **Familiar Bittersweet Scent** + **Ownership of the Key** → select **Disclose Deductions**.
+
+**Alternative endings:**
+- **A Daring Ploy:** Follow the True Ending flow, but place **Jekyll’s Testimony** on the cemetery/body-return slot.
+- **The Paranoid Heart of Evil:** Pair **Masked Corpse + Vampire Ritual** on the bruising slot and **Ownership of the Key + Obstruction of Investigation** on the locked-room slot to accuse **Boris**.
+
+</details>
 
 ## Is Dialogue History the same as the Evidence Board?
 
@@ -46,6 +73,6 @@ For now, use your [personal field notes](../../exploration/) to record questions
 
 ## What this introduction leaves open
 
-The total number of endings, full evidence locations, decision sequences, unlock requirements and launch-version rewards remain unverified here. This page explains the published mechanism and does not supply a case solution.
+While **The Resurrection Mystery**’s 3 endings and Evidence Board pairings above are confirmed in live Version 1.0 play, future **Curious Deductions** cases, permanent unlock counts, and the release timing for **Dialogue History** (`バックログ機能` from the August feedback notice) remain subject to future patches.
 
-For matching names, use the [English–Japanese reference](../../tools/glossary/). For the action systems, see [combat basics](../combat-basics/).
+For matching names, use the [English–Japanese reference](../../tools/glossary/). For city lockboxes, see [Silvernia district lockbox codes](../puzzles-lockbox-codes/); for action systems, see [combat basics](../combat-basics/).

@@ -2,55 +2,51 @@
 translationId: beginner-guide
 locale: en
 slug: beginner-guide
-title: 'Silver Palace beginner guide: where to start'
-summary: 'A practical reading order for your first visit: prepare for launch, recognize combat cues, keep case clues separate and plan with confirmed quantities.'
+title: 'Silver Palace beginner guide: where to start (Version 1.0 live)'
+summary: 'Version 1.0 beginner hub: 186 free launch pulls, 7 active codes (SILVERPALACE1214 ends Dec 21), free 5★ Cynthia II & 4★ Cordelia, daily/weekly routine, combat & deduction guides.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Pre-launch orientation; July beta mechanics labeled separately'
-updatedAt: '2026-12-06'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+gameVersion: 'Version 1.0 global launch live (18 December 2026)'
+updatedAt: '2026-12-18'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
-New to **Silver Palace**? Start with the question you need answered now, then follow the relevant reference. The order below is our editorial suggestion. It is based on official announcements and labeled beta previews, rather than a tested opening-hour walkthrough.
+New to **Silver Palace**? **Version 1.0 (*Burned to Cinders*) is live globally** across PC, PlayStation 5, iOS and Android. Start with the live launch checklists below—from claiming **186 free pull equivalents** and **7 active codes** (`SILVERPALACE1214` ends **Dec 21**) to building free **5★ Cynthia II** and setting up your **5-minute daily routine**.
 
-If you want to understand the setting and the game’s overall structure first, read [what Silver Palace is about](../game-overview/): it connects the Detective’s story, city exploration, investigations and combat.
+If you want the setting and core gameplay overview first, read [what Silver Palace is about](../game-overview/): it connects the Detective’s story, open-world Silvernia exploration, investigations and quick-swap combat.
 
 ## Can I play or join a beta now?
 
-**Status checked 29 November 2026:** the [official homepage](https://silverpalace.elementagames.com/en-us/home) presents pre-registration, and the [web event](../mystery-unveiled/) is within its published draw period. Registering or drawing web rewards does not itself grant access to the game.
-
-The latest official announcements schedule **pre-downloads for 11 December** and launch for **14 December 2026 (UTC+8)** without an opening hour. These date announcements were checked on 6 December. This guide has not verified a currently open beta enrollment. July test articles describe that earlier test; use a current official recruitment notice, eligibility rules and dates to establish any new test access. See [launch status](../launch-preparation/) and [official store options](../platforms-downloads/) before downloading.
+**Yes — global servers are live now (launched 14 December 2026 at 11:00 UTC+8 / 12:00 JST).** Earlier beta tests (`Dichotomy` / `Retrace`) are closed and must be uninstalled completely before installing the release client. Download directly from [platforms & download links](../platforms-downloads/) or review [crash & error fixes](../crash-error-fixes/) if you encounter shader or GPU startup issues.
 
 ## Quick start: five things to check first
 
-Work through the rows that apply to you. These are preparation tasks you can do before launch; combat timing and upgrade costs need the current game.
+Work through the live Version 1.0 priorities below before spending pulls or stamina:
 
-| Your next task | A useful result to have |
+| Your next task | Where to go right now |
 | --- | --- |
-| Find your official platform page | A [store or download link](../platforms-downloads/) for your device and region, with its current compatibility and account information checked. |
-| Prepare an event claim | A [reward selection](../mystery-unveiled/) based on your drawn entries, using at most six slots. Complete claiming on the official site when available. |
-| Identify a character | The [official name and profile](../../characters/#main-character), including the Detective's two introductions. Use the comparison tool to separate equipment descriptions from unconfirmed team performance. |
-| Prepare your investigation notes | An [exploration notebook](../../exploration/) with separate observations, possible explanations and results. Add real clues when you encounter them. |
-| Prepare a material plan | A [worksheet](../../tools/material-planner/) ready for confirmed required and owned quantities. Keep unknown costs out of the totals and export a backup after adding records. |
+| Pick your server & avoid locks | Check our [day-one irreversible checklist](../day-one-checklist/) (4 isolated servers, 72h name cooldown, gender lock) and [protagonist & CV guide](../protagonist-choice/). |
+| Claim all 186 pulls & 7 codes | Redeem [`SILVERPALACE1214` (ends Dec 21) & 6 promo codes](../redeem-codes/), claim [11M Welcome Gift + 186 pulls](../launch-rewards/), and finish [Mystery Unveiled](../mystery-unveiled/) by **Dec 29**. |
+| Plan pulls & free 5★ builds | Read [80/100 gacha pity & Shot rules](../gacha-currencies-banners/), [reroll guide](../reroll-beginner-banner/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/). |
+| Set up your daily/weekly routine | Follow our [Vitality / Free Time, Fame Rank & City Property guide](../daily-weekly-routine-stamina/) before Monday 04:00 weekly resets. |
+| Solve city safes & cases safely | Use spoiler-gated [25+ Silvernia lockbox codes](../puzzles-lockbox-codes/) and [The Resurrection Mystery 3-ending guide](../curious-deductions/). |
 
-If you came looking for a **Silver Palace team**, start with [what the official character profiles tell us about team choices](../../tools/character-compare/#team-planning). It includes Alf, Argos and Lorin examples, with the skill details still needed before recommending a composition.
+If you are comparing launch-week teams and progression priorities, jump to our [v1.0 tier list & Day 1–3 progression roadmap](../launch-tier-list-progression/) or compare official profiles side by side in [character comparison](../../tools/character-compare/#team-planning).
 
 ## Before launch: settle the practical questions
 
-Elementa announced **14 December 2026 (UTC+8)** as the global launch date, on PC, PlayStation 5, iOS and Android. The announcement does not give an opening hour. Check the [launch brief](../launch-preparation/) for the date and event deadlines, then open the [official platform links](../platforms-downloads/) for your region and device.
+**Silver Palace** runs across **four isolated regional servers** (`Americas`, `Asia`, `Europe`, `HK, MO, TW`) with **cross-save and cross-play within the same server** across PC, PS5, iOS and Android. Before creating your character, verify your target server and storage margins (**115 GB+ SSD** on PC, **75 GB+** on PS5, **40 GB+** on iOS, **35 GB+** on Android) on [launch status](../launch-preparation/) and [platform downloads](../platforms-downloads/).
 
-Before downloading or linking accounts, confirm three things on current official pages: device compatibility, the opening time for your region, and the account rules for any platforms you plan to use. Neither a PC listing nor the announcement's platform list establishes cross-save or purchase-transfer rules.
-
-If you joined **Mystery Unveiled**, record what you actually drew in the [event reward worksheet](../../tools/event-rewards/). The official rules allow up to six drawn **entries** to be claimed; identical item names can occupy separate entries. Drawing, planning a selection and claiming are different actions. Claiming must be completed on the official event site after creating the receiving game character. Read the [full event rules summary](../mystery-unveiled/) before making that one-time choice.
+If you participated in **Mystery Unveiled**, draws are closed (**13 Dec**) and **manual one-time claiming is open until 29 December, 10:00 UTC+8** (`11:00 JST`). Record your drawn slots in our [event reward planner](../../tools/event-rewards/) and read the [Mystery Unveiled claim & 6-slot priority guide](../mystery-unveiled/) before locking your recipient character.
 
 ## Before spending: separate codes, banners and equipment
 
-Keep [SILVERPALACE1214](../redeem-codes/) for redemption after launch; it is separate from your six-entry web-event claim. Its 1,600 Reactor Crystals represent ten exchanges at the announced rate, rather than ten tickets of every type.
+Claim all [7 active redeem codes](../redeem-codes/) (`SILVERPALACE1214` expires **21 Dec, 23:59 UTC+8**), your 35M pre-registration mail (**4★ Cordelia** + `Simulation Shot ×20`), and the **11M Downloads Welcome Gift** (**`Judgement Shot ×20 + Deduction Shot ×10`** via mail until **25 Jan 2027**).
 
-Read the [banner and currency guide](../gacha-currencies-banners/) before converting crystals. Character previews and Motive previews are separate, and the beginner guarantee does not establish a selectable 5-star. The [equipment reference](../equipment-system/) separates official Motive reward names from attributed CBT2 community terminology; wait for current item effects and costs before planning upgrades.
+Read the [80/100 gacha pity & currency guide](../gacha-currencies-banners/) before converting Reactor Crystals: save crystals for **Judgement Shots** (Limited Characters) rather than **Simulation Shots**, since launch campaigns already provide **110+ Simulation Shots**. Check our [live Version 1.0 equipment guide](../equipment-system/) to understand Motives, 4-piece Implements, Hilbert’s Hotel Epiphanies and non-stacking Catalysts.
 
 ## Your first fight: look for two different openings
 
@@ -105,9 +101,10 @@ A matching name helps you identify the same mechanism; it does not show that a J
 
 ## Pick your next reference
 
-- **A deadline or account question:** [launch preparation](../launch-preparation/), [platforms](../platforms-downloads/) and [event rules](../mystery-unveiled/).
-- **An action or menu term:** [combat basics](../combat-basics/) and the [bilingual reference](../../tools/glossary/).
-- **A case you want to solve yourself:** [deduction mechanics](../curious-deductions/) and [hint levels](../reading-case-hints/).
-- **Something to return to or save for:** your [field notes](../../exploration/) and [material worksheet](../../tools/material-planner/).
+- **Codes, deadlines & pulls:** [all 7 redeem codes](../redeem-codes/), [186 launch pulls](../launch-rewards/), [Mystery Unveiled (Dec 29)](../mystery-unveiled/), and [v1.0 events & packs](../version-1-events-packs/).
+- **Daily loop & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [tier list & progression](../launch-tier-list-progression/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
+- **Combat & terminology:** [combat basics](../combat-basics/), [equipment guide](../equipment-system/), and [English–Japanese glossary](../../tools/glossary/).
+- **Puzzles, cases & support:** [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
+- **Your local tools:** [field notes](../../exploration/) and [material worksheet](../../tools/material-planner/).
 
-Full case answers, reproducible exploration routes, complete upgrade presets and numerical team recommendations need additional gameplay evidence. This orientation will link to those guides as they are verified.
+See our [latest post-launch news & hotfix tracker](../development-updates/) for recent patches and Version 1.0 milestones.

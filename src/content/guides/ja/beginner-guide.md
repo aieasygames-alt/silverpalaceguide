@@ -2,55 +2,51 @@
 translationId: beginner-guide
 locale: ja
 slug: beginner-guide
-title: '白銀の城 初心者ガイド：最初に確認したいこと'
-summary: 'リリース準備、戦闘の合図、推理メモ、素材計画。公式発表とテスト時の紹介を区別しながら、知りたい情報へ進める入門ガイド。'
+title: '白銀の城 初心者ガイド：最初に確認したいこと（Ver.1.0正式版対応）'
+summary: '『白銀の城』Ver.1.0開服後の入門ガイド。配布186連・コード全7種（SILVERPALACE1214は12/22 00:59 JST締切）、無料★5シンシア2世育成、日課・週課・金庫謎解きへの案内を整理。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'リリース前の入門案内。7月テスト時の仕組みは個別に明記'
-updatedAt: '2026-12-06'
-revision: 5
-sourceRevision: 6
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja]
+gameVersion: 'Ver.1.0 正式サービス開始後ガイド（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
-**白銀の城**をこれから始める方へ。今知りたいことから、必要な資料を選んで読めるようにまとめました。以下の順番は当サイトの提案です。公式発表と対象時期を明記したテスト紹介に基づく案内であり、序盤を実際にプレイして検証した攻略手順ではありません。
+**『白銀の城』Ver.1.0「燃え尽きた世界」は、PC・PlayStation 5・iOS・Android で全世界同時配信中です。** 本ガイドでは、まず確認すべきサーバー・取り返しのつかない要素から、**186連相当の配布**と**引換コード全7種**の回収、無料★5**シンシア2世**の育成、**最速5分の日課ルート**まで必要な攻略ページへ案内します。
 
 世界観やゲーム全体の構成を先に知りたい方は、[白銀の城のゲーム紹介](../game-overview/)へどうぞ。探偵の物語と、都市探索・捜査・戦闘のつながりを整理しています。
 
 ## 今プレイできる？ テストには参加できる？
 
-**2026年11月29日時点の確認：** [公式ホームページ](https://silverpalace.elementagames.com/en-us/home)は事前登録を案内し、[事前イベント](../mystery-unveiled/)は発表された抽選期間内です。登録やWeb報酬の抽選だけで、ゲームへの参加権が得られるわけではありません。
-
-12月6日に確認した最新の公式発表では、**事前ダウンロードは12月11日**、リリースは**12月14日（UTC+8）**です。具体的な開始時刻の記載はありません。当ガイドでは現在募集中のテスト参加枠を確認できていません。7月のテスト記事は当時の紹介です。新たなテストへの参加可否は、最新の公式募集告知・条件・日程で確認してください。ダウンロード前に[リリース状況](../launch-preparation/)と[公式ストア案内](../platforms-downloads/)をご覧ください。
+**はい、2026年12月14日12:00（JST）より正式サービスが開始されており、どなたでもすぐ遊べます。** 過去のテスト版（「二分法テスト」「二分法：リトレース」）は終了しており、導入前に完全アンインストールが必要です。ダウンロード先は[対応機種・ダウンロード案内](../platforms-downloads/)、起動落ちが出る場合は[クラッシュ・エラー対処法](../crash-error-fixes/)をご覧ください。
 
 ## 最初に確認したい5つのこと
 
-ご自身に当てはまる項目から進めてください。ここにあるのは、リリース前からできる準備です。戦闘のタイミングや育成費用は、その時点のゲームで確認する必要があります。
+序盤の失敗や取りこぼしを防ぐため、次の5つを上から順にチェックしてください。
 
-| 次にすること | 確認・用意しておきたいもの |
+| 次にすること | すぐ確認できるガイド |
 | --- | --- |
-| 公式の配信ページを探す | 端末と地域に合う[ストア・ダウンロード先](../platforms-downloads/)。現在の動作条件とアカウントの案内を確認します。 |
-| 事前イベントの受け取りを準備する | 獲得済みの枠から6点以内で選んだ[報酬候補](../mystery-unveiled/)。受け取り可能になったら、公式サイトで操作を完了します。 |
-| 気になるキャラクターを調べる | 探偵の2つの紹介を含む[公式名と人物資料](../../characters/#main-character)。比較ツールでは、装備の説明と未確認の編成性能を分けて読めます。 |
-| 捜査メモを用意する | 見た事実・考えられる説明・結果を分けて残す[探索ノート](../../exploration/)。実際に見つけた手がかりを追記します。 |
-| 素材計画を用意する | 確認済みの必要数と所持数を入力する[計画表](../../tools/material-planner/)。未確認の費用を合計に含めず、記録後はバックアップを書き出します。 |
+| サーバーと不可逆要素を確認 | [取り返しのつかない要素＆開服チェックリスト](../day-one-checklist/)（4つの独立サーバー、性別固定、名前変更72時間）と[主人公・CV解説](../protagonist-choice/) |
+| 186連相当＆コード7種を回収 | [引換コード全7種（SILVERPALACE1214は12/22 00:59 JSTまで）](../redeem-codes/)、[186連＆1,100万DL特典まとめ](../launch-rewards/)、[難事件発生（12/29まで）](../mystery-unveiled/) |
+| ガチャ天井と無料★5編成を決める | [ガチャ天井80/100連と3種の弾](../gacha-currencies-banners/)、[リセマラ解説](../reroll-beginner-banner/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/) |
+| 日課・スタミナ・名声ランクを回す | [毎日・毎週やるべきこと（スタミナ・不動産・危機レベル）](../daily-weekly-routine-stamina/)（月曜04:00リセット対策） |
+| 街中の金庫と事件を解く | ネタバレ配慮の[全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)と[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/) |
 
-**白銀の城の編成**を探している方は、[公式の人物紹介から編成についてわかること](../../tools/character-compare/#team-planning)へ。フウ、アーガス、ローレンの具体例と、編成を勧める前に必要なスキル情報を整理しています。
+**白銀の城の序盤評価や編成**を知りたい方は、[最強キャラ比較（Tier表）＆序盤1〜3日目の進め方](../launch-tier-list-progression/)や[キャラクター資料比較](../../tools/character-compare/#team-planning)もあわせてご活用ください。
 
 ## リリース前：端末と開始情報を確認する
 
-Elementaは、グローバルリリースを**2026年12月14日（UTC+8）**、対応プラットフォームをPC、PlayStation 5、iOS、Androidと発表しています。この発表には開始時刻がありません。[リリース準備ガイド](../launch-preparation/)で日付とイベント期限を、[公式ストアへの案内](../platforms-downloads/)で地域・端末ごとの情報を確認しましょう。
+『白銀の城』は **`Americas`、`Asia`、`Europe`、`HK,MO,TW` の4つの独立サーバー**に分かれており、**同じサーバー内であれば PC・PS5・iOS・Android でクロスセーブに対応**しています。空き容量目安（PC **115GB以上 SSD推奨**、PS5 **75GB以上**、iOS **40GB以上**、Android **35GB以上**）と配信リンクは[正式リリース状況](../launch-preparation/)と[対応機種・ダウンロード案内](../platforms-downloads/)でご確認ください。
 
-ダウンロードやアカウント連携の前には、利用端末への対応、地域の開始時刻、使う予定のプラットフォーム間のアカウント規則を、最新の公式情報で確認してください。PC向けの掲載や対応機種の一覧だけでは、クロスセーブや購入内容の引き継ぎまで判断できません。
-
-事前イベント<strong>「難事件発生」</strong>に参加した方は、実際に獲得したものを[報酬計画表](../../tools/event-rewards/)に記録できます。公式ルールでは、獲得済みの**抽選枠**から最大6点を受け取れます。同じ名称のアイテムでも、枠は別々に数えます。抽選、受け取り候補の計画、実際の受け取りは、それぞれ別の操作です。受取先のゲームキャラクターを作成した後、公式イベントサイトで受け取り操作が必要です。一度だけの選択を確定する前に、[イベントルールのまとめ](../mystery-unveiled/)を確認してください。
+事前イベント<strong>「難事件発生」</strong>の抽選は12月14日00:59 JSTで終了しましたが、**最大6点の1回限定手動受け取りは12月29日11:00 JSTまで開放中**です。[報酬計画表](../../tools/event-rewards/)で候補を確認し、[難事件発生の受取＆おすすめ6枠ガイド](../mystery-unveiled/)を参考に本サーバーのキャラへ受け取ってください。
 
 ## 通貨を使う前に：コード・ガチャ・装備を分ける
 
-[SILVERPALACE1214](../redeem-codes/)はサービス開始後に使うコードで、事前イベントの最大6点の受け取りとは別です。結晶1,600個は発表された比率で合計10回分の交換に相当し、各種類の弾を10個ずつ受け取るものではありません。
+[引換コード全7種](../redeem-codes/)（`SILVERPALACE1214` は **12月22日00:59 JSTまで**）に加え、事前登録3,500万人メール（★4 `コーディリア`＋推理弾×20）や **1,100万DL記念メール**（**精査弾×20＋解明弾×10**・2027/1/25まで対象）はすべて別枠で届きます。
 
-交換前に[ガチャと通貨のガイド](../gacha-currencies-banners/)へ。人物とモーティヴの予告は別で、初心者向けの★5保証も好きな人物を選べるという意味ではありません。[装備の資料](../equipment-system/)では、公式の報酬名とコミュニティのCBT2用語を区別しています。育成は現在の効果と費用を読んでから計画しましょう。
+配布だけで**推理弾×110個以上**が手に入るため、リアクター結晶は原則として限定キャラ用の**精査弾**に温存するのが効率的です（[ガチャ天井・弾の使い分け](../gacha-currencies-banners/)）。装備の仕組み（モーティヴ・4セットImplements・Epiphany・重複不可の触媒）は[装備システム解説](../equipment-system/)をご覧ください。
 
 ## 最初の戦闘：2種類の好機を見分ける
 
@@ -105,9 +101,10 @@ Elementaは、グローバルリリースを**2026年12月14日（UTC+8）**、�
 
 ## 次に読む資料を選ぶ
 
-- **期限やアカウントが気になる：** [リリース準備](../launch-preparation/)、[プラットフォーム案内](../platforms-downloads/)、[イベントルール](../mystery-unveiled/)。
-- **操作やメニューの用語を知りたい：** [戦闘の基本](../combat-basics/)と[英日用語](../../tools/glossary/)。
-- **事件は自分で解きたい：** [推理の仕組み](../curious-deductions/)と[ヒントの段階](../reading-case-hints/)。
-- **後で戻る場所や育成費用を残したい：** [探索ノート](../../exploration/)と[素材計画表](../../tools/material-planner/)。
+- **コード・期限・配布まとめ：** [引換コード全7種](../redeem-codes/)、[186連配布まとめ](../launch-rewards/)、[難事件発生（12/29締切）](../mystery-unveiled/)、[Ver.1.0イベント＆パック](../version-1-events-packs/)
+- **日課・キャラ育成・編成：** [日課・週課＆スタミナ・不動産ガイド](../daily-weekly-routine-stamina/)、[最強キャラ＆序盤攻略](../launch-tier-list-progression/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/)
+- **戦闘と用語：** [戦闘の基本](../combat-basics/)、[装備システム解説](../equipment-system/)、[英日用語リファレンス](../../tools/glossary/)
+- **謎解き・事件・トラブル対策：** [全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)、[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/)、[クラッシュ・エラー対処法](../crash-error-fixes/)、[公式サポート窓口](../official-support-streaming-rules/)
+- **個人用ツール：** [探索ノート](../../exploration/) と [素材計画表](../../tools/material-planner/)
 
-事件の完全な解答、再現可能な探索ルート、区間全体の育成プリセット、数値に基づく編成推奨には、追加のプレイ記録が必要です。検証できたガイドから、この入門案内にも追加していきます。
+直近のホットフィックスやアップデート情報は[最新情報まとめ](../development-updates/)をご覧ください。

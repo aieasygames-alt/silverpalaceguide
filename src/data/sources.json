@@ -783,5 +783,60 @@
     ],
     "limitations": "Secondary promo-code tracking; JPOOH and other community promo codes may expire or carry regional caps without advance notice.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "community-daily-stamina-20261218",
+    "title": "Silver Palace — Dual stamina pools (Vitality & Free Time), daily/weekly resets, Crisis Level & City Property",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Game8 / Kamigame / AppMedia launch routine guides",
+    "checkedAt": "2026-12-18",
+    "kind": "community-guide",
+    "facts": [
+      "Documents dual stamina systems: Vitality (cap 240, 1 per 6 minutes, 24h full cycle) for farming domains (Daily Routine, Potential Exploration, Implement Overhaul, Method Mastery) and Case Review weekly bosses (60 Vitality; wait until late-week higher Crisis Level before claiming); plus Free Time (cap 300) for Scarlet Gambit, Horse Racing and Publishing.",
+      "Documents daily reset (~04:00–05:00 server/Asia JST), City Roaming / Agenda (街角の残響) 100 pts awarding Reactor Crystals and 1,500 Fame EXP, Hilbert's Hotel (ヒルベルトホテル) weekly roguelike resetting Monday 04:00 server time, City Property (不動産) 12-hour assistant payout cycle (first home in Felix, Diagonal Court for 200,000 Antique Coins) and Trust Lv.5 requirement for Butlers (執事)."
+    ],
+    "limitations": "Secondary launch community verification; verify exact server reset minute and Crisis Level drop thresholds inside the live client.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-lockboxes-20261218",
+    "title": "Silver Palace — Silvernia district Challenger's Lockbox passcodes & puzzle notes",
+    "url": "https://appmedia.jp/",
+    "publisher": "AppMedia / Game8 / Kamigame / Showgamer Silvernia lockbox guides",
+    "checkedAt": "2026-12-18",
+    "kind": "community-guide",
+    "facts": [
+      "Compiles 25+ district Challenger's Lockbox passcodes across Silvernia (~31 total lockboxes reported, leading zeros required, with some chests preceded by lockpicking or circuit-node puzzles) across South/North Church Quarter, Central Toroid / Ring Tower, Bridgehead, Meadow, Finance Quarter, UMI Branch, Sentinel, Boutique, Felix, Riverside and First Crown."
+    ],
+    "limitations": "Secondary launch walkthrough compilation; confirm local puzzle prompts and lockpick steps in the live client if a chest requires prerequisite switches.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-cynthia-build-20261218",
+    "title": "Silver Palace — Free 5★ Cynthia II build, Daydream Mystery Motive, Implements & team synergies",
+    "url": "https://game8.jp/",
+    "publisher": "Game8 / Kamigame / Mobalytics / Silver Palace Meta build guides",
+    "checkedAt": "2026-12-18",
+    "kind": "community-guide",
+    "facts": [
+      "Documents free 5-star Cynthia II | Luna's Scion (Alba / 純化, Witness / Combat Support) build consensus: free signature Motive The Daydream Mystery (alternatives: The Duplicity Mystery, The Sleeping Beauty Mystery), 4-piece Born With a Silver Spoon Implements, The Metamorphosis Epiphany and Ultimate Charge Efficiency priority.",
+      "Documents Tactical Assault (奇襲) swap loop generating max Fluffy (ふわふわ) stacks, Sweetness (糖分) consumption for team-wide DMG boost and enemy DMG-taken debuff (Sweetness Overload), and element-agnostic synergy with Cinderella Ignis hypercarry or Tinsley/Gucia Alba squads."
+    ],
+    "limitations": "Early launch community meta consensus; verify exact live tooltip scaling and avoid stacking duplicate Catalyst effects in the same team.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-resurrection-mystery-20261218",
+    "title": "Silver Palace — The Resurrection Mystery (死者蘇生の謎) 3 endings, Evidence Board & rewards",
+    "url": "https://game8.jp/",
+    "publisher": "Game8 / Kamigame / AppMedia / Showgamer / GMTreks case guides",
+    "checkedAt": "2026-12-18",
+    "kind": "community-guide",
+    "facts": [
+      "Documents the limited Version 1.0 Curious Deduction event The Resurrection Mystery (死者蘇生の謎, 2026/12/14–2027/01/24, unlocked after Main Story Chapter 1 Act 2), confirming story dialogue choices do not lock endings and True Ending clears award the 4-star Guardian Motive The Resurrection Mystery, Reactor Crystals and Fame EXP.",
+      "Documents all 3 Evidence Board conclusions and free replay via Restart Deduction (再推理): True Ending The Shadow Lurking Behind the Scenes (本当の黒幕), Alternative Ending A Daring Ploy (一か八かに賭けた犯人), and Bad Ending The Paranoid Heart of Evil (恐怖に取りつかれた犯人)."
+    ],
+    "limitations": "Secondary launch case walkthrough; spoiler-gated behind collapsible details layers so readers control what they reveal.",
+    "assets": "Factual reference only."
   }
 ]

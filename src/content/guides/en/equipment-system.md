@@ -2,59 +2,51 @@
 translationId: equipment-system
 locale: en
 slug: equipment-system
-title: 'Silver Palace equipment terms: Motives and beta systems'
-summary: 'Identify Motives in official rewards, then compare Implements, Epiphanies and Catalysts as clearly attributed CBT2 community terminology.'
+title: 'Silver Palace equipment guide: Motives, Implements, Epiphanies & Catalysts'
+summary: 'Live Version 1.0 equipment guide for Silver Palace: Motives (free Daydream Mystery & Resurrection Mystery), 4-pc Implements, Hilbert’s Hotel Epiphanies, non-stacking Catalysts & farming domains.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'CBT2 community reference and official previews; not launch gameplay'
-updatedAt: '2026-12-06'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2]
+gameVersion: 'Version 1.0 live equipment systems (18 December 2026)'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2, community-meta-20261215, community-cynthia-build-20261218, community-daily-stamina-20261218]
 order: 3.2
 ---
-**A Motive is an equipment reward category in official Silver Palace announcements.** The pre-launch event names **The Curiosity Mystery** as a **4-star Motive**, and the December launch preview shows further Motive rewards. When reading beta build guides, you will also encounter **Implements, Epiphanies and Catalysts**.
-
-This reference has two evidence levels: official reward names, and an explicitly attributed community description of CBT2 systems. It is an orientation guide for reading equipment information before launch, rather than a verified final build or upgrade route.
+**Silver Palace’s live Version 1.0 equipment setup splits into four layers: Motives (weapons), 4-piece Implement sets, Epiphanies, and Catalysts.** Players receive strong free 5★ and 4★ **Motives** right in Week 1—including **The Daydream Mystery** (*Fortnight of Deduction*) and **The Resurrection Mystery** (Curious Deduction True Ending)—before farming high-tier Implements once **Crisis Level** rises.
 
 ## What is confirmed about Motives?
 
-The [official Mystery Unveiled rules](https://silverpalace.elementagames.com/special/overture/) identify The Curiosity Mystery as a 4-star Motive. The [5 December launch overview](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) separately pictures Motive rewards and Limited-Time Monologue previews. **A Motive is not the character drawn on its illustration.**
+A **Motive** (`モーティヴ`) is Silver Palace’s weapon-equivalent slot. Limited 5★ Motives run on **Limited-Time Monologue** banners (using **Deduction Shots** with an 80-pull guarantee), while accessible 5★ and 4★ options are available free via launch campaigns, **Info Exchange** (`Antique Coins` from [City Property](../daily-weekly-routine-stamina/)), and event cases:
 
-In Japanese the category is **モーティヴ**. The Curiosity Mystery corresponds to **探求者の謎**. Those are official localized names. The [event guide](../mystery-unveiled/) explains how its single Motive entry fits into the six-entry claim limit; the [banner guide](../gacha-currencies-banners/) keeps character and Motive previews separate.
+- **The Burning Stone Mystery (5★):** Cinderella’s signature Motive ([Cinderella build guide](../cinderella-build-guide/)).
+- **The Daydream Mystery (5★, free):** Cynthia II’s signature Motive from *Fortnight of Deduction* ([Cynthia II build guide](../cynthia-ii-build-guide/)).
+- **The Resurrection Mystery (4★, free):** Guardian Motive earned from [The Resurrection Mystery True Ending](../curious-deductions/#an-announced-case-the-resurrection-mystery).
+- **The Curiosity Mystery (4★):** Pre-launch [Mystery Unveiled](../mystery-unveiled/) reward slot (`探求者の謎`).
 
 ## How do community CBT2 guides describe the four systems?
 
-The [community equipment overview](https://silverpalacegame.wiki/guides/equipment-system-overview/) describes the following categories. These are **that source’s CBT2 descriptions**, not independently verified launch mechanics:
+Comparing the CBT2 terminology against live **Version 1.0** gameplay confirms how the four layers work together:
 
-- **Motive:** the weapon-equivalent layer, combining attributes with an effect whose compatibility matters.
-- **Implements:** equipment arranged around a matching set and its effect.
-- **Epiphany:** a book-like equipment category with attributes and an additional effect.
-- **Catalyst:** a Reactor-related setup connected to Tactical Assault effects and a shared capacity constraint.
-
-Use this distinction to recognize the subject of a guide. It does not establish that a final client has exactly the same slots, thresholds or resource costs. We omit the community page’s numerical examples and farming claims until they have stronger evidence.
+- **Motive (`モーティヴ`):** Weapon-equivalent item defining base stats and a signature passive effect.
+- **Implements (4-piece gear sets):** Farmed from **Implement Overhaul** domains using **Vitality**; key live v1.0 sets include **Embers and Flame** (Cinderella Ignis DPS), **Born With a Silver Spoon** (Cynthia II team ATK & Ultimate Charge), and **The Pre-Argent Light** (Red Rose CRIT DMG >150% team buff).
+- **Epiphany:** Earned from weekly **Hilbert’s Hotel** runs and progression drops; rolls bonus skill/stat boosts such as `Skill Level +1`, **Cinderella**, **The Metamorphosis**, or **The Red Shoes**.
+- **Catalyst (`触媒`):** Reactor-linked combat modules tied to **Tactical Assault** effects and capacity rules—**duplicate Catalyst effects do not stack across teammates**, so diversify Catalysts across your 4-character squad.
 
 ## Is a Catalyst another name for a Motive?
 
-**Do not treat them as interchangeable.** The official [August development feedback](https://silverpalace.elementagames.com/en-us/newsDetail?id=107) refers to Catalysts when discussing clearer combat information, while the reward announcements name Motives separately. The corresponding Japanese term **触媒** is established in that feedback. The source does not give a full equipment-slot specification.
-
-For Implements and Epiphanies, this guide retains the English community labels. It does not invent official Japanese equivalents from a literal translation. Use the [English–Japanese reference](../../tools/glossary/) for terms with checked official localized names.
+**No—they are separate slots.** Official announcements distinguish **Motives (`モーティヴ`)** from **Catalysts (`触媒`)**: a Motive is your character’s main weapon card, whereas Catalysts sit in the Reactor/Tactical Assault layer with party-wide non-stacking rules. Use the [English–Japanese reference](../../tools/glossary/) for verified cross-language terms.
 
 ## What should I read before upgrading an item?
 
-After the launch client is available, check the actual item panel in this order:
+Check live client tooltips before spending scarce **Bookmarks** or **Vitality**:
 
-1. **Category and compatibility:** confirm which character or equipment category can use the item.
-2. **Effect conditions:** read the trigger, target and duration instead of judging only by rarity or artwork.
-3. **Upgrade preview:** compare the exact gain and material cost before confirming.
-4. **Duplicate handling:** check whether a copy is useful for another character or a separate enhancement before consuming it.
-5. **Inventory lock:** if the client provides a lock, use it for items you want to keep.
-
-This is an editorial review checklist. It is not a claim that every named menu or safety feature is present in the final client.
+1. **Wait for higher Crisis Level before heavy Implement farming:** Save **Stabilisers** and heavy **Implement Overhaul** runs until higher Fame Rank / Crisis Level unlocks purple-tier drops ([daily/weekly stamina guide](../daily-weekly-routine-stamina/)).
+2. **Verify set thresholds:** Certain sets—like Red Rose’s **The Pre-Argent Light**—require specific stat breakpoints (such as >150% CRIT DMG) to trigger team buffs.
+3. **Avoid duplicate Catalysts:** Check what your other three squad members have equipped before leveling a second copy of the same Catalyst.
+4. **Confirm Motive passives:** Read compatibility and trigger conditions; never pull a **Monologue** banner assuming it drops the pictured character ([banner guide](../gacha-currencies-banners/)).
 
 ## Can I plan equipment materials now?
 
-You can record confirmed requirements in the [material worksheet](../../tools/material-planner/). It accepts quantities you supply. A reward quantity such as ten bookmarks does not tell us the full cost of an upgrade, and a level or stat from CBT2 does not establish the launch requirement.
-
-For now, identify the item category, keep the official event and banner sources handy, and defer irreversible spending until you can read the current effect and cost. The next expansion of this reference needs launch screenshots and reproducible upgrade records, especially for Implements, Epiphanies and Catalyst capacity.
+Record exact live upgrade costs from your character/Motive preview screen in the [material worksheet](../../tools/material-planner/) (`shortage = max(required − owned, 0)`). Pair it with our [Cinderella build guide](../cinderella-build-guide/), [Cynthia II build guide](../cynthia-ii-build-guide/), and [v1.0 tier list & progression roadmap](../launch-tier-list-progression/).

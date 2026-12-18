@@ -2,19 +2,19 @@
 translationId: puzzles-lockbox-codes
 locale: en
 slug: puzzles-lockbox-codes
-title: 'Silver Palace puzzle & lockbox codes: Corner-Set Note (0322) staged hints'
-summary: 'Spoiler-conscious Silver Palace puzzle solutions: step-by-step Corner-Set Note & Pattern-Sketched Note lockbox guide (code 0322 at The Corner Clinic garden) and Curious Deductions tips.'
+title: 'Silver Palace lockbox codes (25+ safes): Corner-Set Note (0322) & all districts'
+summary: 'Spoiler-safe Silver Palace Challenger’s Lockbox passcode index across Silvernia districts (~31 chests), including Corner-Set Note (0322), Kitchen, UMI Branch, Central Toroid & Bridgehead.'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 live puzzles & Curious Deductions (16 December 2026)'
-updatedAt: '2026-12-16'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216]
+gameVersion: 'Version 1.0 Silvernia lockboxes & Curious Deductions (18 Dec 2026)'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
-**Stuck on a city lockbox or note puzzle in Silver Palace?** This spoiler-conscious reference walks through verified launch lockbox codes step by step—starting with the **Corner-Set Note** and **Pattern-Sketched Note** puzzle in **The Corner Clinic** garden—using expandable layers so you only reveal the part you need.
+**Stuck on a city lockbox or note puzzle in Silver Palace?** This spoiler-conscious reference covers the step-by-step **Corner-Set Note (`0322`)** logic first, followed by **25+ verified Silvernia district Challenger’s Lockbox codes** inside collapsible sections so you only reveal the district you need. Remember to enter leading zeros (`0`), and note that roughly **31 lockboxes** exist across the city—some gated by nearby **lockpicking**, **circuit-node**, or rooftop grappling puzzles.
 
 ## Corner Clinic garden lockbox (Corner-Set Note & Pattern-Sketched Note)
 
@@ -44,9 +44,68 @@ Reading each stacked pair vertically then horizontally:
 
 </details>
 
+## All Silvernia district Challenger’s Lockbox codes (spoiler-safe)
+
+Each district block stays closed until you expand it. Check nearby notes, wall tallies, clocks, or desk undersides if you want to verify the local clue first; chests also award **Reactor Crystals**, **Ounces**, and **Fame EXP** toward your [Crisis Level & Fame Rank](../daily-weekly-routine-stamina/).
+
+<details>
+<summary>South Church Quarter & North Church Quarter (7 lockboxes)</summary>
+
+- **South Church Quarter — Corner Clinic Garden:** `0322` *(Pattern-Sketched + Corner-Set Note above)*
+- **South Church Quarter — Safe #2:** `0319`
+- **South Church Quarter — Safe #3:** `0617`
+- **North Church Quarter — Cemetery Safe:** `1748`
+- **North Church Quarter — Warehouse Safe:** `2513`
+- **North Church Quarter — Kitchen Safe:** `4726` *(item-count clue: 4 onions, 7 potatoes, 2 carrots, 6 cabbages)*
+- **North Church Quarter — Storage Safe:** `3748`
+
+</details>
+
+<details>
+<summary>Central Toroid / Ring Tower & Bridgehead (8 lockboxes)</summary>
+
+- **Central Toroid — Sparrow Post:** `1004`
+- **Central Toroid — Furniture Layout:** `1476`
+- **Central Toroid — Guessing Game:** `5280`
+- **Central Toroid — Stopped Clock:** `1030`
+- **Bridgehead — Safe #1 (Carriage Wave):** `2468`
+- **Bridgehead — Safe #2:** `9527`
+- **Bridgehead — Safe #3:** `1025`
+- **Bridgehead — Safe #4:** `1235`
+
+</details>
+
+<details>
+<summary>Finance Quarter, UMI Branch & Meadow (8 lockboxes)</summary>
+
+- **Finance Quarter — Safe #1:** `0315`
+- **Finance Quarter — Sewer-Entry Safe:** `5418`
+- **Finance Quarter — Special Response Desk Safe:** `8471` *(look underneath the desk from the leather chair side in the back office)*
+- **UMI Branch Quarter — Trade Ledger Safe:** `5263` *(5th day, 2 patrons, 6 ounces, 3 reactors)*
+- **Mineral Branch Block — Safe:** `1120`
+- **Meadow — Math Equation Safe:** `2026`
+- **Meadow — Safe #2:** `0009`
+- **Meadow — Safe #3:** `4869`
+
+</details>
+
+<details>
+<summary>Sentinel, Boutique, First Crown, Felix & Riverside (8 lockboxes)</summary>
+
+- **Sentinel — Safe #1:** `8432`
+- **Sentinel — Safe #2:** `2193`
+- **Boutique — Safe #1:** `0004`
+- **Boutique — Safe #2:** `3652`
+- **First Crown — Safe #1:** `2468`
+- **First Crown — Safe #2:** `0009`
+- **Felix — Safe:** `3842`
+- **Riverside — Safe:** `0421`
+
+</details>
+
 ## Curious Deductions: Evidence Board & Restart Deduction tips
 
-While story walkthroughs remain spoiler-gated until our direct capture checks finish, Elementa’s official [Curious Deductions](../curious-deductions/) preview establishes how to handle branching mystery quests without permanent lockouts:
+Playing the limited Version 1.0 investigation **The Resurrection Mystery** (`12/14–01/24`)? Open our spoiler-gated [Curious Deductions & The Resurrection Mystery 3-ending guide](../curious-deductions/#an-announced-case-the-resurrection-mystery) for Evidence Board pairings and **Restart Deduction (`再推理`)** steps without story spoilers:
 
 - **Multiple endings exist per case:** Reaching one ending on the **Evidence Board** does not prevent pursuing another branch.
 - **Use Restart Deduction freely:** Triggering **Restart Deduction** (`再推理`) resets the board step so you can test alternative conclusions safely.
