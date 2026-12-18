@@ -7,11 +7,11 @@ summary: '白銀の城の開服後最強キャラ評価（シンデレラ、ク�
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後環境（2026年12月15日）'
-updatedAt: '2026-12-15'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, community-meta-20261215, community-gacha-pity-20261215]
+gameVersion: 'Ver.1.0 開服後環境（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, community-meta-20261215, community-gacha-pity-20261215, community-codes-jpooh-20261218]
 order: 0.9
 ---
 **『白銀の城』の序盤攻略では、高火力のアタッカーに加えて「ブレイク（スタン値削り）」と「回復・シールド」のバランスが重要になり、無課金でも中核となる★5＆★4キャラが配布で手に入ります。** 公式サイトには詳細スキル倍率や評価表がないため、本記事では**開服初日〜2日目の主要攻略メディアの評価傾向**（`AppMedia`・`Kamigame`・`Game8`・`Prydwen`）と、**公式確認済みの育成・進行要素**を区別して整理します。
@@ -37,7 +37,7 @@ order: 0.9
 ## 開服1〜3日目の効率的な進め方
 
 1. **まずはメインストーリーを優先進行：** 開始後約20〜30分で解放される**メール機能**・**ガチャ**に加え、【**街の行事**】（**開幕ログイン**7日間で`精査弾×10`）や戦闘システム（パリィ・奇襲・共振）を最優先で解放します。
-2. **配布156連相当＆コード6種を取り逃さない：** [引換コード6種（`SILVERPALACE1214` ほか）](../redeem-codes/)、メール配布の事前登録特典、[難事件発生の1回限定受取](../mystery-unveiled/)（12/29まで）、[Twitch Drops](../launch-rewards/)を回収しましょう。
+2. **配布186連相当＆コード7種を取り逃さない：** [引換コード7種（`SILVERPALACE1214` は12/22 00:59 JST終了・ほか `JPOOH` 等）](../redeem-codes/)、メール配布の**1,100万DL記念30連**＆事前登録特典、[難事件発生の1回限定受取](../mystery-unveiled/)（12/29まで）、[Twitch Drops](../launch-rewards/)を回収しましょう。
 3. **移動しながら「マインドノード」を解放：** 探索中に見かけた**マインドノード（ファストトラベル地点）**は優先して触れ、街区の移動効率を上げておきます。
 4. **「名声ランク」を計画的に上げる：** 事件の捜査や都市探索を進めて**名声ランク（Fame Rank）**を上げると、探索エリアや各機能が順次解放されます。
 5. **都市資産（City Property）と執事（Butler）の日課：** 解放後は派遣機能で**アンティークコイン（Antique Coins）**を稼ぎ、情報交換所で★5モーティヴや育成素材と交換します。執事設定の日課も親密度・バフ育成に役立ちます。

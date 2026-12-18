@@ -2,40 +2,40 @@
 translationId: development-updates
 locale: ja
 slug: development-updates
-title: '白銀の城の最新情報：12月14日正式サービス開始・開幕ログインほか'
-summary: '『白銀の城』12月14日12:00 JST正式開始！新イベント「開幕ログイン」（精査弾×10）、PV「幕を破るとき」、コードSILVERPALACE1214、Ver.1.0日程を整理。'
+title: '白銀の城の最新情報：1,100万DL記念30連・開服ホットフィックス＆コード期限'
+summary: '『白銀の城』12月18日最新状況：1,100万DL突破記念メール（精査弾×20＋解明弾×10）、12/14〜16の不具合修正パッチ、不正アカウント対処告知、引換コード全7種（SILVERPALACE1214は12/22 00:59 JST終了）を整理。'
 category: field-notes
 status: published
-verification: official-announcement
-gameVersion: '12月14日正式サービス開始・12月11〜12日公式お知らせ・8月テスト報告'
-updatedAt: '2026-12-14'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031]
+verification: editorial
+gameVersion: '12月18日Ver.1.0開服後確認・12/14〜16更新＆8月テスト報告'
+updatedAt: '2026-12-18'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218]
 order: 6
 ---
-**最新の公式確認：2026年12月14日（正式サービス開始）。** 本日 **12月14日12:00 JST（11:00 UTC+8）** に PC・PS5・iOS・Android で全世界同時サービスが開始され、正式リリースPV**「幕を破るとき」**と新たな7日ログインイベント**「開幕ログイン」**（精査弾×10）が公開されました。日本公式Xでは12月14日23:59（JST）までのハッシュタグ施策「フウのお出迎え大作戦！」も開催されています。物語の結末に触れず、開服当日の必須事項を整理します。
+**最新の確認：2026年12月18日（Ver.1.0 正式サービス開始後アップデート）。** 12月14日12:00 JSTの全世界同時リリース後、12月15〜17日に**1,100万DL突破記念の限定30連メール配布**（精査弾×20＋解明弾×10）が実施され、12月14〜16日にかけて**約12件の不具合・クラッシュ修正ホットフィックス**および**不正アカウント処分告知**が公開されました。また、有効な引換コードは**全7種**となり、うち結晶1,600個の **`SILVERPALACE1214` は12月22日00:59 JST（残り3日）で終了**します。
 
 ## 12月5日の番組で発表されたことは？
 
-| 発表・開服アップデート | 12月14日時点の状況・ポイント |
+| 発表・開服後アップデート | 12月18日時点の状況・ポイント |
 | --- | --- |
-| **正式サービス・配信状況** | **開始済み**（**12月14日 12:00 JST / 11:00 UTC+8** にPC・PS5・iOS・Androidで配信中）。[DL先・容量・対処法](../platforms-downloads/) |
-| **新イベント：開幕ログイン（12/14追加）** | **開催中：** 【**街の行事**】解放後、7日間ログインで**精査弾×10**（[開服特典は合計156連相当](../launch-rewards/)） |
-| **引換コード：`SILVERPALACE1214`** | **利用可能**（〜**12月22日00:59 JST** / 12月21日23:59 UTC+8）。12月14日朝時点で新規コードの追加告知はなし。[コード案内](../redeem-codes/) |
-| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）開幕：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
-| **Ver.1.0イベント・パス・パック** | **宵闇の星**（初回無料・ノクス）、**探偵パス**、**開幕特典**（★5モーティヴ）を開催中。[Ver.1.0ショップ特集](../version-1-events-packs/) |
-| **事前イベント「難事件発生」** | 抽選は**12月14日00:59 JSTで終了**。最大6点の1回限定手動受け取りは**12月29日11:00 JSTまで開放中**。[受取手順](../mystery-unveiled/) |
-| **事前登録3,500万人報酬** | **解放済み：** **★4 コーディリア・不良生徒**、**推理弾×20**、**『万物の研究』発展×10**、**オンス×80,000**をゲーム内メールで配布 |
+| **1,100万DL記念メール（12/15〜17）** | **2027/1/25 06:59 JSTまで対象：** **精査弾×20＋解明弾×10**をゲーム内メール配布（メール解放後に遡及受取可・有効期間30日／配布合計は**186連相当**へ） |
+| **開服後ホットフィックス（12/14〜16）** | **順次適用済み：** 重大事件（第4幕第3節「工場」等）の進行不能、Android（Snapdragon 870/865等）のキャラ切替落ち、マップ・バッグ読み込み改善ほか約12件を修正 |
+| **不正アカウント処分の公開告知（12/16）** | **公式掲載：** 外部不正ツール・バグ悪用アカウントに対するアイテム回収および一時・永久停止措置を公表 |
+| **引換コード（全7種）** | **`SILVERPALACE1214` は12月22日00:59 JST終了（残り3日）**。追加プロモ6種（`JPOOH`、`SP1214`、`SP777`、`SP888`、`SILVERGIFT`、`SILVERPALACESPB`）も確認。[コード一覧](../redeem-codes/) |
+| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）開催中：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
+| **開幕ログイン＆Ver.1.0イベント** | **開幕ログイン**（精査弾×10）、**14日間の再演**（★5シンシア2世）、**宵闇の星**、**探偵パス**、**Twitch Drops**（〜1/4）を開催中。[Ver.1.0ショップ特集](../version-1-events-packs/) |
+| **難事件発生＆3,500万人報酬** | **難事件発生**の1回限定受取は**12月29日11:00 JSTまで**（[受取手順](../mystery-unveiled/)）。**3,500万人メール**（★4コーディリア・推理弾×20）配布中（[186連まとめ](../launch-rewards/)） |
 
-出典：[12月14日 日本公式Xの開始告知](https://x.com/SilverPalace_JA/status/2132302056824140165)、[リリースPV投稿](https://x.com/SilverPalace_JA/status/2132294506414506383)、[英語公式告知](https://x.com/SilverPalace_EN/status/2132302055117332825)、[公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)、[イベントカレンダー（`id=209`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=209)、[12月5日公式まとめ（`id=229`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)。
+出典：[12月14日 日本公式X開始告知](https://x.com/SilverPalace_JA/status/2132302056824140165)、[公式サイトお知らせ（12/15〜16）](https://silverpalace.elementagames.com/en-us/)、[公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)、[イベントカレンダー（`id=209`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=209)、[12月5日公式まとめ（`id=229`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、および攻略メディアの開服後コード追跡（`JPOOH`）。
 
 ## リリースまでに何をすればいい？
 
 1. キャラ作成前に[サーバー選び・取り返しチェックリスト](../day-one-checklist/)で4つの独立サーバー仕様を確認する。
-2. [難事件発生](../mystery-unveiled/)（〜**12月29日11:00 JST**）と引換コード [`SILVERPALACE1214`](../redeem-codes/)（〜**12月22日00:59 JST**）の受け取りを済ませる。
-3. ゲーム内で【**街の行事**】を解放して**「開幕ログイン」**（精査弾×10）を進め、あわせて「14日間の再演」（★5シンシア2世）を受け取る。
-4. リアクター結晶を交換する前に開催中ガチャの消費アイテムを確認し、ガチャ履歴の反映には約1時間かかる点に留意する。
+2. [難事件発生](../mystery-unveiled/)（〜**12月29日11:00 JST**）と[引換コード全7種](../redeem-codes/)——特に **`SILVERPALACE1214`**（〜**12月22日00:59 JST**）の受け取りを急ぐ。
+3. ゲーム内で**メール機能**と【**街の行事**】を解放し、**1,100万DL記念メール（限定30連）**、**3,500万人特典**、**開幕ログイン（精査弾×10）**、**14日間の再演（★5シンシア2世）**を受け取る。
+4. 起動トラブルがある場合はランチャー／アプリを再起動して**12/14〜16のホットフィックス**を適用し、[クラッシュ・エラー対処法](../crash-error-fixes/)を確認する。
 
 ## 8月のテスト改善方針アーカイブ
 

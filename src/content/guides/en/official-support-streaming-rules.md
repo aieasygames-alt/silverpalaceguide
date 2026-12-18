@@ -37,6 +37,6 @@ Elementa’s published [Official Streaming & Derivative Content Guidelines (`id=
 
 ## Common player inquiries answered on this site
 
-- **Redeem code or web-event reward missing?** Check our [all 6 active codes guide](../redeem-codes/) and [Mystery Unveiled troubleshooting](../mystery-unveiled/#prepare-up-to-six-entries-to-claim).
+- **Redeem code or web-event reward missing?** Check our [all 7 active codes guide](../redeem-codes/) and [Mystery Unveiled troubleshooting](../mystery-unveiled/#prepare-up-to-six-entries-to-claim).
 - **Crash or black screen on launch?** Check [PC & mobile crash fixes](../crash-error-fixes/).
 - **Guide site policies?** Read our [Site Terms of Use](../../terms/) or [Editorial & About page](../../about/).

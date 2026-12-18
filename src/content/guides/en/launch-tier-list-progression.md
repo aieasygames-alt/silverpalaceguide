@@ -7,11 +7,11 @@ summary: 'Version 1.0 launch character tier overview (Cinderella, Gratia, Tinsle
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch consensus (15 December 2026)'
-updatedAt: '2026-12-15'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, community-meta-20261215, community-gacha-pity-20261215]
+gameVersion: 'Version 1.0 launch consensus (18 December 2026)'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, community-meta-20261215, community-gacha-pity-20261215, community-codes-jpooh-20261218]
 order: 0.9
 ---
 **Silver Palace’s early launch meta centers on pairing a high-impact Main DPS with reliable Stun/Break and sustain—and every player gets two key pieces free.** Because official character profiles (`/roles`) do not publish damage multipliers or tier scores, this guide labels **Day 1–2 launch guide consensus** (`Prydwen`, `Kaiden`, `Kamigame`, `AppMedia`) clearly alongside **verified Version 1.0 unlock milestones and official rosters**.
@@ -39,7 +39,7 @@ order: 0.9
 Follow this order during your first 48 hours to avoid missing time-gated rewards and exploration unlocks:
 
 1. **Push Main Story first:** Focus on early story chapters until you unlock **Mail** (for 35M rewards & codes), **Revelations** (~20–30 minutes in), **City Events** (to trigger the 7-day **Opening Sign In** for `Judgement Shot ×10`), and core combat mechanics (Parry, Tactical Assault, Resonance).
-2. **Claim all Day-1 freebies & 6 codes:** Redeem [`SILVERPALACE1214` and the 5 launch promo codes](../redeem-codes/), collect your 35M mail (**4★ Cordelia** + `Simulation Shot ×20`), claim [Mystery Unveiled](../mystery-unveiled/) once before **29 December**, and link Twitch for [Version 1.0 Drops](../launch-rewards/).
+2. **Claim all Day-1 freebies, 11M mail (+30 Shots) & 7 codes:** Redeem [`SILVERPALACE1214` (ends Dec 21) and all 6 promo codes](../redeem-codes/), collect your **11M Welcome Gift** (`20 Judgement + 10 Deduction Shots` via mail until Jan 25) and 35M mail (**4★ Cordelia** + `Simulation Shot ×20`), claim [Mystery Unveiled](../mystery-unveiled/) once before **29 December**, and link Twitch for [Version 1.0 Drops](../launch-rewards/).
 3. **Activate Mind Nodes while exploring:** Tag every **Mind Node** (`マインドノード`) waypoint you pass across Silvernia districts to expand fast travel and save backtracking time later.
 4. **Raise Fame Rank:** Complete city investigations and deductions consistently to push your **Fame Rank** (`名声ランク`), unlocking new zones, story steps and progression systems.
 5. **Unlock City Property & daily Butler tasks:** Once **City Property** unlocks, deploy spare characters into **Intel Zones** to passively generate **Antique Coins** (spent in the Info Exchange for 5★ Motives and upgrade materials), and assign a **Butler** daily for affinity and small combat buffs.

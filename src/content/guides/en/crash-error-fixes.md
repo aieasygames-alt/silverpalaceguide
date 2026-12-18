@@ -7,14 +7,14 @@ summary: 'Fix Silver Palace launch crashes: UE-SilverPalace Fatal Error (Pipelin
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch troubleshooting (15 December 2026)'
-updatedAt: '2026-12-15'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, community-crash-fixes-20261215]
+gameVersion: 'Version 1.0 launch troubleshooting & Dec 14–16 hotfixes (18 Dec 2026)'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, community-crash-fixes-20261215]
 order: 2.2
 ---
-**Most Silver Palace Day-1 crashes trace back to Unreal Engine shader/pipeline caches, laptops defaulting to integrated graphics, leftover beta files or an outdated Google Play Store on Android.** This guide combines Elementa’s [official Launch FAQs (`id=244`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=244) with verified Day-1 launch community troubleshooting for `UE-SilverPalace Fatal Error`, 60%/80% loading stalls, `GetClockCalibration failed` and mobile black screens.
+**Most Silver Palace launch crashes trace back to Unreal Engine shader/pipeline caches, laptops defaulting to integrated graphics, leftover beta files or an outdated Google Play Store on Android.** Before reinstalling, restart the Elementa Launcher or mobile app so the **Dec 14–16 post-launch hotfixes** (~12 fixes covering Android Snapdragon 870/865 character-switch crashes, Act 4-3 "Factory" / quest blockers, and map/inventory loading stalls) are applied.
 
 ## Quick symptom-to-fix table
 
@@ -57,4 +57,4 @@ Mobile players on **Android** and **iOS** experiencing a black screen or instant
 - **PC “Failed to decompress game”:** Open Windows `Settings → Apps → Installed apps`, uninstall **Silver Palace**, remove leftover folders, and download fresh onto an **SSD**.
 - **Antivirus false positives:** Whitelist or click **Run anyway / Trust** on the official launcher if third-party security software blocks file unpacking.
 
-See [official platform specs & download links](../platforms-downloads/) for complete hardware tables, and check our [day-one checklist](../day-one-checklist/) and [all 6 redeem codes](../redeem-codes/) once your client is running cleanly.
+See [official platform specs & download links](../platforms-downloads/) for complete hardware tables, and check our [day-one checklist](../day-one-checklist/) and [all 7 redeem codes](../redeem-codes/) once your client is running cleanly.

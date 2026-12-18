@@ -7,11 +7,11 @@ summary: '4つの独立サーバーはデータ非共有、難事件発生の1�
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後確認（2026年12月16日）'
-updatedAt: '2026-12-16'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-protagonist-20261216]
+gameVersion: 'Ver.1.0 開服後確認（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-protagonist-20261216]
 order: 0.6
 ---
 **12月14日12:00（JST）に全世界同時サービスが開始しました。本プレイ前に取り返しのつかない要素を確認しましょう。** 公式FAQでは、4つのサーバー間でのデータ非共有、「難事件発生」の1回限定受け取り、旧テスト版の完全削除などが明記されています。
@@ -53,6 +53,6 @@ order: 0.6
 
 ## ガチャ・主人公選択の注意点
 
-- **配布の ★5 シンシア2世を見落とさない：** 「14日間の再演」ログインボーナスで **★5 シンシア2世・令嬢**、モーティヴ **「白昼夢の謎」**、シルバー馬 **「アリゼ」** が配布予定。初心者ガチャ（50回以内に★5保証）の画像にも含まれているため、リセマラや初期目標を決める前に[全156連相当の配布まとめ](../launch-rewards/)を確認してください。
+- **配布の ★5 シンシア2世を見落とさない：** 「14日間の再演」ログインボーナスで **★5 シンシア2世・令嬢**、モーティヴ **「白昼夢の謎」**、シルバー馬 **「アリゼ」** が配布予定。初心者ガチャ（50回以内に★5保証）の画像にも含まれているため、リセマラや初期目標を決める前に[全186連相当の配布まとめ](../launch-rewards/)を確認してください。
 - **リアクター結晶は対象ガチャを確認してから交換：** 弾は「精査弾」「解明弾」「推理弾」の3種類に分かれます。先にガチャ画面で消費アイテム名を確認してから交換しましょう（[ガチャ・通貨ガイド](../gacha-currencies-banners/)）。
 - **主人公の性別は変更不可（名前のみ72時間制限付きで変更可能）：** 正式版では男性「フギン」（大鴉の鉤爪）と女性「ムニン」（大鴉の白嘴）を選んだあと、**性別・見た目の変更はできません**（名前変更のみ可能）。詳細は[主人公の名前変更・性別・CV解説](../protagonist-choice/)をご覧ください。

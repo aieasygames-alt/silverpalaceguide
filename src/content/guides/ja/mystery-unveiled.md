@@ -7,11 +7,11 @@ summary: '「難事件発生」で報酬を受け取れない・届かない時�
 category: preparation
 status: published
 verification: editorial
-gameVersion: '公式事前イベント / 2026年12月16日開服後の受取・選び方ガイド'
-updatedAt: '2026-12-16'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+gameVersion: '公式事前イベント / 2026年12月18日開服後の受取・選び方ガイド'
+updatedAt: '2026-12-18'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218]
 order: 0
 ---
 **要点：2026年12月14日（正式サービス開始時点）の進行状況**
@@ -27,7 +27,7 @@ order: 0
 
 ## 引換コードと事前イベントは別の受け取り
 
-[SILVERPALACE1214](../redeem-codes/)も正式サービス開始にあわせて**利用可能**になりました（期限：**12月22日00:59 JST**）。コード報酬、**事前登録3,500万人報酬**（★4 **コーディリア・不良生徒**、**推理弾×20**など・メール配布）、**開幕ログイン**（【街の行事】解放で**精査弾×10**）、および**14日間の再演**は、最大6点を選ぶ本イベント（受取期限：**12月29日11:00 JST**）とは別の受け取りです。合計**156連相当**の内訳は[リリース記念特典まとめ](../launch-rewards/)へ。
+[SILVERPALACE1214](../redeem-codes/)も正式サービス開始にあわせて**利用可能**になりました（期限：**12月22日00:59 JST**）。コード報酬、**事前登録3,500万人報酬**（★4 **コーディリア・不良生徒**、**推理弾×20**など・メール配布）、**1,100万DL記念メール**（**精査弾×20＋解明弾×10**・1/25まで対象）、**開幕ログイン**（【街の行事】解放で**精査弾×10**）、および**14日間の再演**は、最大6点を選ぶ本イベント（受取期限：**12月29日11:00 JST**）とは別の受け取りです。合計**186連相当**の内訳は[リリース記念特典まとめ](../launch-rewards/)へ。
 
 先にサーバーを決めてキャラクターを作成し、各公式窓口で受け取りを進めてください。取り消せない選択の整理は[開服チェックリスト](../day-one-checklist/)もご覧ください。
 
@@ -105,7 +105,7 @@ order: 0
 **受け取れない・ゲーム内メールに届かない時のチェックリスト：**
 - **ログインアカウント・サーバーの不一致：** ゲーム側と同じ認証アカウント（Elementa・Google・Apple ID等）でイベントサイトにログインしているか、受取先サーバーが正しいか確認してください。
 - **メール機能未解放：** メール開放前に受け取り操作をした場合でも、序盤ストーリーを進めてメール機能を開放すると確認できるようになります。
-- **別イベントとの混同：** 引換コード（`SILVERPALACE1214`・他5種）、事前登録3,500万人メール、**開幕ログイン**は難事件発生とは別枠の配布です。
+- **別イベントとの混同：** 引換コード（`SILVERPALACE1214`・他6種）、事前登録3,500万人メール、1,100万DL記念メール、**開幕ログイン**は難事件発生とは別枠の配布です。
 - **イベントページが重い場合：** 時間を置いて公式URLを再読み込みしてください（抽選期間はすでに12月14日00:59 JSTで終了しています）。
 
 **受け取りは1回限りです。確定後は内容と配布先の変更・取り消し・再受け取りができません。** 必ず **2026年12月29日11:00（JST）** までに手動受け取りを完了してください。変更の有無は最新の公式ルールでご確認ください。

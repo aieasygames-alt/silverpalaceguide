@@ -7,14 +7,14 @@ summary: '白銀の城（Silver Palace）のPC版UE-SilverPalace Fatal Error、6
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後トラブル対処（2026年12月15日）'
-updatedAt: '2026-12-15'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, community-crash-fixes-20261215]
+gameVersion: 'Ver.1.0 開服後トラブル対処・12/14〜16修正対応（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, community-crash-fixes-20261215]
 order: 2.2
 ---
-**開服後のPC版クラッシュやスマホの起動黒画面は、主に「Unreal Engineのシェーダー不整合」「ノートPCの内蔵GPU誤認識」「旧テスト版の残留」「Google Playストアの旧バージョン」が原因で発生しています。** 本記事では、[公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)の公式対処法と、開服初日に報告が集中している `UE-SilverPalace Fatal Error`・`GetClockCalibration failed`・60%停止の回避手順をまとめます。
+**開服後のPC版クラッシュやスマホの起動黒画面は、主に「Unreal Engineのシェーダー不整合」「ノートPCの内蔵GPU誤認識」「旧テスト版の残留」「Google Playストアの旧バージョン」が原因で発生しています。** 再インストールを試す前に、まずランチャーやアプリを再起動して**12月14〜16日のホットフィックス**（Snapdragon 870/865搭載Android機のキャラ切替落ち、第4幕第3節「工場」等の進行不能、マップ・バッグ読み込み改善など約12件）を適用してください。
 
 ## 症状別の主な対処一覧
 
@@ -54,4 +54,4 @@ order: 2.2
 - **旧ベータ版からの上書きアップデート不可：** 「二分法テスト」「二分法：リトレース」のランチャー・本体が残っている場合、必ず先に完全アンインストールしてください。
 - **「解凍に失敗しました」が出る場合：** Windowsの【設定】→【アプリ】から『白銀の城』を削除し、SSD側へ再ダウンロードします。セキュリティソフトが遮断する場合は一時的な許可・信頼設定を行ってください。
 
-動作環境の詳細表は[対応機種・ダウンロード案内](../platforms-downloads/)、起動後の受取確認は[開服チェックリスト](../day-one-checklist/)と[引換コード全6種一覧](../redeem-codes/)をご覧ください。
+動作環境の詳細表は[対応機種・ダウンロード案内](../platforms-downloads/)、起動後の受取確認は[開服チェックリスト](../day-one-checklist/)と[引換コード全7種一覧](../redeem-codes/)をご覧ください。

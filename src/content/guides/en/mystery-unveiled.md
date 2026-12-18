@@ -7,11 +7,11 @@ summary: 'How to claim Mystery Unveiled rewards after launch (until 29 Dec 10:00
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Official pre-launch event / Post-launch claiming & Hero’s Instinct FAQ (16 Dec 2026)'
-updatedAt: '2026-12-16'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214]
+gameVersion: 'Official pre-launch event / Post-launch claiming & Hero’s Instinct FAQ (18 Dec 2026)'
+updatedAt: '2026-12-18'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218]
 order: 0
 ---
 **At a glance · Launch Day status (14 December 2026)**
@@ -27,7 +27,7 @@ Already drew items and ready to claim? Check the [claim steps](#how-do-i-claim-m
 
 ## A separate launch code to keep track of
 
-[SILVERPALACE1214](../redeem-codes/) is **active now** on the official website until **21 December, 23:59 UTC+8** (`22 Dec, 00:59 JST`). Code rewards, the **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent** and **Simulation Shot ×20** via game mail), **Opening Sign In** (`Judgement Shot ×10` via **City Events**), and **Fortnight of Deduction** login rewards are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **156-pull** breakdown across all launch campaigns.
+[SILVERPALACE1214](../redeem-codes/) is **active now** on the official website until **21 December, 23:59 UTC+8** (`22 Dec, 00:59 JST`). Code rewards, the **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent** and **Simulation Shot ×20** via game mail), the **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10** via mail until **25 Jan 2027**), **Opening Sign In** (`Judgement Shot ×10` via **City Events**), and **Fortnight of Deduction** login rewards are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **186-pull** breakdown across all launch campaigns.
 
 Create and verify your in-game character on the intended server first, then complete each official claim separately. Check our [day-one server checklist](../day-one-checklist/) before confirming any irreversible selection.
 

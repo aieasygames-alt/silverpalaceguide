@@ -7,18 +7,16 @@ summary: 'Complete Silver Palace gacha rules: 80/100 limited character pity with
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch check (15 December 2026)'
-updatedAt: '2026-12-15'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-gacha-pity-20261215]
+gameVersion: 'Version 1.0 launch check (18 December 2026)'
+updatedAt: '2026-12-18'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-gacha-pity-20261215]
 order: 3.1
 ---
 **Silver Palace’s gacha system (Revelations) uses three distinct Shot currencies and an 80 / 100 pity split on limited character banners.** Official notices establish the Version 1.0 calendar (`12/14` **Cinderella**, `01/04` **Red Rose**, `01/25+` **Bunsen**), the **160 Reactor Crystals = 1 Shot** rate, and the **50-pull Debut Performance 5★ guarantee**, while Day-1 live-client guides (`Prydwen`, `Game8`, `Gamerch`, `AppMedia`) document exact base rates (`0.8%` 5★), banner-to-Shot mapping and the **80/100 pity rules**. Check each banner’s in-game **Details** screen before converting Reactor Crystals.
 
-This guide combines [official EN (`id=228`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) / [JA (`id=229`)](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) launch overviews, the [Version Calendar (`id=208`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=208) and live-client Day-1 Revelations documentation.
-
-This guide covers the [official English (`id=228`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=228), [Japanese (`id=229`)](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) launch overviews and the [12 December Version Calendar (`id=208`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=208). Full launch probability and carryover rules need the live banner details.
+This guide combines [official EN (`id=228`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) / [JA (`id=229`)](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) launch overviews, the [Version Calendar (`id=208`)](https://silverpalace.elementagames.com/en-us/newsDetail?id=208) and live-client Revelations documentation.
 
 ## Which character banners were announced?
 
@@ -51,7 +49,7 @@ A character pictured in a Motive illustration does not mean that the Motive bann
 
 The exchange is **160 crystals → one Shot of one chosen type**. For example, **1,600 crystals → 10 exchanges in total**. Splitting that amount between ticket types reduces what remains for the others. The overview does not show a reverse exchange, so do not rely on converting unwanted tickets back.
 
-The [SILVERPALACE1214 code](../redeem-codes/) (now active) includes 1,600 Reactor Crystals, and the live **Opening Sign In** event grants an extra **Judgement Shot ×10** after unlocking **City Events**. The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full **156-pull** count across all launch campaigns, and keep crystals, actual tickets and reward totals distinct when budgeting.
+The [SILVERPALACE1214 code](../redeem-codes/) (ending **21 Dec**) includes 1,600 Reactor Crystals, the **Opening Sign In** event grants **Judgement Shot ×10**, and the **11M Downloads Welcome Gift** delivers an extra **Judgement Shot ×20 + Deduction Shot ×10** via mail (eligible until **25 Jan 2027**). The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full **186-pull** count across all launch campaigns, and keep crystals, actual tickets and reward totals distinct when budgeting.
 
 ## Which rules should I check before pulling?
 

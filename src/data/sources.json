@@ -739,5 +739,49 @@
     ],
     "limitations": "Guidelines apply only to non-commercial personal creators unless separately approved; always check the current official notice text on elementagames.com before monetized or corporate campaigns.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-11m-welcome-20261218",
+    "title": "Silver Palace — 11 Million Downloads \"A Welcome Gift for Detectives\" 3-Day Mail Event",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-18",
+    "kind": "official-website",
+    "facts": [
+      "Celebrates surpassing 11 million downloads with 3 consecutive daily mail drops at 10:00 (server time): Dec 15 Judgement Shot ×10, Dec 16 Deduction Shot ×10, Dec 17 Judgement Shot ×10 (30 limited pulls total).",
+      "Eligible for all players who create a character and unlock in-game Mail before 2027/01/25 05:59:59 (UTC+8); consecutive logins are not required and prior batches arrive retroactively once Mail unlocks (individual mails valid for 30 days)."
+    ],
+    "limitations": "Distribution window and 30-day mail timer apply per official announcement; players must unlock the in-game Mail feature before the Version 1.0 cutoff.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-hotfix-enforcement-20261218",
+    "title": "Silver Palace — Dec 14–16 Post-Launch Hotfixes & Public Notice of Penalties for Violating Accounts",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-18",
+    "kind": "official-website",
+    "facts": [
+      "Post-launch client hotfixes rolled out across Dec 14–16 addressing roughly 12 initial bugs: main story Act 4-3 \"Factory\" and side-quest progression blockers, Android rapid character-switching crashes on Snapdragon 870/865 devices, map/inventory loading stalls, Cognito Pin and S.T.A.T.S. UI optimizations, and 12-language localization text polish.",
+      "Official Dec 16 \"Public Notice of Penalties for Violating Accounts\" announces enforcement (item rollbacks, temporary suspensions and permanent bans) against unauthorized third-party software and bug exploitation."
+    ],
+    "limitations": "Hotfix client adjustments roll out automatically via launcher/app updates without a standalone multi-hour downtime maintenance notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-codes-jpooh-20261218",
+    "title": "Silver Palace — JPOOH promotional redeem code & Dec 21 SILVERPALACE1214 deadline check",
+    "url": "https://www.ign.com/wikis/silver-palace",
+    "publisher": "IGN / AppMedia launch code trackers",
+    "checkedAt": "2026-12-18",
+    "kind": "community-guide",
+    "facts": [
+      "Confirms newly tracked active promo code JPOOH awarding Ounce ×20,000, The Science of All Things: Vol. III ×2 and Gold Bookmark of Simulation ×2 (JA: オンス×20,000、『万物の研究』発展×2、推理の金張りしおり×2), bringing active launch codes to 7.",
+      "Reconfirms primary launch code SILVERPALACE1214 (Reactor Crystal ×1,600) expires 2026/12/21 23:59 (UTC+8) / 2026/12/22 00:59 (JST)."
+    ],
+    "limitations": "Secondary promo-code tracking; JPOOH and other community promo codes may expire or carry regional caps without advance notice.",
+    "assets": "Factual reference only."
   }
 ]

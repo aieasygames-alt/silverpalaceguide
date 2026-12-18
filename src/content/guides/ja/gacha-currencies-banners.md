@@ -7,11 +7,11 @@ summary: '白銀の城（Silver Palace）のガチャ仕様を総整理。限定
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後確認（2026年12月15日）'
-updatedAt: '2026-12-15'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-gacha-pity-20261215]
+gameVersion: 'Ver.1.0 開服後確認（2026年12月18日）'
+updatedAt: '2026-12-18'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-gacha-pity-20261215]
 order: 3.1
 ---
 **『白銀の城』のガチャは対象ごとに「精査弾」「解明弾」「推理弾」の3種類の弾に分かれており、限定キャラクターガチャは80連（すり抜けあり）／100連（PU確定）の段階天井を採用しています。** 公式発表のVer.1.0日程（`12/14` **シンデレラ**・`1/4` **レッドローズ**・`1/25〜` **ブンゼン**）、**結晶160個＝弾1個**、初心者ガチャ50連★5保証に加え、開服後の主要攻略メディア（`Gamerch`・`AppMedia`・`Kamigame`・`Prydwen`）で確認された排出率（★5基礎 **0.8%**）と天井仕様をあわせて整理します。交換前はゲーム内のガチャ「詳細」画面でも必ず表記をご確認ください。
@@ -49,7 +49,7 @@ order: 3.1
 
 交換比率は**結晶160個→いずれかの弾1個**です。結晶1,600個なら合計10回分の交換で、各種類10個ずつではありません。逆交換の条件は、このまとめでは確認できないため、不要な弾を結晶に戻せる前提で交換しないようにしましょう。
 
-[引換コードSILVERPALACE1214](../redeem-codes/)（利用可能）には結晶1,600個が含まれ、開催中の**「開幕ログイン」**（【街の行事】解放後7日ログイン）では**精査弾×10**を獲得できます。[難事件発生の報酬プール](../mystery-unveiled/)には別に推理弾1個の枠があります。全リリース特典の合計（**156連相当**）は[リリース特典まとめ](../launch-rewards/)に整理していますので、結晶と弾の数を分けて管理してください。
+[引換コードSILVERPALACE1214](../redeem-codes/)（〜12/22 00:59 JST）には結晶1,600個が含まれ、開催中の**「開幕ログイン」**では**精査弾×10**、さらに**1,100万DL記念メール**（1/25まで遡及受取可）で**精査弾×20＋解明弾×10**を獲得できます。[難事件発生の報酬プール](../mystery-unveiled/)には別に推理弾1個の枠があります。全リリース特典の合計（**186連相当**）は[リリース特典まとめ](../launch-rewards/)に整理していますので、結晶と弾の数を分けて管理してください。
 
 ## ガチャを引く前に確認することは？
 
