@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 launch consensus (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
+updatedAt: '2026-12-19'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, community-meta-20261215, community-gacha-pity-20261215, community-codes-jpooh-20261218]
 order: 0.9
 ---
@@ -46,6 +46,8 @@ Follow this order during your first 48 hours to avoid missing time-gated rewards
 
 ## Next guides to keep open
 
-- Checking server lockouts before building? Read our [day-one server & irreversible checklist](../day-one-checklist/).
+- Ready-made F2P, Cinderella, Rex & 2-team splits: [best Version 1.0 teams](../best-teams-f2p-endgame/) and [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/).
+- Ready for endgame? Read our [Hilbert’s Hotel & Thought Experiment guide](../endgame-hilbert-thought-experiment/).
+- Checking server lockouts or PS5 linking? Read our [day-one checklist](../day-one-checklist/) and [PS5 cross-save, controller & graphics guide](../ps5-cross-save-controller-graphics/).
 - Hit a loading stall or `UE-SilverPalace` error on PC or Android? Open [crash & error fixes](../crash-error-fixes/).
-- Holding Reactor Crystals for Red Rose or Bunsen? Check our [80/100 gacha pity guide](../gacha-currencies-banners/) and [reroll guide](../reroll-beginner-banner/).
+- Holding Reactor Crystals for Red Rose or Bunsen? Read our [Red Rose pull guide (01/04)](../red-rose-pull-guide-prep/), [80/100 gacha pity guide](../gacha-currencies-banners/) and [reroll guide](../reroll-beginner-banner/).

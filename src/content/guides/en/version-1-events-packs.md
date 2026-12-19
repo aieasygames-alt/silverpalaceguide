@@ -7,11 +7,11 @@ summary: 'Live Version 1.0 Silver Palace events & shop breakdown: 11M Welcome Gi
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Live Version 1.0 events & shop notices (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218]
+gameVersion: 'Live Version 1.0 events & shop notices (19 December 2026)'
+updatedAt: '2026-12-19'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219]
 order: 3.3
 ---
 **Silver Palace Version 1.0 (*Burned to Cinders*, `2026/12/14 – 2027/01/24`) is live across all platforms with free mail campaigns, the limited *The Resurrection Mystery* deduction event, the *Starlight Gleaning* cosmetic draw, *Truthfinder’s Warrant* Battle Pass and rotating 21-day Shot bundles.** Check regional store pricing and escalating key counts in the live shop before spending **Philosopher’s Stones**.
@@ -35,7 +35,8 @@ Published on 12 December (`id=304` EN / `id=305` JA), **Starlight Gleaning** (`�
 
 - **First draw is free.** Drawing all 10 times guarantees every reward in the pool without duplicates; odds recalculate as rewards are removed.
 - **Currency conversion:** From draw 2 onward, draws require **Gleamdrift Keys** (`流光の鍵`), exchanged at **Philosopher’s Stones ×90 = Gleamdrift Key ×1**.
-- **Escalating key cost:** Official rules state the number of Gleamdrift Keys required increases with each draw, and refer players to the in-game rules page for the exact step-by-step table.
+- **Escalating Gleamdrift Key cost (community-tracked curve):** Official rules confirm key costs increase with each draw and direct players to the in-game *Treasure Details / Rules* page. Community breakdowns track the early escalation as **Draw 1: Free → Draw 2: 1 key → Draw 3: 2 → Draw 4: 3 → Draw 5: 5 → Draw 6: 7 → Draw 7: 9 keys**, scaling to roughly **72+ keys total (~$100 USD equivalent)** to clear all 10 Treasure Eggs.
+- **Cosmetic context:** **Night of Enchantment** is an outfit for **Ashley (Cinderella)**, and **Silverium Pegasus: Nightstride** is a cosmetic mount skin—remember every player receives a functional mount (**Silverium Pegasus: Zephyr**) free through *Fortnight of Deduction*.
 
 | # | Official reward (EN) | Official Japanese name |
 | --- | --- | --- |
@@ -73,6 +74,7 @@ The [New Discount Packs Overview (`id=268`)](https://silverpalace.elementagames.
 
 ## What to verify in the live client before buying
 
+- **Low-spender / F2P spending priority:** Community consensus places **Truthfinder’s Warrant** (Battle Pass, recurring Crystals/Shots/materials) and the one-time **Grand Opening Pack** (`5★ The Doppelganger Mystery` + Crystal/Shot) well ahead of **Starlight Gleaning**. Treat Starlight Gleaning as a **take the free 1st draw and stop** banner unless you specifically want Ashley’s outfit or the Nightstride mount skin at full pool cost.
 - **Check real-money prices and direct crystal value:** The pre-launch notices do not list USD/JPY prices or exact **Philosopher’s Stone** top-up conversions.
-- **Check Starlight Gleaning’s escalating key curve:** Because each draw after the free pull costs more **Gleamdrift Keys**, inspect the in-game cost table before committing Philosopher’s Stones.
+- **Check Starlight Gleaning’s escalating key curve:** Verify Draws 8–10 inside the in-game *Treasure Details / Rules* table before committing Philosopher’s Stones.
 - **Inspect Motive stats first:** Before buying *Grand Opening* or *Truthfinder’s Warrant*, compare `The Doppelganger Mystery` and `Mysteries of the Truthfinder` in-game against free launch Motives (**5★ The Daydream Mystery** and **4★ The Resurrection Mystery**) in our [launch rewards guide](../launch-rewards/), [equipment guide](../equipment-system/) and [daily/weekly routine](../daily-weekly-routine-stamina/).

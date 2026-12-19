@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 正式サービス開始後ガイド（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 7
-sourceRevision: 7
+updatedAt: '2026-12-19'
+revision: 8
+sourceRevision: 8
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
@@ -102,9 +102,9 @@ order: 0
 ## 次に読む資料を選ぶ
 
 - **コード・期限・配布まとめ：** [引換コード全7種](../redeem-codes/)、[186連配布まとめ](../launch-rewards/)、[難事件発生（12/29締切）](../mystery-unveiled/)、[Ver.1.0イベント＆パック](../version-1-events-packs/)
-- **日課・キャラ育成・編成：** [日課・週課＆スタミナ・不動産ガイド](../daily-weekly-routine-stamina/)、[最強キャラ＆序盤攻略](../launch-tier-list-progression/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/)
+- **日課・終盤・キャラ編成：** [日課・週課＆スタミナ・不動産](../daily-weekly-routine-stamina/)、[ヒルベルトホテル＆思考実験](../endgame-hilbert-thought-experiment/)、[最強パーティ編成](../best-teams-f2p-endgame/)、[レックス・ティンズリー・クラティ](../rex-tinsley-gratia-build-guide/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/)
 - **戦闘と用語：** [戦闘の基本](../combat-basics/)、[装備システム解説](../equipment-system/)、[英日用語リファレンス](../../tools/glossary/)
-- **謎解き・事件・トラブル対策：** [全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)、[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/)、[クラッシュ・エラー対処法](../crash-error-fixes/)、[公式サポート窓口](../official-support-streaming-rules/)
+- **謎解き・事件・トラブル対策：** [全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)、[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/)、[PS5連携・コントローラー＆PC画質設定](../ps5-cross-save-controller-graphics/)、[クラッシュ・エラー対処法](../crash-error-fixes/)、[公式サポート窓口](../official-support-streaming-rules/)
 - **個人用ツール：** [探索ノート](../../exploration/) と [素材計画表](../../tools/material-planner/)
 
 直近のホットフィックスやアップデート情報は[最新情報まとめ](../development-updates/)をご覧ください。

@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 launch check (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 6
-sourceRevision: 6
+updatedAt: '2026-12-19'
+revision: 7
+sourceRevision: 7
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-gacha-pity-20261215]
 order: 3.1
 ---
@@ -74,6 +74,6 @@ Before spending, open the current banner’s details and check:
 
 ## Should I spend everything on the first banner?
 
-Hold your **Reactor Crystals** for **Judgement Shots** (Limited Character banners) rather than converting them into **Simulation Shots** for Standard or Debut Performance—you already earn **110+ Simulation Shots** free from launch rewards. If you are deciding whether to pull **Cinderella** (`12/14–01/04`), read our [Cinderella build & pull guide](../cinderella-build-guide/), compare launch units in our [v1.0 tier list & progression guide](../launch-tier-list-progression/), and review our [reroll & beginner banner guide](../reroll-beginner-banner/).
+Hold your **Reactor Crystals** for **Judgement Shots** (Limited Character banners) rather than converting them into **Simulation Shots** for Standard or Debut Performance—you already earn **110+ Simulation Shots** free from launch rewards. If you are deciding whether to pull **Cinderella** (`12/14–01/04`), **Red Rose** (`01/04–01/25`) or wait for **Bunsen** (`01/25+`), read our [Cinderella build & pull guide](../cinderella-build-guide/), [Red Rose pull guide & pre-farm checklist](../red-rose-pull-guide-prep/), [v1.0 tier list & progression guide](../launch-tier-list-progression/), and [reroll & beginner banner guide](../reroll-beginner-banner/).
 
 For release dates and day-one checklists, use [launch preparation](../launch-preparation/). This guide separates primary Elementa announcements from secondary live-client pity observations; verify exact probability percentages inside the live banner Details menu before pulling.

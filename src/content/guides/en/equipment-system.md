@@ -7,11 +7,11 @@ summary: 'Live Version 1.0 equipment guide for Silver Palace: Motives (free Dayd
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 live equipment systems (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2, community-meta-20261215, community-cynthia-build-20261218, community-daily-stamina-20261218]
+gameVersion: 'Version 1.0 live equipment systems (19 December 2026)'
+updatedAt: '2026-12-19'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-overture-en, official-overture-ja, official-beta-feedback-en, official-beta-feedback-ja, community-equipment-cbt2, community-meta-20261215, community-cynthia-build-20261218, community-daily-stamina-20261218, community-endgame-modes-20261219]
 order: 3.2
 ---
 **Silver Palace’s live Version 1.0 equipment setup splits into four layers: Motives (weapons), 4-piece Implement sets, Epiphanies, and Catalysts.** Players receive strong free 5★ and 4★ **Motives** right in Week 1—including **The Daydream Mystery** (*Fortnight of Deduction*) and **The Resurrection Mystery** (Curious Deduction True Ending)—before farming high-tier Implements once **Crisis Level** rises.
@@ -31,8 +31,10 @@ Comparing the CBT2 terminology against live **Version 1.0** gameplay confirms ho
 
 - **Motive (`モーティヴ`):** Weapon-equivalent item defining base stats and a signature passive effect.
 - **Implements (4-piece gear sets):** Farmed from **Implement Overhaul** domains using **Vitality**; key live v1.0 sets include **Embers and Flame** (Cinderella Ignis DPS), **Born With a Silver Spoon** (Cynthia II team ATK & Ultimate Charge), and **The Pre-Argent Light** (Red Rose CRIT DMG >150% team buff).
-- **Epiphany:** Earned from weekly **Hilbert’s Hotel** runs and progression drops; rolls bonus skill/stat boosts such as `Skill Level +1`, **Cinderella**, **The Metamorphosis**, or **The Red Shoes**.
-- **Catalyst (`触媒`):** Reactor-linked combat modules tied to **Tactical Assault** effects and capacity rules—**duplicate Catalyst effects do not stack across teammates**, so diversify Catalysts across your 4-character squad.
+- **Epiphany:** Earned from weekly **Hilbert’s Hotel** runs (**Difficulty IV+** Deluxe Room Check-In Incentives cost **60 Vitality** and award 300 Reputation + random Epiphany boxes; **Lv.40** unlocks targeted Epiphany boxes) plus **Phase Plans**; rolls bonus skill/stat boosts such as `Skill Level +1`, **Cinderella**, **The Metamorphosis**, **Thunderous Strike** or **Song of the Paladin**.
+- **Catalyst (`触媒`):** Reactor-linked combat modules (up to 3 per character) tied to **Tactical Assault** effects and capacity rules, farmed via **Uncover the Perilous Personage**, **Mental Breakthrough Advancement Tests**, **Crisis Level** milestones and regional powerful adversaries (**Morgue Street**, **Four Crowns Street**, **Dayfair Way**). **Duplicate Catalyst effects do not stack across teammates**, so diversify Catalysts across your 4-character squad.
+
+See our [Hilbert’s Hotel & Thought Experiment endgame guide](../endgame-hilbert-thought-experiment/) for full room unlocks, weekly Merit Points and targeted Epiphany farming tips.
 
 ## Is a Catalyst another name for a Motive?
 
@@ -49,4 +51,4 @@ Check live client tooltips before spending scarce **Bookmarks** or **Vitality**:
 
 ## Can I plan equipment materials now?
 
-Record exact live upgrade costs from your character/Motive preview screen in the [material worksheet](../../tools/material-planner/) (`shortage = max(required − owned, 0)`). Pair it with our [Cinderella build guide](../cinderella-build-guide/), [Cynthia II build guide](../cynthia-ii-build-guide/), and [v1.0 tier list & progression roadmap](../launch-tier-list-progression/).
+Record exact live upgrade costs from your character/Motive preview screen in the [material worksheet](../../tools/material-planner/) (`shortage = max(required − owned, 0)`). Pair it with our [Cinderella build guide](../cinderella-build-guide/), [Cynthia II build guide](../cynthia-ii-build-guide/), [Rex, Tinsley & Gratia build guide](../rex-tinsley-gratia-build-guide/), and [v1.0 tier list & progression roadmap](../launch-tier-list-progression/).

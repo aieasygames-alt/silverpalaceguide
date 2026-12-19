@@ -3,27 +3,29 @@ translationId: development-updates
 locale: en
 slug: development-updates
 title: 'Silver Palace latest news: 11M gift (+30 pulls), hotfixes & Dec 21 code cutoff'
-summary: 'Silver Palace Version 1.0 post-launch update (18 Dec 2026): 11M downloads +30 limited pulls via mail, Dec 14–16 hotfixes, account enforcement notice and 7 active codes (SILVERPALACE1214 ends Dec 21).'
+summary: 'Silver Palace Version 1.0 post-launch update (19 Dec 2026): Ver.1.0.1.8 hotfixes, Dec 16 Stabiliser ×10 mail, AMD Adrenalin 26.12.1 driver support, 11M gift (+30 pulls) and 7 active codes (SILVERPALACE1214 ends in 2 days).'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: '18 December 2026 v1.0 post-launch update, Dec 11–16 notices & August beta archive'
-updatedAt: '2026-12-18'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218]
+gameVersion: '19 December 2026 v1.0 post-launch update, Ver.1.0.1.8 hotfixes & August beta archive'
+updatedAt: '2026-12-19'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218]
 order: 6
 ---
-**Latest check: 18 December 2026 (Version 1.0 Post-Launch Update).** **Silver Palace** launched globally on **14 December (11:00 UTC+8 / 12:00 JST)** across PC, PS5, iOS and Android. Across **14–18 December**, Elementa added the **11 Million Downloads Welcome Gift** (**+20 Judgement Shots and +10 Deduction Shots** via in-game mail), rolled out **Dec 14–16 client hotfixes** (~12 bug/crash fixes), and issued an **Account Enforcement Notice** (16 Dec), while **7 launch redeem codes** are active—with **`SILVERPALACE1214` expiring in 3 days (21 Dec)**.
+**Latest check: 19 December 2026 (Version 1.0 Post-Launch Update).** **Silver Palace** launched globally on **14 December (11:00 UTC+8 / 12:00 JST)** across PC, PS5, iOS and Android. Across **14–19 December**, Elementa added the **11 Million Downloads Welcome Gift** (**+20 Judgement Shots and +10 Deduction Shots** via mail), distributed **Dec 16 Special Supplies (`Stabiliser ×10`)**, rolled out **Ver.1.0.1.8 hotfixes** (~12 bug/crash fixes including faster map/bag loading), and issued an **Account Enforcement Notice** (16 Dec). AMD also shipped **Adrenalin Edition 26.12.1** with Silver Palace support. **7 launch redeem codes** remain active—with **`SILVERPALACE1214` expiring in 2 days (21 Dec)**.
 
 ## What did the December 5 launch preview announce?
 
-| Announcement / post-launch update | Status & preparation impact (checked 18 December) |
+| Announcement / post-launch update | Status & preparation impact (checked 19 December) |
 | --- | --- |
 | **11M Downloads Welcome Gift (`15–17 Dec`)** | **Live until 2027/01/25 05:59 UTC+8:** **Judgement Shot ×20** + **Deduction Shot ×10** mailed retroactively once Mail unlocks (30-day mail timer; total launch pulls now **186 Shot equivalents**) |
-| **Post-launch hotfixes (`14–16 Dec`)** | **Rolled out via client updates:** ~12 fixes for main story Act 4-3 ("Factory") / side-quest blockers, Android Snapdragon 870/865 character-switch crashes, map/inventory loading and 12-language localization |
+| **Special Supplies mail (`16 Dec`)** | **Live before Version 1.1:** **Stabiliser ×10** sent via in-game mail once Mail unlocks (save for high Crisis Level farming; no code needed). [Launch rewards](../launch-rewards/) |
+| **Ver.1.0.1.8 hotfixes (`14–16 Dec`)** | **Rolled out via client updates:** Faster map/inventory loading transitions, Act 4-3 ("Factory"), *Business Expansion*, *All Aboard* and *Mini Enigma Grid Shutdown* fixes, Android Snapdragon 870/865 character-switch crashes, Cognito Pin/S.T.A.T.S. UI and 12-language text polish |
+| **AMD Adrenalin 26.12.1 (`16 Dec`)** | **Released:** Adds official Silver Palace game support and optimizations on AMD GPUs. See [crash fixes](../crash-error-fixes/) & [PS5/PC graphics guide](../ps5-cross-save-controller-graphics/) |
 | **Account enforcement notice (`16 Dec`)** | **Published:** Elementa’s *Public Notice of Penalties for Violating Accounts* applies rollbacks, suspensions and bans for cheats and bug exploits |
-| **Redemption codes (`7 active`)** | **`SILVERPALACE1214` ends 21 Dec, 23:59 UTC+8** (`22 Dec, 00:59 JST` — 3 days left); plus 6 launch promo codes (`JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`). [Code guide](../redeem-codes/) |
+| **Redemption codes (`7 active`)** | **`SILVERPALACE1214` ends 21 Dec, 23:59 UTC+8** (`22 Dec, 00:59 JST` — **2 days left**); plus 6 launch promo codes (`JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`). [Code guide](../redeem-codes/) |
 | **Version 1.0: Burned to Cinders (`12/14–01/24`)** | **Phase 1 live (`12/14–01/04`):** Cinderella (*The Ant’s Revenge*); **Phase 2 (`01/04–01/25`):** Red Rose; **01/25+ (v1.1):** Bunsen. [Banner guide](../gacha-currencies-banners/) |
 | **Opening Sign In & v1.0 events** | **Opening Sign In** (`Judgement Shot ×10`), **Fortnight of Deduction** (`5★ Cynthia II`), **Starlight Gleaning**, **Truthfinder’s Warrant** & **Twitch Drops** (`until 01/04`). [v1.0 breakdown](../version-1-events-packs/) |
 | **Mystery Unveiled & 35M rewards** | **Mystery Unveiled** manual claim **open until 29 Dec, 10:00 UTC+8** ([Claim guide](../mystery-unveiled/)); **35M mail** (**4★ Cordelia**, `Simulation Shot ×20`, Ounces ×80,000) active ([186-pull summary](../launch-rewards/)) |
@@ -35,7 +37,7 @@ Sources: [14 Dec EN launch announcement (`@SilverPalace_EN`)](https://x.com/Silv
 1. Complete our [day-one server & irreversible checklist](../day-one-checklist/) before creating your character (`4 isolated servers`).
 2. Claim [Mystery Unveiled](../mystery-unveiled/) once before **29 December, 10:00 UTC+8** and redeem all [7 active codes](../redeem-codes/)—especially **`SILVERPALACE1214`** before **21 December, 23:59 UTC+8**.
 3. Unlock **Mail** and **City Events** in-game to collect the **11M Downloads Welcome Gift** (`+30 limited Shots`), **35M mail**, **Opening Sign In** (`Judgement Shot ×10`), and **Fortnight of Deduction** (`5★ Cynthia II`).
-4. Restart your launcher/client to ensure **Dec 14–16 hotfixes** are applied, and check [crash & error fixes](../crash-error-fixes/) if you hit shader or GPU startup issues.
+4. Restart your launcher/client to ensure **Ver.1.0.1.8 hotfixes** are applied, check [crash & error fixes](../crash-error-fixes/) or our [PS5 cross-save, controller & graphics guide](../ps5-cross-save-controller-graphics/), and head into Week 2 progression with our [Hilbert’s Hotel & Thought Experiment endgame guide](../endgame-hilbert-thought-experiment/).
 
 ## August beta feedback archive
 

@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 開服後環境（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
+updatedAt: '2026-12-19'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, community-meta-20261215, community-gacha-pity-20261215, community-codes-jpooh-20261218]
 order: 0.9
 ---
@@ -44,6 +44,8 @@ order: 0.9
 
 ## あわせて確認したいガイド
 
-- サーバー選択の失敗を防ぐには：[取り返しのつかない要素＆開服チェックリスト](../day-one-checklist/)
+- 無課金・シンデレラ・思考実験2編成：[最強パーティ編成ガイド](../best-teams-f2p-endgame/) ／ [レックス・ティンズリー・クラティ育成](../rex-tinsley-gratia-build-guide/)
+- 終盤・啓示厳選の進め方：[ヒルベルトホテル＆思考実験ガイド](../endgame-hilbert-thought-experiment/)
+- サーバー選択・PS5連携の注意点：[開服チェックリスト](../day-one-checklist/) ／ [PS5連携・コントローラー＆画質設定](../ps5-cross-save-controller-graphics/)
 - PC版のクラッシュやスマホ黒画面が出たら：[クラッシュ・Fatal Error・黒画面対処法](../crash-error-fixes/)
-- 天井引き継ぎと弾の節約：[ガチャ天井（80/100連）・排出確率ガイド](../gacha-currencies-banners/) ／ [リセマラ解説](../reroll-beginner-banner/)
+- 天井引き継ぎと弾の節約：[レッドローズ引くべき？(1/4)](../red-rose-pull-guide-prep/) ／ [ガチャ天井（80/100連）・排出確率ガイド](../gacha-currencies-banners/) ／ [リセマラ解説](../reroll-beginner-banner/)

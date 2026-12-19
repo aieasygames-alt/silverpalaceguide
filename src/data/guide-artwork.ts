@@ -3,6 +3,11 @@ import type { Locale } from '../lib/i18n';
 
 // Illustrations supply visual context, never evidence for unverified mechanics.
 export const guideArtwork: Record<string, { image: ArtworkId; caption: Record<Locale, string> }> = {
+  'endgame-hilbert-thought-experiment': { image: 'parlour', caption: { en: 'Silver Palace parlour scene. Plan Hilbert’s Hotel roguelike runs, targeted Epiphany farming and Thought Experiment dual-team floors.', ja: '白銀の城の応接室ビジュアル。ヒルベルトホテル・啓示厳選・思考実験（2編成）の進め方を整理しています。' } },
+  'best-teams-f2p-endgame': { image: 'ensemble', caption: { en: 'Silver Palace ensemble artwork. Version 1.0 team archetypes covering F2P Detective MC, Cinderella Ignis, Rex Fulmen and 2-team splits.', ja: '白銀の城の群像ビジュアル。無課金・主人公軸、シンデレラ燃焼軸、レックス電撃軸、思考実験2編成の例です。' } },
+  'ps5-cross-save-controller-graphics': { image: 'skyline', caption: { en: 'Silvernia skyline. Check PS5 email-linking rules, one-time PSN unlink limit, DualSense fixes and UE5 PC graphics settings.', ja: 'シルバニアの街並み。PS5連携・解除1回制限、コントローラー反応不良対策、PC版UE5最適画質設定をまとめています。' } },
+  'rex-tinsley-gratia-build-guide': { image: 'detective', caption: { en: 'Silver Palace action visual. Version 1.0 build guides and combo loop for Standard 5★ core trio Rex, Tinsley and Gratia.', ja: '白銀の城のアクションビジュアル。恒常★5コア3名（レックス・ティンズリー・クラティ）のおすすめ装備と立ち回りです。' } },
+  'red-rose-pull-guide-prep': { image: 'ensemble', caption: { en: 'Silver Palace ensemble artwork. Phase 2 Red Rose (01/04–01/25) banner comparison, kit preview and safe pre-farm checklist.', ja: '白銀の城の群像ビジュアル。第2弾レッドローズ（1/4〜1/25）の引くべき判断・性能予想・事前準備ガイドです。' } },
   'daily-weekly-routine-stamina': { image: 'city', caption: { en: 'Silvernia city streets. Balance Vitality, Free Time, Fame Rank, weekly Case Review bosses and City Property payouts.', ja: 'シルバニアの街並み。戦闘スタミナ・空き時間・名声ランク・週間ボス・不動産の循環を整理しています。' } },
   'cynthia-ii-build-guide': { image: 'cynthia', caption: { en: 'Cynthia II · Moonlit Court artwork. Free 5★ Cynthia II and her signature Motive The Daydream Mystery lead F2P launch teams.', ja: 'シンシア2世「Moonlit Court」ビジュアル。無料配布の★5シンシア2世と専用モーティヴ「白昼夢の謎」の運用ガイドです。' } },
   'puzzles-lockbox-codes': { image: 'parlour', caption: { en: 'Silver Palace parlour scene. Expand staged hints carefully to solve city lockboxes without spoiling story deductions.', ja: '白銀の城の応接室ビジュアル。街中の金庫や謎解きを段階式ヒントでネタバレを避けながら確認できます。' } },

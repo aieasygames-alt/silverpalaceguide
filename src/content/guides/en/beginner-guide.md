@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 global launch live (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 7
-sourceRevision: 7
+updatedAt: '2026-12-19'
+revision: 8
+sourceRevision: 8
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
@@ -102,9 +102,9 @@ A matching name helps you identify the same mechanism; it does not show that a J
 ## Pick your next reference
 
 - **Codes, deadlines & pulls:** [all 7 redeem codes](../redeem-codes/), [186 launch pulls](../launch-rewards/), [Mystery Unveiled (Dec 29)](../mystery-unveiled/), and [v1.0 events & packs](../version-1-events-packs/).
-- **Daily loop & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [tier list & progression](../launch-tier-list-progression/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
+- **Daily loop, teams & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [Hilbert’s Hotel & Thought Experiment](../endgame-hilbert-thought-experiment/), [best v1.0 teams](../best-teams-f2p-endgame/), [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
 - **Combat & terminology:** [combat basics](../combat-basics/), [equipment guide](../equipment-system/), and [English–Japanese glossary](../../tools/glossary/).
-- **Puzzles, cases & support:** [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
+- **Puzzles, cases & support:** [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [PS5 cross-save, controller & PC graphics](../ps5-cross-save-controller-graphics/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
 - **Your local tools:** [field notes](../../exploration/) and [material worksheet](../../tools/material-planner/).
 
 See our [latest post-launch news & hotfix tracker](../development-updates/) for recent patches and Version 1.0 milestones.

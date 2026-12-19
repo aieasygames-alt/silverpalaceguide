@@ -7,10 +7,10 @@ summary: 'Spoiler-safe Silver Palace Challenger’s Lockbox passcode index acros
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 Silvernia lockboxes & Curious Deductions (18 Dec 2026)'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
+gameVersion: 'Version 1.0 Silvernia lockboxes & Curious Deductions (19 Dec 2026)'
+updatedAt: '2026-12-19'
+revision: 3
+sourceRevision: 3
 sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
@@ -52,8 +52,8 @@ Each district block stays closed until you expand it. Check nearby notes, wall t
 <summary>South Church Quarter & North Church Quarter (7 lockboxes)</summary>
 
 - **South Church Quarter — Corner Clinic Garden:** `0322` *(Pattern-Sketched + Corner-Set Note above)*
-- **South Church Quarter — Safe #2:** `0319`
-- **South Church Quarter — Safe #3:** `0617`
+- **South Church Quarter — Safe #2 (Barrel):** `0319`
+- **South Church Quarter — Safe #3 (Painting Gallery):** `0617`
 - **North Church Quarter — Cemetery Safe:** `1748`
 - **North Church Quarter — Warehouse Safe:** `2513`
 - **North Church Quarter — Kitchen Safe:** `4726` *(item-count clue: 4 onions, 7 potatoes, 2 carrots, 6 cabbages)*
@@ -83,9 +83,9 @@ Each district block stays closed until you expand it. Check nearby notes, wall t
 - **Finance Quarter — Special Response Desk Safe:** `8471` *(look underneath the desk from the leather chair side in the back office)*
 - **UMI Branch Quarter — Trade Ledger Safe:** `5263` *(5th day, 2 patrons, 6 ounces, 3 reactors)*
 - **Mineral Branch Block — Safe:** `1120`
-- **Meadow — Math Equation Safe:** `2026`
+- **Meadow — House Safe (Math Equation):** `2026`
 - **Meadow — Safe #2:** `0009`
-- **Meadow — Safe #3:** `4869`
+- **Meadow — Garden Safe:** `4869`
 
 </details>
 
@@ -94,14 +94,16 @@ Each district block stays closed until you expand it. Check nearby notes, wall t
 
 - **Sentinel — Safe #1:** `8432`
 - **Sentinel — Safe #2:** `2193`
-- **Boutique — Safe #1:** `0004`
-- **Boutique — Safe #2:** `3652`
+- **Boutique — Safe #1 (Flower Vase):** `0004` *(2 flower vases in the note room + 2 flower vases in the safe room = `4`)*
+- **Boutique — Safe #2 (Door):** `3652`
 - **First Crown — Safe #1:** `2468`
 - **First Crown — Safe #2:** `0009`
 - **Felix — Safe:** `3842`
 - **Riverside — Safe:** `0421`
 
 </details>
+
+> **Note on `0931`:** If you encountered **`0931`** on community forums or tried guessing it from pattern intuition, note that players report **`0931` is a widely circulated red herring / misread passcode** that fails on standard Silvernia safes. Re-check the nearby note, room object count (such as the **4 flower vases** in Boutique for `0004`), or expand the matching district above instead of retrying `0931`.
 
 ## Curious Deductions: Evidence Board & Restart Deduction tips
 

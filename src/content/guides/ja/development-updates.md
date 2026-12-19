@@ -3,27 +3,29 @@ translationId: development-updates
 locale: ja
 slug: development-updates
 title: '白銀の城の最新情報：1,100万DL記念30連・開服ホットフィックス＆コード期限'
-summary: '『白銀の城』12月18日最新状況：1,100万DL突破記念メール（精査弾×20＋解明弾×10）、12/14〜16の不具合修正パッチ、不正アカウント対処告知、引換コード全7種（SILVERPALACE1214は12/22 00:59 JST終了）を整理。'
+summary: '『白銀の城』12月19日最新状況：Ver.1.0.1.8修正詳細、12/16特別物資（Stabiliser×10）、AMD Adrenalin 26.12.1対応、1,100万DL記念30連、引換コード全7種（SILVERPALACE1214は残り2日）を整理。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: '12月18日Ver.1.0開服後確認・12/14〜16更新＆8月テスト報告'
-updatedAt: '2026-12-18'
-revision: 5
-sourceRevision: 5
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218]
+gameVersion: '12月19日Ver.1.0開服後確認・Ver.1.0.1.8修正＆8月テスト報告'
+updatedAt: '2026-12-19'
+revision: 6
+sourceRevision: 6
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218]
 order: 6
 ---
-**最新の確認：2026年12月18日（Ver.1.0 正式サービス開始後アップデート）。** 12月14日12:00 JSTの全世界同時リリース後、12月15〜17日に**1,100万DL突破記念の限定30連メール配布**（精査弾×20＋解明弾×10）が実施され、12月14〜16日にかけて**約12件の不具合・クラッシュ修正ホットフィックス**および**不正アカウント処分告知**が公開されました。また、有効な引換コードは**全7種**となり、うち結晶1,600個の **`SILVERPALACE1214` は12月22日00:59 JST（残り3日）で終了**します。
+**最新の確認：2026年12月19日（Ver.1.0 正式サービス開始後アップデート）。** 12月14日12:00 JSTの全世界同時リリース後、**1,100万DL突破記念の限定30連メール**（精査弾×20＋解明弾×10）、**12/16特別物資（`Stabiliser×10`）**、**Ver.1.0.1.8ホットフィックス**（マップ・バッグ読み込み高速化ほか約12件）、**不正アカウント処分告知**が順次実施されました。また12月16日には **AMD Adrenalin Edition 26.12.1** の最適化対応も公開されています。有効な引換コードは**全7種**、結晶1,600個の **`SILVERPALACE1214` は12月22日00:59 JST（残り2日）で終了**します。
 
 ## 12月5日の番組で発表されたことは？
 
-| 発表・開服後アップデート | 12月18日時点の状況・ポイント |
+| 発表・開服後アップデート | 12月19日時点の状況・ポイント |
 | --- | --- |
 | **1,100万DL記念メール（12/15〜17）** | **2027/1/25 06:59 JSTまで対象：** **精査弾×20＋解明弾×10**をゲーム内メール配布（メール解放後に遡及受取可・有効期間30日／配布合計は**186連相当**へ） |
-| **開服後ホットフィックス（12/14〜16）** | **順次適用済み：** 重大事件（第4幕第3節「工場」等）の進行不能、Android（Snapdragon 870/865等）のキャラ切替落ち、マップ・バッグ読み込み改善ほか約12件を修正 |
+| **特別物資メール（12/16）** | **Ver.1.1更新前まで対象：** **Stabiliser×10**をメール配布（コード不要・高危機レベル周回まで温存推奨）。[配布まとめ](../launch-rewards/) |
+| **Ver.1.0.1.8 ホットフィックス（12/14〜16）** | **順次適用済み：** マップ・バッグ開閉の読み込み高速化、第4幕第3節「工場」、*Business Expansion*・*All Aboard*・*Mini Enigma Grid Shutdown* 進行不能、Android（Snapdragon 870/865）キャラ切替落ち、12言語テキストほか約12件を修正 |
+| **AMD Adrenalin 26.12.1（12/16）** | **公開済み：** 『白銀の城』向け公式サポート・最適化を追加。[エラー対策](../crash-error-fixes/) ／ [PS5・PC画質設定](../ps5-cross-save-controller-graphics/) |
 | **不正アカウント処分の公開告知（12/16）** | **公式掲載：** 外部不正ツール・バグ悪用アカウントに対するアイテム回収および一時・永久停止措置を公表 |
-| **引換コード（全7種）** | **`SILVERPALACE1214` は12月22日00:59 JST終了（残り3日）**。追加プロモ6種（`JPOOH`、`SP1214`、`SP777`、`SP888`、`SILVERGIFT`、`SILVERPALACESPB`）も確認。[コード一覧](../redeem-codes/) |
+| **引換コード（全7種）** | **`SILVERPALACE1214` は12月22日00:59 JST終了（残り2日）**。追加プロモ6種（`JPOOH`、`SP1214`、`SP777`、`SP888`、`SILVERGIFT`、`SILVERPALACESPB`）も確認。[コード一覧](../redeem-codes/) |
 | **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）開催中：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
 | **開幕ログイン＆Ver.1.0イベント** | **開幕ログイン**（精査弾×10）、**14日間の再演**（★5シンシア2世）、**宵闇の星**、**探偵パス**、**Twitch Drops**（〜1/4）を開催中。[Ver.1.0ショップ特集](../version-1-events-packs/) |
 | **難事件発生＆3,500万人報酬** | **難事件発生**の1回限定受取は**12月29日11:00 JSTまで**（[受取手順](../mystery-unveiled/)）。**3,500万人メール**（★4コーディリア・推理弾×20）配布中（[186連まとめ](../launch-rewards/)） |
@@ -35,7 +37,7 @@ order: 6
 1. キャラ作成前に[サーバー選び・取り返しチェックリスト](../day-one-checklist/)で4つの独立サーバー仕様を確認する。
 2. [難事件発生](../mystery-unveiled/)（〜**12月29日11:00 JST**）と[引換コード全7種](../redeem-codes/)——特に **`SILVERPALACE1214`**（〜**12月22日00:59 JST**）の受け取りを急ぐ。
 3. ゲーム内で**メール機能**と【**街の行事**】を解放し、**1,100万DL記念メール（限定30連）**、**3,500万人特典**、**開幕ログイン（精査弾×10）**、**14日間の再演（★5シンシア2世）**を受け取る。
-4. 起動トラブルがある場合はランチャー／アプリを再起動して**12/14〜16のホットフィックス**を適用し、[クラッシュ・エラー対処法](../crash-error-fixes/)を確認する。
+4. 起動トラブルがある場合はランチャー／アプリを再起動して**Ver.1.0.1.8ホットフィックス**を適用し、[クラッシュ・エラー対処法](../crash-error-fixes/)や[PS5連携・コントローラー＆最適画質設定](../ps5-cross-save-controller-graphics/)を確認してください。序盤を終えたら[ヒルベルトホテル＆思考実験ガイド](../endgame-hilbert-thought-experiment/)もどうぞ。
 
 ## 8月のテスト改善方針アーカイブ
 

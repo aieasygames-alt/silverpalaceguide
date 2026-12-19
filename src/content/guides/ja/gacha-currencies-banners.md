@@ -8,9 +8,9 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 開服後確認（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 6
-sourceRevision: 6
+updatedAt: '2026-12-19'
+revision: 7
+sourceRevision: 7
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-gacha-pity-20261215]
 order: 3.1
 ---
@@ -72,6 +72,6 @@ order: 3.1
 
 ## 最初のガチャにすべて使うべき？
 
-配布だけで**推理弾×110個以上**を入手できるため、希少な**リアクター結晶を恒常ガチャや初心者ガチャ用の「推理弾」に交換するのは避け、限定キャラ用の「精査弾」へ温存する**のが定石です。**シンデレラ**（12/14〜1/4）を引くべきか・おすすめ編成は[シンデレラ評価＆ビルドガイド](../cinderella-build-guide/)、開服環境の比較は[最強キャラTier＆序盤攻略](../launch-tier-list-progression/)と[リセマラ＆初心者ガチャガイド](../reroll-beginner-banner/)をご参照ください。
+配布だけで**推理弾×110個以上**を入手できるため、希少な**リアクター結晶を恒常ガチャや初心者ガチャ用の「推理弾」に交換するのは避け、限定キャラ用の「精査弾」へ温存する**のが定石です。**シンデレラ**（12/14〜1/4）・**レッドローズ**（1/4〜1/25）・**ブンゼン**（1/25〜）の判断には[シンデレラ評価＆ビルドガイド](../cinderella-build-guide/)、[レッドローズ引くべき？＆事前準備](../red-rose-pull-guide-prep/)、[最強キャラTier＆序盤攻略](../launch-tier-list-progression/)、[リセマラ＆初心者ガチャガイド](../reroll-beginner-banner/)をご参照ください。
 
 開始手順やサーバー注意点は[リリース準備](../launch-preparation/)へ。本記事は公式発表（`id=209`/`229`）と開服後の主要メディア実測情報を区別して記載しており、最終的な提供割合はゲーム内の「詳細」表示が優先されます。

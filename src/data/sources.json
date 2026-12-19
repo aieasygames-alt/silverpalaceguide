@@ -838,5 +838,94 @@
     ],
     "limitations": "Secondary launch case walkthrough; spoiler-gated behind collapsible details layers so readers control what they reveal.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-supplies-driver-20261219",
+    "title": "Silver Palace — Ver.1.0.1.8 hotfix notes, Dec 16 Special Supplies & AMD Adrenalin 26.12.1",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa / AMD",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-19",
+    "kind": "official-website",
+    "facts": [
+      "Documents Ver.1.0.1.8 launch hotfix details: faster map/inventory loading transitions, main story Act 4-3 Factory progression fix, side-quest fixes (Business Expansion, All Aboard), Mini Enigma Grid Shutdown puzzle fix, Android Snapdragon 870/865 character-switch crash fix, and 12-language text adjustments.",
+      "Records Dec 16 Special Supplies in-game mail granting Stabiliser ×10 for accounts created with Mail unlocked prior to Version 1.1.",
+      "Records AMD Software: Adrenalin Edition 26.12.1 (released Dec 16, 2026) adding Silver Palace game support and driver optimizations."
+    ],
+    "limitations": "Combines official Elementa post-launch notice summaries and AMD driver release notes; check launcher patch notes and AMD release notes for hardware-specific caveats.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-starlight-keys-20261219",
+    "title": "Silver Palace — Starlight Gleaning Gleamdrift Key curve & low-spender priority",
+    "url": "https://www.reddit.com/r/SilverPalace/",
+    "publisher": "Reddit / Silver Palace Meta / Game8 shop guides",
+    "checkedAt": "2026-12-19",
+    "kind": "community-guide",
+    "facts": [
+      "Documents Starlight Gleaning (宵闇の星, until 2027/01/25) escalating Gleamdrift Key (流光の鍵, 90 Philosopher's Stones per key) draw cost curve: Draw 1 Free, Draw 2: 1 key, Draw 3: 2 keys, Draw 4: 3 keys, Draw 5: 5 keys, Draw 6: 7 keys, Draw 7: 9 keys, scaling to ~72+ keys total (~$100 USD equivalent) to clear all 10 Treasure Eggs.",
+      "Clarifies Night of Enchantment is an outfit for Ashley (Cinderella) and Silverium Pegasus: Nightstride is cosmetic (players receive Silverium Pegasus: Zephyr free via login), informing community consensus prioritizing Truthfinder's Warrant Battle Pass and Grand Opening Pack over cosmetic draws."
+    ],
+    "limitations": "Secondary community breakdown of escalating draw costs and USD equivalents; verify exact step-by-step key costs and regional pricing inside the live Treasure Details rules page before purchasing.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-endgame-modes-20261219",
+    "title": "Silver Palace — Hilbert's Hotel, Thought Experiment, Epiphanies, Catalysts & v1.0 story length",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Game8 / Kamigame / Silver Palace Meta endgame guides",
+    "checkedAt": "2026-12-19",
+    "kind": "community-guide",
+    "facts": [
+      "Documents Hilbert's Hotel (ヒルベルトホテル): unlocked after Chapter 1 Act III Scene II (Trust) and the Riverside commission Business Expansion: Hilbert's Hotel (Crisis Level 26+), 1 Main + 3 Side assist format, 54-node Membership Privileges tree with penalty-free reset, Difficulties I–III (8 rooms) vs IV–VI (12 rooms), ~820 Reactor Crystals / 385,000 Ounces first-clear rewards and 3,000 weekly Merit Points cap.",
+      "Documents Epiphany (啓示) farming via Difficulty IV+ Deluxe Room Check-In Incentives (60 Vitality) and Lv.40 targeted Epiphany boxes, plus Catalyst (触媒) sources (Uncover the Perilous Personage, Mental Breakthrough Advancement Tests, Crisis Level milestones, and regional strong adversaries in Morgue Street, Four Crowns Street and Dayfair Way).",
+      "Documents Thought Experiment (仮想実験 / 思考実験) 10 timed rooms (Ongoing Projects and Brainstorming phases), mandatory two-team (8-character) split starting Room 5, 1,600-crystal Star Ladder, and Version 1.0 main story scope (Prologue + Chapter 1 Burned to Cinders across 18 acts, ~20–25 hours)."
+    ],
+    "limitations": "Secondary launch endgame verification; exact server rewards, drop rates and reset schedules should be confirmed inside the live client.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-teams-builds-20261219",
+    "title": "Silver Palace — Version 1.0 meta teams & Rex, Tinsley, Gratia core builds",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Mobalytics / Icy Veins / Game8 / Kamigame",
+    "checkedAt": "2026-12-19",
+    "kind": "community-guide",
+    "facts": [
+      "Compiles Version 1.0 team archetypes: F2P Launch Core (Detective + Cynthia II + Cordelia + Gratia), Cinderella Ignis (Cinderella + Cynthia II + Cordelia/Red Rose + Gratia), Rex Fulmen Resonance (Rex + Tinsley + Grimm + Gratia), and two-team Thought Experiment splits.",
+      "Documents Rex (5-star Fulmen Striker: The Ordinance Mystery, alt The Doppelganger Mystery / The Stolen Silver Mystery; To Serve and Protect + Thunderous Strike; Skill > Ultimate > Basic > Tactical Assault), Tinsley (5-star Alba Breaker: The Unrecognised Gear Mystery, alt The Cinderella Mystery / The Chivalry Mystery; Centuries of Wisdom + Song of the Paladin), and Gratia (5-star Glacies Guardian: The Chivalry Mystery, alt The Wild Ones Mystery / 4-star The Clever Tricks Mystery; 4-pc City Grime Alliance or Retainer's Code + The Barber of Meadow; Ultimate > Skill > Tactical Assault = Basic)."
+    ],
+    "limitations": "Early launch community consensus; verify exact live tooltip percentages and adjust for duplicate Catalyst non-stacking rules.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-ps5-controller-graphics-20261219",
+    "title": "Silver Palace — PS5 cross-save linking, PSN unlink limit, controller fixes & UE5 graphics settings",
+    "url": "https://www.reddit.com/r/SilverPalaceOfficial/",
+    "publisher": "Reddit r/SilverPalaceOfficial / Silver Palace Lab / Kamigame / GMTreks",
+    "checkedAt": "2026-12-19",
+    "kind": "community-guide",
+    "facts": [
+      "Documents PS5 cross-save requirements: Google/Apple/Facebook/Epic third-party logins cannot sign in directly on PS5; players must bind an email and password on PC/mobile (Settings > Account > User Centre) first, choose Link Elementa Account on PS5 first boot, and match the exact server region (Americas, Asia, Europe, HK-MO-TW). PSN accounts can only be unlinked once.",
+      "Documents base PS5 stuttering in Nightmare Realms vs PS5 Pro, PC DualSense recognition/keymapping complaints, and iOS/Android controller support queries.",
+      "Documents PC UE5 recommended graphics settings (DLSS/FSR/TSR Quality or Balanced, Frame Gen Off, V-Sync Off, Crowd Density Medium/Low, Shadows/GI/Reflections Medium, Volumetric Fog Low, Ray Tracing Off, Motion Blur Off), red/yellow over-saturated lighting bug mitigation, and iOS/iPad 96% loading crashes on 4GB RAM devices (iPhone 12/13, iPad 10th gen)."
+    ],
+    "limitations": "Community troubleshooting and platform-linking reports compiled during launch week; always double-check official Elementa account-link prompts before confirming PSN binding.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-red-rose-prep-20261219",
+    "title": "Silver Palace — Phase 2 Red Rose kit preview, Motive alternatives & Cinderella/Bunsen pull comparison",
+    "url": "https://www.icy-veins.com/silver-palace/",
+    "publisher": "Icy Veins / LDShop / GamsGo / Kamigame / Silver Palace Meta",
+    "checkedAt": "2026-12-19",
+    "kind": "community-guide",
+    "facts": [
+      "Summarizes Phase 2 Red Rose (レッドローズ, 2027/01/04–2027/01/25, The Rose Upon the Rood of Blood / 血染めの聖像に咲くバラ, signature Motive The Bloodbath Mystery / 血の風呂の謎) pre-release kit preview: 5-star Ignis Saviour / off-field Skill and CRIT DMG Support using a petal-and-bloom resource, Ultimate granting team-wide CRIT DMG buff, and passive scaling team Ignis DMG.",
+      "Lists recommended Motive and Implement targets: signature The Bloodbath Mystery, F2P alternatives The Would-Be Adults Mystery / free The Daydream Mystery, and 4-piece The Pre-Argent Light (>150% CRIT DMG team buff threshold), noting community consensus valuing Red Rose's long-term support longevity alongside Cinderella (Phase 1) and Bunsen (Version 1.1, 2027/01/25+).",
+      "Clarifies civilian name Ashley (アシュリー) maps to Cinderella (featured in Starlight Gleaning's Night of Enchantment outfit)."
+    ],
+    "limitations": "Pre-release Phase 2 community preview prior to Red Rose's 4 January 2027 live banner launch; confirm exact live tooltips, numeric scaling and upgrade materials once released.",
+    "assets": "Factual reference only."
   }
 ]

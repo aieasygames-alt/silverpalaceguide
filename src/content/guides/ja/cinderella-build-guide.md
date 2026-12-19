@@ -8,9 +8,9 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 第1弾 開服後評価（2026年12月15日）'
-updatedAt: '2026-12-15'
-revision: 1
-sourceRevision: 1
+updatedAt: '2026-12-19'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-roles-en, official-roles-ja, official-manual1-en, official-manual1-ja, community-gacha-pity-20261215, community-meta-20261215]
 order: 3.4
 ---
@@ -30,7 +30,7 @@ order: 3.4
 ## シンデレラは引くべき？
 
 - **引くメリット：** 必殺技後の強化状態と高いスキル火力により、開幕のストーリー進行から高難易度コンテンツまで幅広く主力を担えます。無料配布の**コーディリア**（燃焼ブレイカー）や**シンシア2世**と噛み合い、課金キャラを複数揃えなくても形になりやすい点が大きな強みです。
-- **温存を考える場合：** 第2弾の**レッドローズ**（`1/4〜1/25`、燃焼系サポーター・サブ火力）や `1/25〜` の**ブンゼン**を狙う場合、精査弾の天井カウントは次回限定ガチャへ引き継がれます。武器（モーティヴ）用の「解明弾」を回す前に、まずキャラ本体の確保と結晶残量を確認しましょう。
+- **温存を考える場合：** 第2弾の**レッドローズ**（`1/4〜1/25`、燃焼系サポーター・サブ火力 → [レッドローズ引くべき？＆事前準備](../red-rose-pull-guide-prep/)）や `1/25〜` の**ブンゼン**を狙う場合、精査弾の天井カウントは次回限定ガチャへ引き継がれます。武器（モーティヴ）用の「解明弾」を回す前に、まずキャラ本体の確保と結晶残量を確認しましょう。
 
 ## おすすめモーティヴ・装備（インプリメント）と優先ステータス
 

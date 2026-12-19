@@ -1,0 +1,225 @@
+---
+import { characterProfiles } from '../lib/character-profiles';
+import { path, type Locale } from '../lib/i18n';
+import { SQUAD_SIZE, SQUAD_TEMPLATES } from '../lib/squad-roster';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const allowedIds = characterProfiles.map((profile) => profile.id);
+const slotIndices = Array.from({ length: SQUAD_SIZE }, (_, index) => index);
+const templateLabels: Record<(typeof SQUAD_TEMPLATES)[number]['id'], string> = en ? {
+  'f2p-split': 'F2P Detective + Rex',
+  'cinderella-split': 'Cinderella + Rex',
+  'red-rose-split': 'Phase 2 Red Rose + Rex',
+} : {
+  'f2p-split': '無課金・主人公＋レックス',
+  'cinderella-split': 'シンデレラ＋レックス',
+  'red-rose-split': '第2弾レッドローズ＋レックス',
+};
+---
+<section class="panel squad-planner" id="squad-planner" data-locale={locale} data-allowed={JSON.stringify(allowedIds)} data-pagefind-ignore aria-label={en ? 'Thought Experiment 2-team roster' : '思考実験 2編成メモ'}>
+  <div class="panel-title">
+    <h2>{en ? 'Thought Experiment 2-team roster (8 slots)' : '思考実験 2編成メモ（8人枠）'}</h2>
+    <span class="pill">{en ? 'LOCAL ONLY' : 'ローカル保存'}</span>
+  </div>
+  <p>{en ? 'Plan two non-overlapping 4-character squads for Thought Experiment Room 5+. This roster saves separately in this browser (shared between EN and JA) and never changes your material worksheet above or guesses upgrade costs.' : '思考実験・第5層以降に必要な重複なしの2編成（合計8人）を手元で整理できます。上の素材計画表とは別枠でこのブラウザーに保存され（英日共有）、育成費用は自動計算しません。'}</p>
+  <div class="squad-templates" aria-label={en ? 'Community starter layouts' : 'コミュニティ推奨のテンプレート'}>
+    <span class="field-label">{en ? 'Quick starter layouts (community consensus)' : 'テンプレートから仮組み（開服後コミュニティ傾向）'}</span>
+    <div class="button-row">
+      {SQUAD_TEMPLATES.map((template) => (
+        <button class="button secondary squad-template-btn" type="button" data-squad-template={template.id}>{templateLabels[template.id]}</button>
+      ))}
+      <button class="text-link" type="button" id="squad-clear">{en ? 'Clear roster' : '編成をクリア'}</button>
+    </div>
+  </div>
+  <div class="squad-grid">
+    <fieldset class="squad-team">
+      <legend>{en ? 'Team A (Ignis / Burst side)' : 'チームA（燃焼・バースト側）'}</legend>
+      {slotIndices.map((index) => (
+        <div class="squad-slot">
+          <label class="field-label" for={`squad-a-${index}`}>{en ? `Slot ${index + 1}` : `枠 ${index + 1}`}</label>
+          <select class="field" id={`squad-a-${index}`} data-team="teamA" data-slot={index}>
+            <option value="">{en ? 'Empty slot' : '未設定'}</option>
+            {characterProfiles.map((profile) => <option value={profile.id}>{profile.name[locale]}</option>)}
+          </select>
+        </div>
+      ))}
+    </fieldset>
+    <fieldset class="squad-team">
+      <legend>{en ? 'Team B (Fulmen / Standard side)' : 'チームB（電撃・恒常側）'}</legend>
+      {slotIndices.map((index) => (
+        <div class="squad-slot">
+          <label class="field-label" for={`squad-b-${index}`}>{en ? `Slot ${index + 1}` : `枠 ${index + 1}`}</label>
+          <select class="field" id={`squad-b-${index}`} data-team="teamB" data-slot={index}>
+            <option value="">{en ? 'Empty slot' : '未設定'}</option>
+            {characterProfiles.map((profile) => <option value={profile.id}>{profile.name[locale]}</option>)}
+          </select>
+        </div>
+      ))}
+    </fieldset>
+  </div>
+  <div class="tool-summary">
+    <span>{en ? 'Assigned characters' : '設定済みキャラ数'}</span>
+    <strong id="squad-total" aria-live="polite">0 / 8</strong>
+  </div>
+  <p class="status-message" id="squad-status" role="status" aria-live="polite"></p>
+  <div class="button-row">
+    <button id="squad-export" class="button secondary" type="button">{en ? 'Export roster' : '編成を書き出す'}</button>
+    <button id="squad-import" class="button secondary" type="button">{en ? 'Import roster' : '編成を読み込む'}</button>
+  </div>
+  <input id="squad-file" type="file" accept="application/json,.json" hidden aria-label={en ? 'Import squad roster file' : '編成ファイルの読み込み'}/>
+  <p class="tiny squad-links">
+    {en ? 'Pairing references: ' : '編成・終盤ガイド：'}
+    <a href={path(locale, 'guides/best-teams-f2p-endgame')}>{en ? 'Best v1.0 teams' : '最強パーティ編成'}</a> ·
+    <a href={path(locale, 'guides/endgame-hilbert-thought-experiment')}>{en ? 'Thought Experiment guide' : '思考実験ガイド'}</a> ·
+    <a href={path(locale, 'guides/red-rose-pull-guide-prep')}>{en ? 'Red Rose pull guide (01/04)' : 'レッドローズ引くべき？(1/4)'}</a>
+  </p>
+</section>
+<script>
+  import { SQUAD_KEY, SQUAD_TEMPLATES, emptySquadRoster, findSquadDuplicate, validateSquadRoster, type SquadRoster } from '../lib/squad-roster';
+  import { readLocal, saveLocal, downloadJSON, parseBackup } from '../lib/local-data';
+
+  const root = document.querySelector<HTMLElement>('#squad-planner');
+  if (root) {
+    const en = root.dataset.locale === 'en';
+    const allowedIds = new Set<string>(JSON.parse(root.dataset.allowed || '[]'));
+    const selects = [...root.querySelectorAll<HTMLSelectElement>('select[data-team]')];
+    const total = root.querySelector<HTMLElement>('#squad-total')!;
+    const status = root.querySelector<HTMLElement>('#squad-status')!;
+    const fileInput = root.querySelector<HTMLInputElement>('#squad-file')!;
+    const labels = en ? {
+      saved: 'Roster saved in this browser. Export a backup to keep a copy.',
+      unavailable: 'Browser storage is unavailable. You can still plan and export this roster.',
+      duplicate: 'Each character can only occupy one slot across Team A and Team B. Reverted duplicate selection.',
+      templateApplied: 'Starter layout applied and saved locally.',
+      cleared: 'Cleared all 8 roster slots.',
+      badFile: 'That file is not a valid Silver Palace 2-team roster. Your current roster has not been changed.',
+      replace: 'Replace your current 2-team roster with the imported file?',
+      clearConfirm: 'Clear all 8 slots in this browser?',
+      recovered: 'Saved roster could not be read. Import a backup or pick a starter layout.',
+    } : {
+      saved: 'このブラウザーに編成を保存しました。書き出しでバックアップを残せます。',
+      unavailable: 'ブラウザーの保存機能を利用できません。画面での編成と書き出しは使えます。',
+      duplicate: '同じキャラはチームA・B全体で1枠のみ配置できます。重複選択を元に戻しました。',
+      templateApplied: 'テンプレートを適用して保存しました。',
+      cleared: '8枠すべての編成をクリアしました。',
+      badFile: '対応する2編成ファイルではありません。現在の編成は変更していません。',
+      replace: '読み込んだファイルで現在の2編成を置き換えますか？',
+      clearConfirm: 'このブラウザーの8枠をすべてクリアしますか？',
+      recovered: '保存された編成を読み取れませんでした。バックアップを読み込むかテンプレートをお選びください。',
+    };
+
+    let roster: SquadRoster = emptySquadRoster();
+    let initialMessage = '';
+    try {
+      const stored = readLocal(SQUAD_KEY);
+      if (stored !== null) roster = validateSquadRoster(stored, allowedIds);
+    } catch {
+      initialMessage = labels.recovered;
+    }
+
+    function render(persist = false, customMessage = '') {
+      for (const select of selects) {
+        const team = select.dataset.team as 'teamA' | 'teamB';
+        const slot = Number(select.dataset.slot);
+        select.value = roster[team][slot] ?? '';
+      }
+      const filled = [...roster.teamA, ...roster.teamB].filter(Boolean).length;
+      total.textContent = `${filled} / 8`;
+      if (persist) {
+        const ok = saveLocal(SQUAD_KEY, roster);
+        status.textContent = customMessage || (ok ? labels.saved : labels.unavailable);
+        if (!ok && customMessage) status.textContent = `${customMessage} ${labels.unavailable}`;
+      } else if (customMessage) {
+        status.textContent = customMessage;
+      }
+    }
+
+    for (const select of selects) {
+      select.addEventListener('change', () => {
+        const team = select.dataset.team as 'teamA' | 'teamB';
+        const slot = Number(select.dataset.slot);
+        const value = select.value === '' ? null : select.value;
+        const nextA = [...roster.teamA];
+        const nextB = [...roster.teamB];
+        if (team === 'teamA') nextA[slot] = value; else nextB[slot] = value;
+        if (findSquadDuplicate(nextA, nextB) !== null) {
+          select.value = roster[team][slot] ?? '';
+          status.textContent = labels.duplicate;
+          return;
+        }
+        try {
+          roster = validateSquadRoster({ type: 'spg-squad-roster', schemaVersion: 1, teamA: nextA, teamB: nextB }, allowedIds);
+          render(true);
+        } catch {
+          select.value = roster[team][slot] ?? '';
+          status.textContent = labels.badFile;
+        }
+      });
+    }
+
+    root.querySelectorAll<HTMLButtonElement>('[data-squad-template]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const template = SQUAD_TEMPLATES.find((entry) => entry.id === button.dataset.squadTemplate);
+        if (!template) return;
+        roster = validateSquadRoster({ type: 'spg-squad-roster', schemaVersion: 1, teamA: [...template.teamA], teamB: [...template.teamB] }, allowedIds);
+        render(true, labels.templateApplied);
+      });
+    });
+
+    root.querySelector('#squad-clear')?.addEventListener('click', () => {
+      if (!window.confirm(labels.clearConfirm)) return;
+      roster = emptySquadRoster();
+      render(true, labels.cleared);
+    });
+
+    root.querySelector('#squad-export')?.addEventListener('click', () => {
+      try {
+        downloadJSON('silver-palace-squad-roster.json', validateSquadRoster(roster, allowedIds));
+      } catch {
+        status.textContent = labels.badFile;
+      }
+    });
+
+    root.querySelector('#squad-import')?.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', async () => {
+      const file = fileInput.files?.[0];
+      if (!file) return;
+      try {
+        const imported = validateSquadRoster(await parseBackup(file), allowedIds);
+        if (window.confirm(labels.replace)) {
+          roster = imported;
+          render(true);
+        }
+      } catch {
+        status.textContent = labels.badFile;
+      } finally {
+        fileInput.value = '';
+      }
+    });
+
+    render(false, initialMessage || labels.saved);
+    if (!initialMessage) {
+      try {
+        const probe = `${SQUAD_KEY}:probe`;
+        localStorage.setItem(probe, '1');
+        localStorage.removeItem(probe);
+      } catch {
+        status.textContent = labels.unavailable;
+      }
+    }
+  }
+</script>
+<style>
+  .squad-planner { margin-top: 28px; }
+  .squad-templates { margin: 18px 0 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .squad-templates .button-row { margin-top: 10px; flex-wrap: wrap; gap: 10px; }
+  .squad-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
+  .squad-team { border: 1px solid var(--line); padding: 16px; margin: 0; background: var(--paper); min-width: 0; }
+  .squad-team legend { font-weight: 700; font-size: 13px; padding: 0 6px; letter-spacing: 0.02em; }
+  .squad-slot { margin-top: 12px; }
+  .squad-slot:first-of-type { margin-top: 6px; }
+  .squad-links { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .squad-links a { color: inherit; }
+  @media (max-width: 720px) { .squad-grid { grid-template-columns: 1fr; } }
+</style>

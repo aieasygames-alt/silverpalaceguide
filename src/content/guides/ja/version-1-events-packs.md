@@ -7,11 +7,11 @@ summary: '開催中のVer.1.0全イベント整理：1,100万DL記念30連、期
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218]
+gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月19日）'
+updatedAt: '2026-12-19'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219]
 order: 3.3
 ---
 **Ver.1.0「燃え尽きた世界」（`2026/12/14 – 2027/01/24`）の正式版では、1,100万DL記念配布や期間限定推理「死者蘇生の謎」、衣装抽選「宵闇の星」、シーズンパス「探偵パス」、21日更新パックがすべて開催中です。** 地域別の販売価格や「宵闇の星」2回目以降の鍵消費数はゲーム内ショップで確認したうえで「賢者の石」を交換してください。
@@ -35,7 +35,8 @@ order: 3.3
 
 - **初回抽選は無料。** 獲得済み報酬は除外されるため、10回引けば全報酬を獲得できます。
 - **2回目以降の通貨：** **流光の鍵**（`Gleamdrift Key`）を使用し、**「賢者の石」×90 ＝「流光の鍵」×1** で交換可能です。
-- **必要数は段階的に増加：** 2回目以降は抽選ごとに流光の鍵の必要数が増えます。各回の正確な消費数はゲーム内のルール画面で確認する形式です。
+- **鍵消費数の段階増加（コミュニティ集計目安）：** 2回目以降は抽選ごとに必要数が増え、海外検証では **1回目無料 → 2回目：1個 → 3回目：2個 → 4回目：3個 → 5回目：5個 → 6回目：7個 → 7回目：9個** と推移し、全10枠コンプには**合計72個以上（約100ドル相当）**が見込まれます。正確な8〜10回目の消費数は必ずゲーム内ルール画面でご確認ください。
+- **見た目枠である点に注意：** 衣装「魔法の夜」は**アシュリー（シンデレラ）**用の衣装で、馬「ノクス」も外観バリエーションです。移動用の馬自体は**「14日間の再演」でシルバー馬「アリゼ」が無料配布**されます。
 
 | # | 公式日本語名 | 公式英語名 |
 | --- | --- | --- |
@@ -73,6 +74,7 @@ order: 3.3
 
 ## 課金や交換の前にゲーム内で確認すべき点
 
+- **無課金・微課金のおすすめ優先度：** コミュニティでは、継続的に結晶・弾・育成素材が手に入る**「探偵パス」**および常設1回限りの**「開幕特典」**（★5「鏡に映る二人の謎」等）が最優先候補と評価されています。「宵闇の星」は外観・趣味枠のため、アシュリー（シンデレラ）の衣装やノクスを天井まで狙う予定がない場合は**初回無料のみ引いて撤退**するのが無難です。
 - **円建て価格と石単価：** 事前お知らせには日本円価格や「賢者の石」1個あたりの単価は記載されていません。
 - **「宵闇の星」後半の鍵消費数：** 無料の1回目を引いたあと、2回目〜10回目でそれぞれ何個の「流光の鍵」が必要になるかをゲーム内ルールで確認してから石を交換してください。
 - **モーティヴの性能比較：** 「鏡に映る二人の謎」および「探偵パスの謎解き集」は、無料配布の**★5「白昼夢の謎」**や**★4「死者蘇生の謎」**とゲーム内性能を見比べたうえで判断してください（[リリース記念特典まとめ](../launch-rewards/) ／ [装備システム解説](../equipment-system/) ／ [日課・週課＆行動記録](../daily-weekly-routine-stamina/)）。

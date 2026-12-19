@@ -7,10 +7,10 @@ summary: '白銀の城（Silver Palace）の街中金庫・謎解き宝箱の暗
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 金庫パスコード＆奇事件の再演ガイド（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 2
-sourceRevision: 2
+gameVersion: 'Ver.1.0 金庫パスコード＆奇事件の再演ガイド（2026年12月19日）'
+updatedAt: '2026-12-19'
+revision: 3
+sourceRevision: 3
 sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
@@ -52,8 +52,8 @@ order: 4.1
 <summary>南部教会区（South Church）・北部教会区（North Church）の金庫</summary>
 
 - **南部教会区 — Corner Clinic庭園：** `0322` *(上記のCorner-Set Note)*
-- **南部教会区 — 金庫2：** `0319`
-- **南部教会区 — 金庫3：** `0617`
+- **南部教会区 — 金庫2（樽 / Barrel）：** `0319`
+- **南部教会区 — 金庫3（絵画ギャラリー）：** `0617`
 - **北部教会区 — 墓地（Cemetery）：** `1748`
 - **北部教会区 — 倉庫（Warehouse）：** `2513`
 - **北部教会区 — キッチン（Kitchen）：** `4726` *(食材個数の手がかり：タマネギ4・ジャガイモ7・ニンジン2・キャベツ6)*
@@ -83,9 +83,9 @@ order: 4.1
 - **ファイナンス — 特別任務対策の金庫：** `8471` *(奥の執務室で革張り椅子側から机の下を覗き込む)*
 - **UMI支社 — 取引台帳の金庫：** `5263` *(5日目・客2名・6オンス・リアクター3)*
 - **ミネラル支社ブロック：** `1120`
-- **Meadow — 数式パズル：** `2026`
+- **Meadow — 家屋内（数式パズル）：** `2026`
 - **Meadow — 金庫2：** `0009`
-- **Meadow — 金庫3：** `4869`
+- **Meadow — 庭園（Garden）：** `4869`
 
 </details>
 
@@ -94,14 +94,16 @@ order: 4.1
 
 - **Sentinel — 1：** `8432`
 - **Sentinel — 2：** `2193`
-- **Boutique — 1：** `0004`
-- **Boutique — 2：** `3652`
+- **Boutique — 1（花瓶 / Flower Vase）：** `0004` *(手紙の部屋に花瓶2つ＋金庫の部屋に花瓶2つ＝計`4`)*
+- **Boutique — 2（ドア / Door）：** `3652`
 - **ファーストクラウン — 1：** `2468`
 - **ファーストクラウン — 2：** `0009`
 - **Felix（フェリックス）：** `3842`
 - **Riverside（リバーサイド）：** `0421`
 
 </details>
+
+> **`0931` という誤答コードに注意：** 海外掲示板などで見かける **`0931`** は、配置パターンからの誤読・引っかかり番号として広まっており、通常の街区金庫では開錠できません。花瓶の総数（Boutique＝`0004`）など現地のオブジェクト数・メモを再確認するか、上記の街区別リストから該当金庫をご確認ください。
 
 ## 「奇事件の再演」捜査ボードと再推理の進め方
 
