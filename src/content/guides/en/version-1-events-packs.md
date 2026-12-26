@@ -2,16 +2,16 @@
 translationId: version-1-events-packs
 locale: en
 slug: version-1-events-packs
-title: 'Silver Palace v1.0 events: Starlight Gleaning, Battle Pass, free gifts & packs'
-summary: 'Live Version 1.0 Silver Palace events & shop breakdown: 11M Welcome Gift (+30 Shots), The Resurrection Mystery (free 4★ Motive), Starlight Gleaning, Truthfinder’s Warrant Battle Pass & packs.'
+title: 'Silver Palace v1.0 events: Starlight Gleaning eggs, Battle Pass Motive box & packs'
+summary: 'Live Version 1.0 Silver Palace events & shop guide: Mysteries of the Truthfinder BP Motive selector, Starlight Gleaning 10 Treasure Eggs (1st free), 11M Gift, The Resurrection Mystery & packs.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Live Version 1.0 events & shop notices (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219]
+gameVersion: 'Live Version 1.0 events & shop notices (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226]
 order: 3.3
 ---
 **Silver Palace Version 1.0 (*Burned to Cinders*, `2026/12/14 – 2027/01/24`) is live across all platforms with free mail campaigns, the limited *The Resurrection Mystery* deduction event, the *Starlight Gleaning* cosmetic draw, *Truthfinder’s Warrant* Battle Pass and rotating 21-day Shot bundles.** Check regional store pricing and escalating key counts in the live shop before spending **Philosopher’s Stones**.
@@ -60,6 +60,8 @@ Published on 11 December (`id=280` EN / `id=281` JA), **Truthfinder’s Warrant*
 | **Free track** | **Traces of Truth** / `真相の探求` | **Simulation Shot ×5** and character enhancement materials |
 | **Paid Tier 1** | **Beacon of Truth** → unlocks **Path of Truth** (`真理の道標` → `真理の追究`) | **Reactor Crystal ×680**, **Judgement Shot ×5**, **Simulation Shot ×2**, **Mysteries of the Truthfinder ×1**, enhancement materials |
 | **Paid Tier 2** | **Vision of Truth** / `真理の青写真` | Instant **+10 Journal Levels**, **Reactor Crystal ×600**, **Truth Seeker Portrait**, **The Ultimate Answer to Truth Frame**, **Golden Crescent S.T.A.T.S Business Card**, **Volume II ×2**, **Crystal Bookmark of Provenance ×2**, **Legacy Cache Crate ×2** |
+
+> **Which Battle Pass Motive should you pick?** See our full side-by-side ranking of all six 4★ Motives inside **Mysteries of the Truthfinder** (Journal Level 30): [Mysteries of the Truthfinder — all 6 Battle Pass 4★ Motives ranked](../battle-pass-motives-guide/).
 
 ## Discount packs: Grand Opening, Verity’s Box & Puzzler’s Box
 

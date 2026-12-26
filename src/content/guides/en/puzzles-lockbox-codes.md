@@ -2,15 +2,15 @@
 translationId: puzzles-lockbox-codes
 locale: en
 slug: puzzles-lockbox-codes
-title: 'Silver Palace lockbox codes (25+ safes): Corner-Set Note (0322) & all districts'
-summary: 'Spoiler-safe Silver Palace Challenger’s Lockbox passcode index across Silvernia districts (~31 chests), including Corner-Set Note (0322), Kitchen, UMI Branch, Central Toroid & Bridgehead.'
+title: 'Silver Palace lockbox codes (31 safes): Corner-Set Note solution & why 0931 fails'
+summary: 'Spoiler-safe Silver Palace Challenger’s Lockbox passcode index for all 31 Silvernia safes—step-by-step Corner-Set Note & Pattern-Sketched Note solution, Corner Clinic, Kitchen, UMI Branch & why 0931 fails.'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 Silvernia lockboxes & Curious Deductions (19 Dec 2026)'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
+gameVersion: 'Version 1.0 Silvernia lockboxes & Curious Deductions (26 Dec 2026)'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
@@ -103,7 +103,9 @@ Each district block stays closed until you expand it. Check nearby notes, wall t
 
 </details>
 
-> **Note on `0931`:** If you encountered **`0931`** on community forums or tried guessing it from pattern intuition, note that players report **`0931` is a widely circulated red herring / misread passcode** that fails on standard Silvernia safes. Re-check the nearby note, room object count (such as the **4 flower vases** in Boutique for `0004`), or expand the matching district above instead of retrying `0931`.
+## Why 0931 fails on Silver Palace safes (red herring FAQ)
+
+If you encountered **`0931`** on community forums or tried entering it from pattern intuition, players confirm **`0931` is a widely circulated red herring / misread passcode** that fails on standard Silvernia safes. Re-check the nearby note or room object count (for example, the **4 flower vases** in Boutique for **`0004`**), or expand the matching district toggle above instead of retrying `0931`.
 
 ## Curious Deductions: Evidence Board & Restart Deduction tips
 

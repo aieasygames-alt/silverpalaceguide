@@ -2,23 +2,23 @@
 translationId: puzzles-lockbox-codes
 locale: ja
 slug: puzzles-lockbox-codes
-title: '白銀の城 金庫（謎解き宝箱）暗証番号・パスコード全街区一覧（0322ほか）'
-summary: '白銀の城（Silver Palace）の街中金庫・謎解き宝箱の暗証番号を街区別にネタバレ配慮の折りたたみ形式で整理。Corner-Set Note（0322）や北部/南部教会区・ファイナンス・リングタワー等を網羅。'
+title: '白銀の城 金庫パスワード・暗証番号一覧（全31箇所）：コーナークリニック＆0931の注意点'
+summary: '白銀の城（Silver Palace）の街中金庫・謎解き宝箱（全31箇所）のパスワード・暗証番号を街区別にネタバレ配慮の折りたたみ形式で整理。コーナークリニック（Corner-Set Note）の解き方と誤答「0931」の注意点も解説。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 金庫パスコード＆奇事件の再演ガイド（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
+gameVersion: 'Ver.1.0 金庫パスコード＆奇事件の再演ガイド（2026年12月26日）'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
 sourceIds: [official-deductions-en, official-deductions-ja, community-puzzles-20261216, community-lockboxes-20261218, community-resurrection-mystery-20261218]
 order: 4.1
 ---
 **街探索の金庫（謎解き宝箱・全約31箇所）や「奇事件の再演」で手がかりが繋がらないときは、以下の折りたたみヒント・暗証番号一覧をご利用ください。** まずは `Corner-Set Note`（`0322`）の解き方を確認し、必要な街区だけを開いて入力できます（先頭の `0` は省略せず入力／一部は事前のピッキングや電源ギミック解除が必要です）。
 
-## The Corner Clinic 庭園の金庫パスコード（Corner-Set Note）
+## コーナークリニック（The Corner Clinic／コーナー診療所）庭園の金庫パスコード
 
-- **場所：** South Church Quarter（南部教会区）の **The Corner Clinic（コーナー診療所）** 付近の庭園エリアにある4桁のチャレンジロックボックス（Challenger's Lockbox）。
+- **場所：** South Church Quarter（南部教会区）の **コーナークリニック（The Corner Clinic／コーナー診療所）** 付近の庭園エリアにある4桁のチャレンジロックボックス（Challenger's Lockbox）。
 - **手がかり資料：** 近くにある **Pattern-Sketched Note**（記号の数値グリッド表）と **Corner-Set Note**（丸で囲まれた2つのイラスト4組が縦に並んだメモ）の2点をあわせて読み解きます。
 
 <details>
@@ -51,7 +51,7 @@ order: 4.1
 <details>
 <summary>南部教会区（South Church）・北部教会区（North Church）の金庫</summary>
 
-- **南部教会区 — Corner Clinic庭園：** `0322` *(上記のCorner-Set Note)*
+- **南部教会区 — コーナークリニック（Corner Clinic）庭園：** `0322` *(上記のCorner-Set Note)*
 - **南部教会区 — 金庫2（樽 / Barrel）：** `0319`
 - **南部教会区 — 金庫3（絵画ギャラリー）：** `0617`
 - **北部教会区 — 墓地（Cemetery）：** `1748`
@@ -103,7 +103,9 @@ order: 4.1
 
 </details>
 
-> **`0931` という誤答コードに注意：** 海外掲示板などで見かける **`0931`** は、配置パターンからの誤読・引っかかり番号として広まっており、通常の街区金庫では開錠できません。花瓶の総数（Boutique＝`0004`）など現地のオブジェクト数・メモを再確認するか、上記の街区別リストから該当金庫をご確認ください。
+## 誤答パスワード「0931」で金庫が開かない理由
+
+海外掲示板や検索候補で見かける **`0931`** は、配置パターンからの誤読・引っかかり番号として広まっており、通常の街区金庫では開錠できません。花瓶の総数（Boutique＝**`0004`**）など現地のオブジェクト数やメモを再確認するか、上記の街区別リストを開いて該当金庫の正しいパスワード・暗証番号をご確認ください。
 
 ## 「奇事件の再演」捜査ボードと再推理の進め方
 

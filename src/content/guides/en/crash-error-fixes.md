@@ -2,15 +2,15 @@
 translationId: crash-error-fixes
 locale: en
 slug: crash-error-fixes
-title: 'Silver Palace crash fixes: UE Fatal Error, 60% stuck & black screen'
-summary: 'Fix Silver Palace launch crashes: UE-SilverPalace Fatal Error (PipelineStateCache.cpp) at 60%/80%, GetClockCalibration failed on AMD Ryzen/laptops, launcher Quick Fix and mobile black screens.'
+title: 'Silver Palace crash fixes: won’t launch, Fatal Error, screen glitching & Ver.1.0.1.21'
+summary: 'Fix Silver Palace crashes, won’t launch, UE-SilverPalace Fatal Error (PipelineStateCache.cpp), screen glitching, 60%/80% stuck, AMD 26.12.1 / Ryzen GPU errors and mobile black screens.'
 category: preparation
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 launch troubleshooting, Ver.1.0.1.21 & AMD 26.12.1 (26 Dec 2026)'
 updatedAt: '2026-12-26'
-revision: 4
-sourceRevision: 4
+revision: 5
+sourceRevision: 5
 sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.2
 ---
@@ -24,8 +24,9 @@ order: 2.2
 | **`D3D12Submission.cpp` / `GetClockCalibration failed`** | Dual-GPU laptop / AMD Ryzen iGPU mismatch | Set `Silver PalaceClient-Win64-Shipping.exe` to **High Performance** in Windows Graphics Settings |
 | **PC “Failed to decompress game” or download stall** | Leftover *Dichotomy* beta build or damaged launcher cache | Uninstall old beta completely; run **Game Settings → More Actions → Delete Download Cache** |
 | **PC HDD performance warning** | Installed on a mechanical drive | Reinstall onto an **SSD with 115 GB+ free space** |
-| **Bright red/yellow over-saturated lighting glitch** | UE5 shader/lighting blowout on High/Ultra presets | Drop graphics preset to **Performance / Low** and disable Ray Tracing ([full UE5 settings table](../ps5-cross-save-controller-graphics/)) |
+| **Bright red/yellow screen glitching or over-saturated lighting** | UE5 shader/lighting blowout on High/Ultra presets | Update to **`Ver.1.0.1.21`**, drop preset to **Performance / Low**, disable Ray Tracing ([full UE5 settings table](../ps5-cross-save-controller-graphics/)) |
 | **iOS / iPad 96% loading or post-prologue crash** | Memory limit (**4 GB RAM** devices: iPhone 12/13, iPad 10th gen) | Close background apps, free **40 GB+** storage, lower graphics; devices below 6 GB RAM frequently hit UE5 memory crashes |
+| **Won’t launch / instant mobile crash** | Thermal throttling, low memory, or stale client build | Restart device, update via App Store / Google Play, clear background apps, or switch via cross-save |
 | **Android black screen on startup** | Outdated Google Play Store framework | Update **Google Play Store app to v50.x+** and verify **35 GB+ free storage** |
 
 ## How to fix UE-SilverPalace Fatal Error and 60% loading crashes

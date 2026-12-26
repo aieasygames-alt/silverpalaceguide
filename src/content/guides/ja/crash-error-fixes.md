@@ -2,15 +2,15 @@
 translationId: crash-error-fixes
 locale: ja
 slug: crash-error-fixes
-title: '白銀の城 クラッシュ・Fatal Error・60%停止・黒画面の対処法'
-summary: '白銀の城（Silver Palace）のPC版UE-SilverPalace Fatal Error、60%・80%ローディング停止、RyzenノートPCのGetClockCalibrationエラー、スマホ黒画面の対処法を整理。'
+title: '白銀の城 落ちる・起動しない・Fatal Error・スマホ黒画面の対処法（Ver.1.0.1.21）'
+summary: '白銀の城（Silver Palace）が落ちる・開けない・起動しない時の対処法。PC版UE-SilverPalace Fatal Error、60%・80%停止、RyzenノートGPU設定、スマホ落ちる／黒画面、Ver.1.0.1.21＆AMD 26.12.1対応を整理。'
 category: preparation
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 開服後トラブル対処・Ver.1.0.1.21＆AMD 26.12.1対応（2026年12月26日）'
 updatedAt: '2026-12-26'
-revision: 4
-sourceRevision: 4
+revision: 5
+sourceRevision: 5
 sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.2
 ---
@@ -26,6 +26,7 @@ order: 2.2
 | **PC版でHDD警告が出る** | 機械式HDDにインストールされている | **115GB以上の空きがあるSSD**へ再導入 |
 | **赤・黄色の過飽和ライティング／白飛び表示** | 高・最高プリセットでのUE5ライティング不具合 | 画質プリセットを**パフォーマンス／低**へ下げ、レイトレーシングをオフ（[最適画質設定表](../ps5-cross-save-controller-graphics/)） |
 | **iOS / iPad の96%停止・序章直後落ち** | メモリ不足（**RAM 4GB**機：iPhone 12/13、iPad第10世代等） | 背景アプリ終了＋空き容量**40GB以上**＋最低画質へ変更（RAM 6GB未満はUE5負荷で落ちやすい報告多数） |
+| **スマホで落ちる・開けない・強制終了** | 発熱・バックグラウンドメモリ圧迫・キャッシュ破損 | 端末再起動、空き容量確保（iOS 40GB+ / Android 35GB+）、画質「低」固定。改善しない場合はPC/PS5連携を検討 |
 | **Android 起動時の長時間黒画面** | Google Play ストアのバージョンが古い | **Google Play ストアを v50.x 以上**へ更新（空き容量 **35GB以上**確保） |
 
 ## UE-SilverPalace Fatal Error・60%ローディング停止の対処法

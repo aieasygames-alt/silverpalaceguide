@@ -2,15 +2,15 @@
 translationId: official-support-streaming-rules
 locale: ja
 slug: official-support-streaming-rules
-title: '白銀の城 公式お問い合わせ窓口・サポート＆配信・二次創作規約まとめ'
-summary: '『白銀の城』公式カスタマーサポート（service_global@elementagames.com・PCランチャーのPlayer Support）への連絡方法と、Elementa公式の配信・二次創作ガイドラインを整理。'
+title: '白銀の城 公式お問い合わせ・サポート窓口＆配信ガイドライン・規約（収益化/ネタバレ）'
+summary: '『白銀の城』公式お問い合わせ窓口（service_global@elementagames.com・Player Support）と、Elementa公式の配信ガイドライン・配信規約・二次創作ルール（個人配信・収益化・ベータNDAの境界）を整理。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '公式配信・二次創作ガイドライン＆サポート案内（2026年12月16日確認）'
-updatedAt: '2026-12-16'
-revision: 1
-sourceRevision: 1
+gameVersion: '公式配信・二次創作ガイドライン＆サポート案内（2026年12月26日確認）'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-streaming-support-20261216, official-faq-en, official-faq-ja, official-fairplay-en, official-fairplay-ja]
 order: 2.5
 ---
@@ -33,6 +33,7 @@ Elementaが公開している[『白銀の城』配信・二次創作ガイド�
 - **個人による非営利の配信・投稿・二次創作は原則許可：** 正式サービス版のプレイ動画投稿、ライブ配信、ファンアート等の二次創作は、公式ガイドラインおよび公序良俗の範囲内で自由に行えます。
 - **過去テスト版のNDAとは別扱い：** 過去のクローズドベータテスト（秘密保持契約対象）の未公開禁止ルールは、正式版の配信ガイドラインとは区別されます。
 - **法人・商用利用は事前相談が必要：** ガイドラインの範囲を超える企業・商用利用については、公式のお問い合わせ窓口への確認が必要です。
+- **収益化・ネタバレ配慮は最新の公式本文を確認：** 個人による非営利の配信・動画投稿は `id=68` で原則許可されていますが、配信プラットフォームの収益化条件やストーリー核心のネタバレ表記については、投稿前に最新の[公式ガイドライン（`id=68`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=68)本文をご確認ください。
 - **アカウント共有・譲渡・売買は禁止（`id=162`）：** [運営の公平性に関するご案内](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=162)により、アカウントの共有・貸与・売買は規約違反となります。
 
 ## 問い合わせ前によくある確認ページ

@@ -988,5 +988,35 @@
     ],
     "limitations": "Secondary community guides and pre-release v1.1 previews; confirm exact in-game tooltips, drop pools and quest markers in the live client.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "community-bp-motives-20261226",
+    "title": "Silver Palace — Truthfinder's Warrant (Mysteries of the Truthfinder) 6 Battle Pass 4★ Motives comparison",
+    "url": "https://game8.jp/silverpalace/",
+    "publisher": "Game8 / Kamigame / AllThings.How / Silvernia.dev / Mobalytics",
+    "checkedAt": "2026-12-26",
+    "kind": "community-guide",
+    "facts": [
+      "Documents the six exclusive 4-star Motives selectable from Mysteries of the Truthfinder (探偵パスの謎解き集) at Journal Level 30 on the paid Path of Truth track (真理の道標 → 真理の追究) of Truthfinder's Warrant (探偵パス), covering one Motive per Narrative Identity.",
+      "Lists each Motive's EN/JA name, Narrative Identity and effect focus: The Undying Flesh Mystery (朽ちぬ肉体の謎, Outlaw/無法者, ATK% + 20s Skill DMG boost), The Entwined Fates Mystery (生死不可分の謎, Guardian/守護者, ATK% + 20s Tactical Assault DMG boost), The Empty Armour Mystery (空っぽの鎧の謎, Saviour/救世者, Ult Charge Efficiency + stacks-based ATK buff for Tactical Assault allies), The Bygone Saint Mystery (昔日の聖人の謎, Victim/亡者, healing synergy & team ATK boost), The Soulless Mystery (魂なき者の謎, Witness/証人, Ult Charge Efficiency + modest team ATK buff reported around max 5% at base), and The Hunted Hunter Mystery (包囲者の謎, Hero/英雄, ATK% + short 5s Basic Attack DMG boost)."
+    ],
+    "limitations": "Community weapon ranking compiled from Version 1.0 release guides; verify exact numeric percentages and refinement scaling inside the live client before opening the selector box.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-freetime-publishing-20261226",
+    "title": "Silver Palace — Publishing (発行), Free Time (空き時間), Mind Nodes & Detective rename steps",
+    "url": "https://kamigame.jp/silverpalace/",
+    "publisher": "Kamigame / AppMedia / Game8 / Tooltip.gg / GMTreks",
+    "checkedAt": "2026-12-26",
+    "kind": "community-guide",
+    "facts": [
+      "Publishing (発行 / newspaper layout) lets players place 4 usable news articles collected from Detective Agency and citizen side commissions to publish 1 issue per day for 20,000 Antique Coins (アンティークコイン); Publishing consumes 0 Free Time (空き時間消費なし) and articles are consumed upon printing.",
+      "Free Time (空き時間) caps at 300 and regenerates at 1 point per 24 minutes. Antique Coin sinks include Scarlet Gambit (レッドヴァイン・カード), Royal Equestrian Tournament / Horse Racing (王室馬術大会, ~25 pt), High-Risk Target (高リスクターゲット, ~20 pt) and Coffeehouse (コーヒー工房 / Theory & Practice) for quick daily 10-point clears.",
+      "Mind Nodes (マインドノード, commonly searched as マインドノート) are Silvernia fast-travel waypoints unlocked by visiting and interacting with each node on foot.",
+      "To change the Detective's player-chosen name: open the in-game Menu → S.T.A.T.S Business Card (事務所の名刺 / player profile) → edit icon next to name → confirm (subject to character limits and a 72-hour cooldown; gender and appearance remain permanently locked)."
+    ],
+    "limitations": "Launch-week community guides; exact Antique Coin payouts per Free Time mode and UI labels may be tuned in future patches.",
+    "assets": "Factual reference only."
   }
 ]

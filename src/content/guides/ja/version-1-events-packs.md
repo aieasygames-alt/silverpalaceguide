@@ -2,16 +2,16 @@
 translationId: version-1-events-packs
 locale: ja
 slug: version-1-events-packs
-title: '白銀の城 Ver.1.0イベント「宵闇の星」・探偵パス・1,100万DL・死者蘇生・お得パックまとめ'
-summary: '開催中のVer.1.0全イベント整理：1,100万DL記念30連、期間限定「死者蘇生の謎」（無料★4モーティヴ）、「宵闇の星」（初回無料）、探偵パス、開幕特典＆21日更新パックを網羅。'
+title: '白銀の城 探偵パスの謎解き集・宵闇の星（イースターエッグ）・Ver.1.0イベント＆お得パック'
+summary: 'Ver.1.0イベント＆ショップまとめ：探偵パス「探偵パスの謎解き集」おすすめ選び方、「宵闇の星」全10個イースターエッグ（初回無料）、1,100万DL30連、死者蘇生、開幕特典＆21日パックを網羅。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219]
+gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月26日）'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226]
 order: 3.3
 ---
 **Ver.1.0「燃え尽きた世界」（`2026/12/14 – 2027/01/24`）の正式版では、1,100万DL記念配布や期間限定推理「死者蘇生の謎」、衣装抽選「宵闇の星」、シーズンパス「探偵パス」、21日更新パックがすべて開催中です。** 地域別の販売価格や「宵闇の星」2回目以降の鍵消費数はゲーム内ショップで確認したうえで「賢者の石」を交換してください。
@@ -29,7 +29,7 @@ order: 3.3
 | **開幕特典**（`id=269`） | **常設販売**（購入上限1回） | 3日間のログイン形式で **★5モーティヴ「鏡に映る二人の謎」**、結晶×160、推理弾×1 |
 | **真相究明の箱 / 真実解明の箱**（`id=269`） | 開催中 ～ **2027/1/25 6:59:59（JST）** | **21日ごとにリセット**（各期間1回まで）。**精査弾×10** または **解明弾×10**＋オンス×10,000 |
 
-## 「宵闇の星」：初回無料・全10種の報酬と交換レート
+## 「宵闇の星」：イースターエッグ全10個・初回無料と交換レート
 
 12月12日公開の[「宵闇の星」について（`id=305`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=305)では、10個の「イースターエッグ」から重複なしで獲得する仕様が発表されています（期限：**2027年1月25日6:59:59 JST**）。
 
@@ -60,6 +60,8 @@ order: 3.3
 | **無料枠** | **真相の探求**（`Traces of Truth`） | **「推理弾」×5**、育成アイテムなど |
 | **有料パス 1** | **真理の道標** → **真理の追究**（`Beacon of Truth` / `Path of Truth`） | **「リアクター結晶」×680**、**「精査弾」×5**、**「推理弾」×2**、**「探偵パスの謎解き集」×1**、育成アイテムなど |
 | **有料パス 2** | **真理の青写真**（`Vision of Truth`） | 購入即時に**行動レベル＋10**、**「リアクター結晶」×600**、アイコン「真理の探求者」、フレーム「真理の終着点」、名刺「黄金の新月」、上級×2、起源の結晶しおり×2、伝承の宝箱×2 |
+
+> **どれを選ぶべき？** 「真理の追究」行動レベル30で手に入る選択箱 **「探偵パスの謎解き集」** の全6種★4モーティヴ比較・おすすめランキングは、[探偵パスの謎解き集（全6種★4モーティヴ）おすすめランキング＆比較](../battle-pass-motives-guide/)で詳しく解説しています。
 
 ## お得パック：開幕特典・真相究明の箱・真実解明の箱
 

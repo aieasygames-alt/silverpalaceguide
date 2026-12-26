@@ -2,16 +2,16 @@
 translationId: ps5-cross-save-controller-graphics
 locale: ja
 slug: ps5-cross-save-controller-graphics
-title: '白銀の城 PS5連携・解除ルール、コントローラー反応しない対処＆PC最適画質設定'
-summary: 'PS5初回起動前に必須のメール連携とPSN解除1回制限、PS5リセマラの注意点、PC/スマホでコントローラーが反応しない時の対処、街の重さ・過飽和バグを抑えるUE5最適画質設定を解説。'
+title: '白銀の城 PS5連携・解除（アカウント削除注意）＆コントローラー反応しない対処・PC画質設定'
+summary: 'PS5初回起動前のメール連携・PSN連携解除（1回制限・アカウント削除との違い）、PC/PS5/スマホでコントローラーが反応しない時の対処、Ver.1.0.1.21のPS5修正＆PC版UE5最適画質設定を解説。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 プラットフォーム・画質設定ガイド（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-supplies-driver-20261219, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
+gameVersion: 'Ver.1.0.1.21 プラットフォーム・画質設定ガイド（2026年12月26日）'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.25
 ---
 **PS5版『白銀の城』を初めて起動する前に、必ずPC・スマホ側で「メールアドレス＋パスワード」を紐づけてください。Google・Apple ID・Facebook・EpicログインはPS5へ直接入力できず、PSNアカウントの連携解除は「原則1回限り」です。** 本ガイドでは、PS5クロスセーブ手順、**コントローラーが反応しない問題**の対処法、街探索のカクつきを抑える**PC版UE5最適画質設定**を整理します。
@@ -31,6 +31,10 @@ order: 2.25
 - **PS5リセマラ・アカウント削除は非推奨：** プロローグが40〜60分と長く、解除制限も厳しいため、PS5でのリセマラは現実的ではありません（[リセマラ＆初心者50連ガイド](../reroll-beginner-banner/)）。
 
 ## コントローラーが反応しない時の対処（PC・スマホ・PS5）
+
+> **Ver.1.0.1.21（12/24）修正済み：** PS5版の**画面ちらつき**および**ボタン表示が消える不具合**がパッチで修正されています。まずクライアントを再起動し最新版を適用してください。
+
+**コントローラーが反応しない時のチェック順：**
 
 - **PC版でDualSense / PS5コントローラーが反応しない：** Steamが裏で起動している場合は終了して入力競合を止め、**ゲーム起動前にUSB有線接続**してから**公式ランチャー / Epic Games Store**経由で立ち上げてください。
 - **ボタン表示のズレ・キー設定制限：** Ver.1.0初期はPC版DualSenseのネイティブ表示・キーコンフィグ周りが一部制限されており、外部の非公式改変ツール導入は不正対策（12/16処分告知）に抵触する恐れがあるため避けてください。

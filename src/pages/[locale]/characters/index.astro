@@ -16,8 +16,29 @@ const locale = Astro.params.locale as Locale;
 const en = locale === 'en';
 const other = en ? 'ja' : 'en';
 const detective = characterProfiles.find((profile) => profile.id === 'detective')!;
-const title = en ? 'Silver Palace characters list: all 22 names, Detective & voice actors' : '白銀の城 キャラ一覧・全20名プロフィール＆主人公（探偵）まとめ';
-const description = en ? 'All 22 Silver Palace characters including Detective (Hugin/Munin JP CVs), Bunsen, official titles, equipment notes and side-by-side comparison tool in EN & JA.' : '白銀の城（Silver Palace）の登場キャラ全20名と主人公「探偵」の英日公式名・称号・装備・人物像を一覧で比較・検索できます。';
+const title = en ? 'Silver Palace characters list: all 22 EN/JA names, ages, Detective & CVs' : '白銀の城 キャラ一覧・全22名（英日名・年齢/設定・CV＆主人公まとめ）';
+const description = en ? 'All 22 Silver Palace characters: EN/JA official name mapping (Alf = フウ, Gratia = クラティ), official age & profile notes, Detective Hugin/Munin CVs & Bunsen.' : '白銀の城（Silver Palace）の全22名（フウ＝Alf等の英日名対照・公式年齢/設定メモ・主人公フギン/ムニンCV・ブンゼン）を一覧で検索・比較できます。';
+const ageNotes: Record<string, { en: string; ja: string }> = {
+  detective: { en: 'Age undisclosed · returns after 3 yrs (Hugin / Munin in live client)', ja: '公式未公開（3年ぶりに帰還／実機ではフギン・ムニン）' },
+  'cynthia-ii': { en: 'Age undisclosed · described as “young aristocrat”', ja: '公式未公開（紹介では「若い令嬢」）' },
+  rex: { en: 'Age undisclosed · described as “young superintendent”', ja: '公式未公開（紹介では「若き監察官」）' },
+  grimm: { en: 'Age undisclosed · described as “young journalist”', ja: '公式未公開（紹介では「若い記者」）' },
+  'captain-kaboom': { en: 'Age undisclosed · Kaboom Team described as children', ja: '公式未公開（クランク隊は「子どもたち」と紹介）' },
+};
+const nameAgeRows = [
+  ...characterProfiles.map((profile) => ({
+    ja: profile.name.ja,
+    en: profile.name.en,
+    epithet: profile.titles[locale].join(' / '),
+    note: ageNotes[profile.id]?.[locale] ?? (en ? 'Exact age not disclosed in official /roles' : '公式未公開（/roles に数値記載なし）'),
+  })),
+  {
+    ja: 'ブンゼン・始末屋',
+    en: 'Bunsen (Sanitiser)',
+    epithet: en ? 'Twilight Morningstar' : 'トワイライト・モーニングスター',
+    note: en ? 'Body frozen at 12 (mentally far older · v1.1 Jan 25)' : '外見は12歳のまま固定（実年齢は遥かに年上／1月25日実装予定）',
+  },
+];
 const pageUrl = canonicalUrl(path(locale, 'characters'));
 const jsonLd = collectionGraphJsonLd({
   locale,
@@ -50,7 +71,7 @@ const jsonLd = collectionGraphJsonLd({
       <div>
         <h3>{en ? 'What is the Detective’s name?' : '探偵の名前は？'}</h3>
         <p>{en ? 'The checked official introductions name the protagonist “Detective” in English and “探偵” in Japanese. They do not establish a separate personal name. The two displayed titles are:' : '確認した公式紹介では、主人公は日本語で「探偵」、英語で「Detective」と表記されています。別の個人名は、この紹介からは確認できません。掲載されている2つの称号は次のとおりです。'}</p>
-        <p>{en ? 'Looking for Hugin or Munin? Those personal names are not established by the official introductions checked for this archive. Before choosing a portrait in the launch client, read the displayed name and any selection rules; the profiles do not confirm whether the choice can later be changed.' : 'HuginやMuninという名前を探している方へ。この資料集で確認した公式紹介では、その個人名は確認できません。正式版で姿を選ぶ際は、表示名と選択時の説明を確認してください。後から変更できるかどうかも、人物紹介だけではわかりません。'}</p>
+        <p>{en ? 'On Elementa’s public website (/roles), both cards still display only “Detective” (“探偵”). In the live Version 1.0 client, the male and female forms appear as Hugin (フギン) and Munin (ムニン): your player-chosen name can be changed later (72-hour cooldown via S.T.A.T.S Business Card), while gender and appearance remain permanently locked.' : '公式サイト（/roles）では両方とも「探偵（Detective）」表記のままですが、正式版ゲーム内では男性がフギン、女性がムニンとして扱われます。プレイヤーが入力した名前は後から変更可能（事務所の名刺／72時間制限）ですが、選んだ性別・見た目は後から変更できません。'}</p>
         <dl class="identity-names">{detective.titles.en.map((title, index) => <div><dt lang="en">{title}</dt><dd lang="ja">{detective.titles.ja[index]}</dd></div>)}</dl>
         <p class="tiny">{en ? 'These are official epithets. The shared biography and two portraits do not establish different skills or two separate playable roster slots.' : 'これらは公式の称号です。共通の背景紹介と2つの姿だけでは、性能の違いや、別々のプレイ可能枠であることまでは判断できません。'}</p>
       </div>
@@ -81,6 +102,32 @@ const jsonLd = collectionGraphJsonLd({
     </div>
     <p id="roster-empty" class="notice" hidden>{en ? 'No match. Try an English or Japanese name, or clear your search.' : '一致する人物がいません。英語名・日本語名で試すか、検索欄を空にしてください。'}</p>
     <noscript><p class="notice">{en ? 'All dossiers are shown. Enable JavaScript to filter them by name.' : 'すべての資料を表示しています。名前での絞り込みにはJavaScriptが必要です。'}</p></noscript>
+    <section class="roster-next panel" id="name-age-reference">
+      <h2>{en ? 'Official EN/JA names & age notes (quick reference)' : 'キャラクター英日名対照・公式年齢＆設定メモ一覧'}</h2>
+      <p>{en ? 'Elementa’s official /roles introductions do not publish numeric ages for most characters—so we omit unverified fan guesses. Confirmed details include Bunsen (appearance frozen at 12 while mentally far older), the Detective (returning after 3 years), and “young” labels for Cynthia II, Rex and Grimm. Use this table to cross-check non-obvious EN/JA pairs such as Alf = フウ, Gratia = クラティ, Bentham = ベリンダ, Firtho = ファソ, Skink = ブルータング and Captain Kaboom = クランク隊長.' : 'Elementa公式サイト（/roles）では大半のキャラの具体的な数値年齢が未公開のため、当サイトでは根拠のない推測年齢を載せていません。公式紹介で確認できるのは、ブンゼン（外見12歳固定・実年齢は遥かに年上）、探偵（3年ぶりに帰還）、シンシア2世・レックス・グリム（「若い」等の記述）などです。フウ＝Alf、クラティ＝Gratia、ベリンダ＝Bentham、ファソ＝Firtho、ブルータング＝Skink、クランク隊長＝Captain Kaboom などの英日対照確認にもご活用ください。'}</p>
+      <div class="table-wrap">
+        <table class="name-age-table">
+          <thead>
+            <tr>
+              <th>{en ? 'Japanese Name' : '日本語名'}</th>
+              <th>{en ? 'English Name' : '英語名'}</th>
+              <th>{en ? 'Official Epithet' : '公式の称号'}</th>
+              <th>{en ? 'Official Age / Setting Note' : '公式年齢・設定メモ'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {nameAgeRows.map((row) => (
+              <tr>
+                <td lang="ja">{row.ja}</td>
+                <td lang="en">{row.en}</td>
+                <td>{row.epithet}</td>
+                <td>{row.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
     <section class="roster-next panel" id="voice-actors">
       <h2>{en ? 'Voice actors (CV / VA) & newly added 22nd character: Bunsen' : '担当声優（CV）の確認状況＆22人目の公式キャラ「ブンゼン」'}</h2>
       <p>{en ? 'On Elementa’s public website (/en-us/roles and /ja-jp/roles), voice actor credits are still omitted across the 22 character cards. In the live Version 1.0 release client, launch guides report Japanese Detective cast credits as Hugin (男主人公 / フギン): Yusuke Kobayashi (小林裕介) and Munin (女主人公 / ムニン): Ikumi Hasegawa (長谷川育美); full English & Japanese cast tables for the remaining roster await direct in-game profile verification.' : '公式サイトの人物紹介ページでは依然として担当声優（CV）一覧が未掲載ですが、正式リリース版の攻略情報では主人公「探偵」の日本語ボイスとして フギン＝小林裕介さん、ムニン＝長谷川育美さん が確認されています。他キャラクターの英日CV一覧もゲーム内図鑑の確認にあわせて順次追記します。'}</p>
@@ -91,6 +138,12 @@ const jsonLd = collectionGraphJsonLd({
     <div class="button-row" style="margin-bottom:30px"><a class="text-link" href={`${path(locale, 'tools/character-compare')}#team-planning`}>{en ? 'What can these profiles tell us about teams? →' : '人物紹介から編成についてわかることは？ →'}</a><a class="text-link" href={path(locale, 'guides/combat-basics')}>{en ? 'Read the announced combat mechanics →' : '発表済みの戦闘システムを読む →'}</a><a class="text-link" href={path(locale, 'tools/glossary')}>{en ? 'Look up English and Japanese terms →' : '英日用語を調べる →'}</a></div><SourceList locale={locale} ids={['official-roles-en', 'official-roles-ja', 'lorin-en-20261206', 'official-roles-20261212', 'official-site-20261214', 'community-protagonist-20261216', 'official-calendar-en', 'official-calendar-ja']}/>
   </div>
 </Base>
+<style>
+  .table-wrap { overflow-x: auto; margin-top: 16px; }
+  .name-age-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.6; }
+  .name-age-table th, .name-age-table td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  .name-age-table th { font-weight: 600; white-space: nowrap; }
+</style>
 <script>
   const input = document.querySelector<HTMLInputElement>('#character-search');
   const cards = [...document.querySelectorAll<HTMLElement>('[data-profile-card]')];

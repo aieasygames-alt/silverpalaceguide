@@ -2,15 +2,15 @@
 translationId: official-support-streaming-rules
 locale: en
 slug: official-support-streaming-rules
-title: 'Silver Palace official support, contact email & streaming guidelines'
-summary: 'How to contact official Silver Palace customer support (service_global@elementagames.com & PC launcher Player Support) and check Elementa’s official streaming, video & fan-work rules.'
+title: 'Silver Palace official support email, bug reports & streaming guidelines'
+summary: 'Contact official Silver Palace customer support (service_global@elementagames.com & PC Player Support) and check Elementa’s official streaming, video monetization & derivative fan-work rules.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: 'Official Elementa guidelines & launch support (16 December 2026)'
-updatedAt: '2026-12-16'
-revision: 1
-sourceRevision: 1
+gameVersion: 'Official Elementa guidelines & launch support (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-streaming-support-20261216, official-faq-en, official-faq-ja, official-fairplay-en, official-fairplay-ja]
 order: 2.5
 ---

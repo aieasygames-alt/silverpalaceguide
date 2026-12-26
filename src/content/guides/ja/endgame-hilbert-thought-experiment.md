@@ -2,15 +2,15 @@
 translationId: endgame-hilbert-thought-experiment
 locale: ja
 slug: endgame-hilbert-thought-experiment
-title: '白銀の城 エンドコンテンツ攻略：ヒルベルトホテル・思考実験・啓示厳選＆高速レベル上げ'
-summary: 'Ver.1.0終盤コンテンツ完全ガイド。ヒルベルトホテル解放条件・54ノード無料リセット、啓示（Epiphany）と触媒の入手先、思考実験（2編成8人・1,600結晶）、高速レベル上げ、ストーリーがどこまで実装済みかを整理。'
+title: '白銀の城 ヒルベルトホテル解放条件・仮想実験（フェーズ計画）＆2パーティ編成・啓示厳選'
+summary: 'Ver.1.0エンドコンテンツ攻略。ヒルベルトホテルの解放条件と54ノード無料リセット、フェーズ計画・仮想実験（思考実験）の解放目安と2パーティ（8人）編成、啓示厳選・高速レベル上げを解説。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 エンドコンテンツ傾向（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
+gameVersion: 'Ver.1.0 エンドコンテンツ傾向（2026年12月26日）'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-daily-stamina-20261218, community-endgame-modes-20261219]
 order: 3.55
 ---
@@ -35,9 +35,9 @@ order: 3.55
 | **啓示（Epiphany）** | **ヒルベルトホテル難易度IV以上**のデラックスルーム報酬（**スタミナ60消費**：評判300＋ランダム啓示箱）および Phase Plans | **Lv.40到達後**は**選択式の啓示ボックス**が狙えるため、`Thunderous Strike`・`The Metamorphosis`・`Song of the Paladin` など本命効果を集中的に確保できます。 |
 | **触媒（Catalyst）** | *Uncover the Perilous Personage*、昇格試験（*Mental Breakthrough Advancement Tests*）、**危機レベル**報酬、各街区の**強敵** | **Morgue Street**・**Four Crowns Street**・**Dayfair Way** などの強敵撃破でドロップ。同種の触媒効果はパーティ内で重複しない点に注意。 |
 
-装備4枠の全体像は[装備システム解説](../equipment-system/)をご覧ください。
+装備4枠の全体像は[装備システム解説](../equipment-system/)、各キャラの最適啓示は[キャラ別おすすめ啓示＆啓示の金の鍵ガイド](../epiphany-best-per-character-guide/)をご覧ください。
 
-## 思考実験（仮想実験）：全10層と2パーティ必須ルール
+## 仮想実験（フェーズ計画・思考実験）：解放目安・10層＆2パーティ編成
 
 探偵事務所の机やアジェンダから挑める**思考実験・仮想実験（`Thought Experiment`）**は、長期課題とブレインストーミングの2区分からなる制限時間制バトルコンテンツです。
 

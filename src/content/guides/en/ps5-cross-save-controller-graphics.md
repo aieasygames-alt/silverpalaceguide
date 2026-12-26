@@ -2,16 +2,16 @@
 translationId: ps5-cross-save-controller-graphics
 locale: en
 slug: ps5-cross-save-controller-graphics
-title: 'Silver Palace PS5 cross-save, unlink rules, controller fixes & best PC graphics settings'
-summary: 'Prevent accidental PS5 resets (email bind + one-time PSN unlink limit), fix PC DualSense & iOS/Android controller issues, and apply the best UE5 PC graphics settings to stop Silvernia stuttering.'
+title: 'Silver Palace PS5 cross-save, unlink limit, controller not working fix & PC graphics'
+summary: 'Bind email before PS5 launch (1-time PSN unlink limit), fix PC DualSense / mobile controller not working issues, check Ver.1.0.1.21 PS5 flicker fixes, and apply best UE5 PC graphics settings.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch platform & graphics guide (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-supplies-driver-20261219, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
+gameVersion: 'Version 1.0.1.21 platform & graphics guide (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.25
 ---
 **Before booting Silver Palace on PS5 for the first time, bind an email and password to your PC/mobile account—third-party logins (Google, Apple, Facebook, Epic) cannot sign in directly on PS5, and PSN accounts can only be unlinked once.** Below are the exact PS5 cross-save steps, controller fixes (PC DualSense & mobile), **best UE5 graphics settings** to reduce city stuttering, and known console/iPad performance limits.
@@ -31,6 +31,8 @@ Cross-save works across PC, PS5, iOS and Android **only within the exact same se
 - **Should you reroll on PS5?** **No.** A single reroll cycle takes ~40–60 minutes through the prologue, and PS5’s one-time PSN unlink rule makes repeated resets risky and slow. See [reroll & Debut Performance guide](../reroll-beginner-banner/).
 
 ## Controller fixes: PC DualSense & mobile/iOS
+
+> **Ver.1.0.1.21 (24 Dec) update:** Elementa patched **PS5 screen flickering** and **missing button layouts**—restart your client to confirm the latest build before troubleshooting further.
 
 Launch-week players report missing DualSense recognition on PC, limited in-game keymapping, and confusion around mobile controller support:
 

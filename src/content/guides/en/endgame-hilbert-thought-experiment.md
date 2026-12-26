@@ -2,15 +2,15 @@
 translationId: endgame-hilbert-thought-experiment
 locale: en
 slug: endgame-hilbert-thought-experiment
-title: 'Silver Palace endgame guide: Hilbert’s Hotel, Thought Experiment, Epiphanies & fast leveling'
-summary: 'Complete Silver Palace endgame loop guide: Hilbert’s Hotel unlock & 54-node tree, how to farm Epiphanies & Catalysts, Thought Experiment 2-team rules (1,600 crystals), fast leveling & v1.0 story length.'
+title: 'Silver Palace endgame: Hilbert’s Hotel unlock, Thought Experiment 2-team & Epiphanies'
+summary: 'Silver Palace endgame unlock & farming guide: Hilbert’s Hotel unlock & 54-node tree, Thought Experiment (Phase Plan) 2-team 10-room ladder, targeted Epiphany farming & fast leveling.'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch endgame consensus (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
+gameVersion: 'Version 1.0 launch endgame consensus (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
 sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, community-daily-stamina-20261218, community-endgame-modes-20261219]
 order: 3.55
 ---
@@ -35,7 +35,7 @@ Stop burning all **Vitality** on low-tier domains early—use the right source f
 | **Epiphanies (`啓示`)** | **Hilbert’s Hotel Difficulty IV+** Deluxe Room Check-In Incentives (**60 Vitality** per claim: 300 Reputation + random Epiphany box) & **Phase Plans** | At **Level 40**, switch to **targeted Epiphany boxes** to farm BiS pieces directly (e.g., *Thunderous Strike*, *The Metamorphosis*, *Song of the Paladin*). |
 | **Catalysts (`触媒`)** | **Uncover the Perilous Personage**, **Mental Breakthrough Advancement Tests**, **Crisis Level** milestones & regional **powerful adversaries** | Clear powerful adversaries in **Morgue Street**, **Four Crowns Street** and **Dayfair Way** for regional Catalyst drops. Remember duplicate Catalysts do not stack across teammates. |
 
-Compare all four equipment layers (**Motives, Implements, Epiphanies, Catalysts**) in our [equipment system guide](../equipment-system/).
+Compare all four equipment layers (**Motives, Implements, Epiphanies, Catalysts**) in our [equipment system guide](../equipment-system/), and see BiS character pairings in our [best Epiphany per character guide](../epiphany-best-per-character-guide/).
 
 ## Thought Experiment: 10 rooms & 2-team requirement
 
