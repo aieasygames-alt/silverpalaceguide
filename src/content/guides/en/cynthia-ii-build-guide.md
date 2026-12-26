@@ -8,10 +8,10 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 launch build consensus (18 December 2026)'
-updatedAt: '2026-12-18'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, community-meta-20261215, community-cynthia-build-20261218]
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-studio-letter-20261219, official-patch-10121-20261224, community-meta-20261215, community-cynthia-build-20261218]
 order: 3.45
 ---
 **Cynthia II | Luna’s Scion (`シンシア2世・令嬢`), distributed free alongside her signature 5★ Motive *The Daydream Mystery* through *Fortnight of Deduction*, is Version 1.0’s highest-value universal F2P Support.** Because her damage amplification and enemy debuffs do not require matching an element, she plugs cleanly into **Cinderella** Ignis hypercarry squads as well as **Alba** teams.
@@ -32,6 +32,8 @@ Early launch meta consensus (`Game8`, `Mobalytics`, `Kamigame`) rates Cynthia II
 1. **Swap in via Tactical Assault (`奇襲`):** Entering combat from off-field via **Tactical Assault** immediately fills her **Fluffy (`ふわふわ`)** resource to max.
 2. **Consume Sweetness / trigger Ultimate grouping:** Follow up with her enhanced leap skill and **Ultimate** (which pulls enemies together and applies ***Sweetness Overload*** damage-taken debuffs alongside a team-wide damage boost).
 3. **Swap to your Main DPS immediately:** Once the team buff and debuff are active, switch straight into **Cinderella** or **Rex**—or trigger a **Break** first with **Cordelia / Tinsley** so your carry hits peak Stun-window multipliers.
+
+> **Dec 24 (`Ver.1.0.1.21`) patch note & selector warning:** Elementa fixed an abnormal incoming-damage calculation during ***Cakeball's Frolic***—Cynthia II can no longer bypass heavy AoE damage mid-animation, so dodge or swap out cleanly instead of face-tanking red telegraphs. She remains an S-tier free support, and you should **never pick her or *The Daydream Mystery* from the Dec 19 free 5★ selectors** ([selector guide](../five-star-selector-guide/)).
 
 ## Best Motive, Implements, Epiphany & stat priorities
 

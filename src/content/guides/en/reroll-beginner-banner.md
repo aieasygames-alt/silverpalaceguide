@@ -23,7 +23,7 @@ order: 0.7
 | **Reroll speed & mail boost** | ~**20–30 minutes** to unlock *Revelations* & Mail; new accounts receive all **11M Welcome Gift** mails (`+20 Judgement / +10 Deduction`) at once until **Jan 25** | No login streak needed—if you do reroll, you get 20 immediate limited character pulls right when Mail opens |
 | **Free launch 5★ & 4★** | **5★ Cynthia II** (*Fortnight of Deduction*) + **4★ Cordelia** (35M mail) + **186 Shot equivalents** | Every account already starts with a 5★ + Motive + core Ignis breaker |
 | **Beginner vs limited banner** | *Debut Performance* uses **Simulation Shots** (50 pity); *Cinderella* uses **Judgement Shots** (80/100 pity) | Save Reactor Crystals for **Judgement Shots**; see our [80/100 pity guide](../gacha-currencies-banners/) |
-| **Account & claim locks** | *Mystery Unveiled* claiming is **once only**; `SILVERPALACE1214` (ends **Dec 21**) is **1 per character**; Fair Play bans account trading | Only claim external codes and web rewards after settling on your final server and account |
+| **Account & claim locks** | *Mystery Unveiled* claiming is **once only**; active promo codes are **1 per character** (`SILVERPALACE1214` expired Dec 21); Fair Play bans account trading | Only claim external codes, web rewards and the **Dec 19 5★ selectors** after settling on your final account |
 
 Read our [186-pull launch rewards breakdown](../launch-rewards/), compare all launch units in our [v1.0 tier list & progression guide](../launch-tier-list-progression/), and check our [Cinderella build guide](../cinderella-build-guide/).
 
@@ -54,7 +54,7 @@ Before exchanging any **Reactor Crystals**, check which Shot type (**Judgement S
 ## Account, server and Fair Play constraints
 
 1. **Four isolated servers:** `Americas`, `Asia`, `Europe` and `HK, MO, TW` **do not share progress** ([Global Launch FAQs `id=244`](https://silverpalace.elementagames.com/en-us/newsDetail?id=244)). If you test another server on the same login, your main server progress stays separate—but external web claims only go to one chosen character.
-2. **Protect one-time claims:** *Mystery Unveiled* rewards can be claimed **once only** and cannot be transferred after confirmation. Wait until you settle on your permanent account and server before claiming [Mystery Unveiled](../mystery-unveiled/) or redeeming [SILVERPALACE1214](../redeem-codes/).
+2. **Protect one-time claims:** *Mystery Unveiled* rewards can be claimed **once only** and cannot be transferred after confirmation. Wait until you settle on your permanent account and server before claiming [Mystery Unveiled](../mystery-unveiled/), redeeming [active codes](../redeem-codes/), or opening the **Dec 19 dual 5★ selectors** ([who to pick](../five-star-selector-guide/)).
 3. **Fair Play policy (`id=161`):** Elementa’s [Fair Play Statement](https://silverpalace.elementagames.com/en-us/newsDetail?id=161) explicitly prohibits **sharing, renting, transferring or selling** game accounts. Do not buy or trade pre-rolled accounts.
 
 ## What we will verify on 14 December

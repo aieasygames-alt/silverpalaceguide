@@ -25,7 +25,7 @@ order: 0.6
 | **Detective name** | Player-chosen protagonist name | **Yes**, with a **72-hour cooldown** between changes |
 | **Login account** | Elementa Account, Google, PlayStation, Facebook or Apple ID | Link carefully before creating your character for cross-save |
 | **Mystery Unveiled claim** | Select up to 6 drawn entries and choose a recipient character | **No.** Official claim is **once only** and irreversible afterward |
-| **`SILVERPALACE1214` code** | Redeem on the official website after launch (until 21 Dec, 23:59 UTC+8) | **Once per character**; confirm the receiving server & character |
+| **`SILVERPALACE1214` code** | **Expired 21 Dec, 23:59 UTC+8** — use [active promo codes (`SHIBUYA` + 6 others)](../redeem-codes/) | **Once per character**; confirm receiving server |
 | **Reactor Crystal conversion** | 160 crystals → 1 Judgement, Deduction or Simulation Shot | No reverse exchange is shown in the preview |
 | **Beta test clients** | *Dichotomy Beta Test* / *Dichotomy: Retrace Test* | Cannot patch directly; must uninstall completely first |
 
@@ -42,7 +42,7 @@ The [11 December Global Launch FAQs](https://silverpalace.elementagames.com/en-u
 1. **Create your in-game character first on your final server:** You must have an active character before claiming external web rewards or redeem codes.
 2. **Complete the Mystery Unveiled claim once (draws closed 13 Dec):** Return to the [official event page](https://silverpalace.elementagames.com/special/overture/) before **29 December, 10:00 (UTC+8)** (`11:00 JST`), select up to 6 drawn entries (review in our [event reward planner](../../tools/event-rewards/)), confirm the target character, and submit carefully—**the recipient and chosen items cannot be changed afterward**.
 3. **Collect 35M milestone mail:** All players receive **4★ `Cordelia | Delinquent`**, `Simulation Shot ×20`, `The Science of All Things: Volume III ×10` and `Ounces ×80,000` via in-game mail (once mailbox unlocks).
-4. **Redeem `SILVERPALACE1214` before 21 December, 23:59 (UTC+8):** Follow the [redeem code guide](../redeem-codes/) on the official website (active now) and collect the mail within 30 days.
+4. **Redeem active promo codes (`SILVERPALACE1214` expired 21 Dec):** Follow the [redeem code guide](../redeem-codes/) for `SHIBUYA`, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT` and `SILVERPALACESPB`, and collect mail within 30 days.
 5. **Unlock City Events for Opening Sign In (+10 Judgement Shots):** Newly added on 14 December, unlock **City Events** in-game and sign in for 7 days to claim **Judgement Shot ×10**, alongside **Fortnight of Deduction** (`5★ Cynthia II`).
 
 ## Clean install and pre-download checklist

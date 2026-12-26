@@ -3,7 +3,7 @@ translationId: launch-preparation
 locale: en
 slug: launch-preparation
 title: 'Silver Palace launch status: live now, server times & claim deadlines'
-summary: 'Silver Palace is live worldwide (launched Dec 14, 11:00 UTC+8 / 12:00 JST) on PC, PS5, iOS & Android. Check 4 isolated servers, 7 active launch codes (SILVERPALACE1214 ends Dec 21), 11M mail gift & Dec 29 claim.'
+summary: 'Silver Palace is live worldwide (launched Dec 14, 11:00 UTC+8 / 12:00 JST) on PC, PS5, iOS & Android. Check 4 isolated servers, active codes (SHIBUYA + 6; SILVERPALACE1214 expired), dual 5★ selectors & Dec 29 claim.'
 category: preparation
 status: published
 verification: official-announcement
@@ -31,7 +31,7 @@ order: 1
 1. **Client downloads: live now.** Uninstall any older *Dichotomy* test launcher/client first, and reserve **115 GB+ (PC SSD)**, **75 GB+ (PS5)**, **40 GB+ (iOS)** or **35 GB+ (Android)**.
 2. **Mystery Unveiled draws: closed (`13 December, 23:59 UTC+8`).** Web-event draws have ended; return to the event site **now through 29 December, 10:00 (UTC+8)** to complete your irreversible one-time claim after creating a character.
 3. **Opening Sign In (new 14 Dec event): live now.** Unlock **City Events** in-game and sign in for 7 days to claim **Judgement Shot ×10**, alongside **Fortnight of Deduction** (`5★ Cynthia II`).
-4. **Redemption code ends: 21 December, 23:59 (UTC+8) / 22 Dec, 00:59 (JST).** [SILVERPALACE1214](../redeem-codes/) is **active now** alongside 6 promotional codes (`JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`); mail stays valid 30 days.
+4. **Launch code `SILVERPALACE1214` expired (21 December, 23:59 UTC+8 / 22 Dec, 00:59 JST).** Use the [7 active promo codes (`SHIBUYA`, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`)](../redeem-codes/).
 5. **Phase 1 Limited Banner (`The Ant’s Revenge`): live 14 Dec – 4 Jan.** Features **5★ Cinderella**, plus **Debut Performance** beginner 5★ within 50 Revelations.
 
 The **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent**, Simulation Shot ×20, Volume III ×10, Ounces ×80,000) and the **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10**, eligible via mail until **25 Jan 2027**) bring fixed launch totals to **186 Shot equivalents**. Read our [launch rewards summary](../launch-rewards/), [v1.0 events & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).

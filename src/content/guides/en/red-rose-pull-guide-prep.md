@@ -8,10 +8,10 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 Phase 2 preview (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219]
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, official-studio-letter-20261219, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219, community-selectors-epiphany-nightmares-20261226]
 order: 3.47
 ---
 **Red Rose (`レッドローズ・ダンサー`), Silver Palace’s Phase 2 limited 5-star banner arriving on 4 January 2027, is widely previewed as a high-longevity Ignis & team-wide CRIT DMG support.** This guide separates **official Version Calendar facts** from **pre-release community kit previews**, compares **Cinderella vs Red Rose vs Version 1.1 Bunsen**, and lists what you can safely prepare before 4 January without wasting Vitality.
@@ -41,13 +41,13 @@ Official calendar notices list only Red Rose’s name, class (`Saviour`) and ban
 
 ## Pull or skip? Cinderella vs Red Rose vs Bunsen (01/25+)
 
-Because limited character pity (`80 / 100`) carries over across *Limited-Time Repertoire* banners, budget your **Judgement Shots** across all three upcoming milestones:
+Because limited character pity (**Soft Pity starts at pull 66**, `80` 50/50 · `100` hard guarantee per Dec 19 studio letter) carries over across *Limited-Time Repertoire* banners—and **Dec 19 added +10 Judgement Shots** via compensation mail—budget your pulls across all three upcoming milestones:
 
 | Target banner | Window | Role & team fit | Community pull verdict (F2P / low-spender) |
 | --- | --- | --- | --- |
 | **Cinderella** *(Phase 1)* | **12/14 – 01/04** | 5★ Ignis Outlaw · On-field Main DPS | **Optional high-impact carry** — strong burst now, though free **Detective MC**, **Rex** & **Tinsley** already clear early content. [Build guide](../cinderella-build-guide/) |
 | **Red Rose** *(Phase 2)* | **01/04 – 01/25** | 5★ Ignis Saviour · Team CRIT DMG & Ignis support | **Strong pull / best long-term value** — dedicated buffers typically outlast launch DPS carries; ideal upgrade if you pulled Cinderella. |
-| **Bunsen** *(Version 1.1)* | **01/25+** | *Twilight Morningstar* (`ブンゼン・始末屋`) | **Wait & see** — official profile is live, but kit details remain unannounced; hold pulls if you prefer a non-Ignis pivot. |
+| **Bunsen** *(Version 1.1)* | **01/25+** *(~25-day shortened patch)* | **5★ Gravitas Guardian** (`ブンゼン・始末屋`, sanitizer/vacuum motif) | **Wait & see** — community previews point to a Gravitas Guardian in a shortened v1.1 cycle; hold pulls if you prefer a non-Ignis pivot. |
 
 **Bottom line:** If you already pulled **Cinderella**, **Red Rose** completes Version 1.0’s premier Ignis duo. If you skipped Cinderella and rely on free **Detective MC + 5★ Cynthia II + 4★ Cordelia** or Standard **Rex + Tinsley + Gratia**, pulling Red Rose still adds scarce team-wide CRIT DMG amplification—or you can hold pity cleanly for **Version 1.1 Bunsen** previews.
 

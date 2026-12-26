@@ -8,10 +8,10 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 開服後ビルド傾向（2026年12月18日）'
-updatedAt: '2026-12-18'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, community-meta-20261215, community-cynthia-build-20261218]
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-studio-letter-20261219, official-patch-10121-20261224, community-meta-20261215, community-cynthia-build-20261218]
 order: 3.45
 ---
 **「14日間の再演」で専用★5モーティヴ「白昼夢の謎」とともに無料配布される★5「シンシア2世・令嬢」は、Ver.1.0環境でも屈指の汎用性を誇るSランク戦場支援サポーターです。** 味方全体へのダメージバフと敵への被ダメージ上昇デバフに属性指定がないため、現環境トップの**シンデレラ（燃焼軸）**をはじめ、ほぼすべてのパーティに出張できます。
@@ -32,6 +32,8 @@ order: 3.45
 1. **控えから「奇襲」で登場する：** 待機枠から奇襲アクションで場に出ると、固有ゲージの**【ふわふわ】**が一気に最大まで溜まります。
 2. **強化跳び上がり攻撃＋必殺技で集敵＆デバフ：** ゲージを消費する跳び上がり攻撃（強化）と集敵効果のある必殺技で、**敵への被ダメージ上昇デバフ**と**味方全体の与ダメージ深化バフ**を付与します。
 3. **即座にメインアタッカーへ交代：** バフを撒いたら **シンデレラ** や **レックス** へ交代します。**コーディリア**や**ティンズリー**で先にブレイクを取ってから展開すると火力が最大限に伸びます。
+
+> **12/24（`Ver.1.0.1.21`）調整＆配布選択の注意：** スキル *Cakeball's Frolic* 発動中の被ダメージ計算異常が修正され、以前のように範囲攻撃を無敵感覚でやり過ごすことができなくなりました（赤い予兆は回避・交代で対応）。それでも支援性能はSランク級のままです。なお14日ログインで無料入手できるため、**12/19配布の★5選択では絶対に選ばないでください**（[★5選択おすすめガイド](../five-star-selector-guide/)）。
 
 ## おすすめモーティヴ・装備セット・優先ステータス
 

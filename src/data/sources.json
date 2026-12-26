@@ -927,5 +927,66 @@
     ],
     "limitations": "Pre-release Phase 2 community preview prior to Red Rose's 4 January 2027 live banner launch; confirm exact live tooltips, numeric scaling and upgrade materials once released.",
     "assets": "Factual reference only."
+  },
+  {
+    "id": "official-studio-letter-20261219",
+    "title": "Silver Palace — A Letter from Silver Studio (Ver.1.0.1.16): dual 5★ selectors, 30-pull comp & 66 soft pity",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa / Silver Studio",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-26",
+    "kind": "official-website",
+    "facts": [
+      "Distributes free 5-Star Character Selector (Assistant Résumé Folder / アシスタントの履歴書・☆5: Tinsley, Gratia, Rex, Morgane, Cynthia II) and 5-Star Motive Selector (Mysteries of the Unwitting / 無心の謎集・☆5: The Unrecognised Gear Mystery, The Chivalry Mystery, The Ordinance Mystery, The Love and Death Mystery, The Daydream Mystery) via Mail after clearing Burned to Cinders Act I Scene II (Case File) and unlocking Revelation (retroactive for new players).",
+      "Fixes banner guarantee counter bug that had inadvertently reduced certain subsequent limited hard-pity ceilings to 90/70 draws, restoring official 100 character / 80 Motive baselines without changing carryover rules; compensates players with Judgement Shot ×10 + Deduction Shot ×10 + Simulation Shot ×10 (30 pulls, 30-day mail timer).",
+      "Transparently confirms Soft Pity begins at pull 66 across banners and commits to recurring check-in pull rewards in future versions."
+    ],
+    "limitations": "Official developer letter summary; confirm mail expiry timers and exact selector eligibility inside the live client.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "official-patch-10121-20261224",
+    "title": "Silver Palace — Version 1.0.1.21 maintenance patch notes (24 Dec 2026) & 100 Crystal mail",
+    "url": "https://silverpalace.elementagames.com/en-us/",
+    "publisher": "Elementa / Silver Studio",
+    "publishedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
+    "kind": "official-website",
+    "facts": [
+      "Delivers Reactor Crystal ×100 compensation mail (claimable until 22 January 2027) alongside faster loading transitions for Character, Partners and Mount menus, clearer Can Conch / minimap chest markers, and improved Reactor Catalyst visibility.",
+      "Character/combat fixes: Cynthia II (Cakeball's Frolic abnormal incoming damage fix, removing unintended AoE damage bypass), Firtho (Second Heart abnormal Reactor energy recovery fix), Alf (slide AoE fix) and multi-unit hold-E charge removal; Rex (Second Psyche Rage refund consistency on Dual/Extended Truncheons), Cordelia & Captain Kaboom (+20 Reactor Energy after Stun consistency), and Gucia (Psyche II team buff trigger fix), plus multi-enemy attack frequency tuning.",
+      "Fixes quest progression blockers (City Errands, Business Expansion), select AMD graphical issues, sewer flicker, and PS5 screen flickering/missing button layouts."
+    ],
+    "limitations": "Summarizes Version 1.0.1.21 patch notes; players should restart their launcher/client to confirm the latest build.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-codes-shibuya-20261226",
+    "title": "Silver Palace — Dec 26 code check: SILVERPALACE1214 expired & SHIBUYA promo code",
+    "url": "https://www.reddit.com/r/SilverPalaceOfficial/",
+    "publisher": "IGN / AppMedia / Reddit Silver Palace code trackers",
+    "checkedAt": "2026-12-26",
+    "kind": "community-guide",
+    "facts": [
+      "Confirms primary launch code SILVERPALACE1214 (Reactor Crystal ×1,600) expired on 2026/12/21 23:59 (UTC+8) / 2026/12/22 00:59 (JST).",
+      "Tracks holiday/event promo code SHIBUYA (currency & upgrade materials) alongside active promo codes JPOOH, SP1214, SP777, SP888, SILVERGIFT and SILVERPALACESPB."
+    ],
+    "limitations": "Community code tracking; promotional codes including SHIBUYA may expire or carry regional caps without advance notice.",
+    "assets": "Factual reference only."
+  },
+  {
+    "id": "community-selectors-epiphany-nightmares-20261226",
+    "title": "Silver Palace — 5★ selector consensus, per-character Epiphanies, Collective Nightmares & Pseudo-Werewolf case",
+    "url": "https://www.prydwen.gg/silver-palace/",
+    "publisher": "Prydwen / Game8 / Kamigame / AppMedia / OSLink / GMTreks",
+    "checkedAt": "2026-12-26",
+    "kind": "community-guide",
+    "facts": [
+      "Compiles 5-Star Selector consensus: avoid Cynthia II / The Daydream Mystery (free via Fortnight of Deduction), finish Debut Performance 50 pulls first; Tinsley + The Unrecognised Gear Mystery (top universal breaker), Gratia + The Chivalry Mystery (top sustain), Morgane + The Love and Death Mystery (Ferrugo Resonance support, 4-pc Séance Whispers >=125% Ult Charge or Born With a Silver Spoon, Epiphany The Fall of the House of Rot), plus BP 4-star Motive notes (The Undying Flesh Mystery / Entwined Fates).",
+      "Compiles per-character Epiphany targets: Cinderella (Cinderella), Detective MC (The Last Leaf), Rex (Thunderous Strike), Tinsley (Song of the Paladin), Gratia (The Barber of Meadow), Cynthia II (The Metamorphosis), Morgane (The Fall of the House of Rot), and Golden Epiphany Key Info Exchange notes.",
+      "Compiles 6 combat-free Collective Nightmares (North Church sewers 現場再現, Meadow 光源構築, Boutique 道路開拓, Whistle/Sentinel 電気修理, First Crown 足元注意, Ring Tower 上空終点), Pseudo-Werewolf side case (人狼モドキの伝説, after 食事の合間, 4 Riverside clues), Crisis Level attic mirror boss trial in the Detective's Office, and Version 1.1 Bunsen preview (5-star Gravitas Guardian, ~25-day shortened patch from 2027/01/25)."
+    ],
+    "limitations": "Secondary community guides and pre-release v1.1 previews; confirm exact in-game tooltips, drop pools and quest markers in the live client.",
+    "assets": "Factual reference only."
   }
 ]

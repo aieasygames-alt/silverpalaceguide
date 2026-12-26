@@ -8,10 +8,10 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Version 1.0 launch build consensus (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, community-meta-20261215, community-teams-builds-20261219]
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-studio-letter-20261219, official-patch-10121-20261224, community-meta-20261215, community-teams-builds-20261219, community-selectors-epiphany-nightmares-20261226]
 order: 3.46
 ---
 **Rex (`レックス・監察官`), Tinsley (`ティンズリー・優等生`) and Gratia (`クラティ・騎士`) form Silver Palace’s strongest Standard / *Debut Performance* 5-star trio.** Pairing them with a Fulmen amplifier like **Grimm** produces one of Version 1.0’s highest-clearing endgame teams, and each character remains useful independently across **Thought Experiment** dual-team floors.
@@ -24,7 +24,7 @@ order: 3.46
 | [**Tinsley** (`ティンズリー`)](../../characters/#tinsley) | **Alba** · Resonance Breaker | **The Unrecognised Gear Mystery** | **Centuries of Wisdom** | **Song of the Paladin** | Break / Stun speed & rotation uptime |
 | [**Gratia** (`クラティ`)](../../characters/#gratia) | **Glacies** · Guardian / Sustain | **The Chivalry Mystery** | **City Grime Alliance** *(alt: Retainer’s Code)* | **The Barber of Meadow** | Ult Charge Efficiency, HP%, Break DMG |
 
-*Note: Official character profiles do not publish numeric damage multipliers; build recommendations reflect Version 1.0 launch meta consensus (`Prydwen`, `Mobalytics`, `Icy Veins`, `Game8`). Always verify live tooltips before leveling gear.*
+*Note: Official character profiles do not publish numeric damage multipliers; build recommendations reflect Version 1.0 launch meta consensus (`Prydwen`, `Mobalytics`, `Icy Veins`, `Game8`). Always verify live tooltips before leveling gear. All three characters are available in the **Dec 19 free 5★ selector** ([who to pick](../five-star-selector-guide/)); **Dec 24 (`Ver.1.0.1.21`)** also fixed **Rex’s Second Psyche** Rage refund consistency (*Dual/Extended Truncheons*) and **Cordelia / Captain Kaboom’s** `+20` Reactor Energy after Stun.*
 
 ## Rex build guide (5★ Fulmen Striker)
 
@@ -64,6 +64,7 @@ order: 3.46
 
 ## Related character & team guides
 
+- Per-character Epiphanies & Morgane spotlight: [best Epiphany per character guide](../epiphany-best-per-character-guide/).
 - Full F2P, Cinderella & 2-team splits: [best Version 1.0 teams guide](../best-teams-f2p-endgame/).
 - Limited Phase 1 & free 5★ builds: [Cinderella build guide](../cinderella-build-guide/) and [Cynthia II build guide](../cynthia-ii-build-guide/).
 - Tier context & beginner 50-pull overlaps: [v1.0 tier list & progression](../launch-tier-list-progression/) and [reroll guide](../reroll-beginner-banner/).

@@ -8,10 +8,10 @@ category: preparation
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 開服後環境（2026年12月18日）'
-updatedAt: '2026-12-19'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, community-meta-20261215, community-gacha-pity-20261215, community-codes-jpooh-20261218]
+updatedAt: '2026-12-26'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, official-studio-letter-20261219, community-meta-20261215, community-gacha-pity-20261215, community-codes-shibuya-20261226]
 order: 0.9
 ---
 **『白銀の城』の序盤攻略では、高火力のアタッカーに加えて「ブレイク（スタン値削り）」と「回復・シールド」のバランスが重要になり、無課金でも中核となる★5＆★4キャラが配布で手に入ります。** 公式サイトには詳細スキル倍率や評価表がないため、本記事では**開服初日〜2日目の主要攻略メディアの評価傾向**（`AppMedia`・`Kamigame`・`Game8`・`Prydwen`）と、**公式確認済みの育成・進行要素**を区別して整理します。
@@ -37,7 +37,7 @@ order: 0.9
 ## 開服1〜3日目の効率的な進め方
 
 1. **まずはメインストーリーを優先進行：** 開始後約20〜30分で解放される**メール機能**・**ガチャ**に加え、【**街の行事**】（**開幕ログイン**7日間で`精査弾×10`）や戦闘システム（パリィ・奇襲・共振）を最優先で解放します。
-2. **配布186連相当＆コード7種を取り逃さない：** [引換コード7種（`SILVERPALACE1214` は12/22 00:59 JST終了・ほか `JPOOH` 等）](../redeem-codes/)、メール配布の**1,100万DL記念30連**＆事前登録特典、[難事件発生の1回限定受取](../mystery-unveiled/)（12/29まで）、[Twitch Drops](../launch-rewards/)を回収しましょう。
+2. **★5選択2種・206連相当＆有効コードを回収：** [★5選択おすすめガイド](../five-star-selector-guide/)で被りを防ぎつつ、[有効コード7種（`SHIBUYA` ほか／`SILVERPALACE1214` は12/22終了）](../redeem-codes/)、**12/19補填30連**・**1,100万DL記念30連**・**3,500万人メール**、[難事件発生（残り3日・12/29終了）](../mystery-unveiled/)を回収しましょう。
 3. **移動しながら「マインドノード」を解放：** 探索中に見かけた**マインドノード（ファストトラベル地点）**は優先して触れ、街区の移動効率を上げておきます。
 4. **「名声ランク」を計画的に上げる：** 事件の捜査や都市探索を進めて**名声ランク（Fame Rank）**を上げると、探索エリアや各機能が順次解放されます。
 5. **都市資産（City Property）と執事（Butler）の日課：** 解放後は派遣機能で**アンティークコイン（Antique Coins）**を稼ぎ、情報交換所で★5モーティヴや育成素材と交換します。執事設定の日課も親密度・バフ育成に役立ちます。

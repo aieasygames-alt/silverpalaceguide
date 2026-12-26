@@ -7,14 +7,14 @@ summary: '白銀の城（Silver Palace）のPC版UE-SilverPalace Fatal Error、6
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後トラブル対処・Ver.1.0.1.8＆AMD 26.12.1対応（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
+gameVersion: 'Ver.1.0 開服後トラブル対処・Ver.1.0.1.21＆AMD 26.12.1対応（2026年12月26日）'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.2
 ---
-**開服後のPC版クラッシュやスマホの起動黒画面は、主に「Unreal Engineのシェーダー不整合」「ノートPCの内蔵GPU誤認識」「旧テスト版の残留」「Google Playストアの旧バージョン」が原因で発生しています。** 再インストールを試す前に、まずランチャーやアプリを再起動して **Ver.1.0.1.8 ホットフィックス**（Snapdragon 870/865搭載Android機のキャラ切替落ち、第4幕第3節「工場」、*Business Expansion*・*All Aboard*・*Mini Enigma Grid Shutdown* 進行不能、マップ・バッグ読み込み高速化など約12件）を適用してください。PS5連携・コントローラー無反応・UE5最適画質設定は[PS5連携・コントローラー＆PC画質設定ガイド](../ps5-cross-save-controller-graphics/)もあわせてご覧ください。
+**開服後のPC版クラッシュやスマホの起動黒画面は、主に「Unreal Engineのシェーダー不整合」「ノートPCの内蔵GPU誤認識」「旧テスト版の残留」「Google Playストアの旧バージョン」が原因で発生しています。** 再インストールを試す前に、まず **`Ver.1.0.1.21`（12月24日メンテ更新）** へアップデートしてください。従来の `Ver.1.0.1.8` に加え、一部**AMDグラフィック異常**・**PS5の画面ちらつき／ボタン非表示**・下水道表示不具合・*City Errands* / *Business Expansion* 進行不能が修正されています。PS5連携・コントローラー無反応・UE5最適画質設定は[PS5連携・コントローラー＆PC画質設定ガイド](../ps5-cross-save-controller-graphics/)をご覧ください。
 
 ## 症状別の主な対処一覧
 

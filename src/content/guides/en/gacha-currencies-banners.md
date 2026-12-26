@@ -3,15 +3,15 @@ translationId: gacha-currencies-banners
 locale: en
 slug: gacha-currencies-banners
 title: 'Silver Palace gacha pity, rates & banner guide (80/100 rules)'
-summary: 'Complete Silver Palace gacha rules: 80/100 limited character pity with carryover, 80-pull Motive guarantee, 0.8% base 5★ rate, 3 Shot types & v1.0 schedule (Cinderella, Red Rose, Bunsen).'
+summary: 'Updated Silver Palace gacha rules (Dec 26): official Soft Pity starts at pull 66, Ver.1.0.1.16 guarantee fix (100/80 ceiling + 30-pull comp), 3 Shot types & v1.0 schedule.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch check (18 December 2026)'
-updatedAt: '2026-12-19'
-revision: 7
-sourceRevision: 7
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-gacha-pity-20261215]
+gameVersion: 'Version 1.0 launch check & Dec 19 pity letter (26 Dec 2026)'
+updatedAt: '2026-12-26'
+revision: 8
+sourceRevision: 8
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-studio-letter-20261219, community-gacha-pity-20261215, community-codes-shibuya-20261226]
 order: 3.1
 ---
 **Silver Palace’s gacha system (Revelations) uses three distinct Shot currencies and an 80 / 100 pity split on limited character banners.** Official notices establish the Version 1.0 calendar (`12/14` **Cinderella**, `01/04` **Red Rose**, `01/25+` **Bunsen**), the **160 Reactor Crystals = 1 Shot** rate, and the **50-pull Debut Performance 5★ guarantee**, while Day-1 live-client guides (`Prydwen`, `Game8`, `Gamerch`, `AppMedia`) document exact base rates (`0.8%` 5★), banner-to-Shot mapping and the **80/100 pity rules**. Check each banner’s in-game **Details** screen before converting Reactor Crystals.
@@ -49,7 +49,7 @@ A character pictured in a Motive illustration does not mean that the Motive bann
 
 The exchange is **160 crystals → one Shot of one chosen type**. For example, **1,600 crystals → 10 exchanges in total**. Splitting that amount between ticket types reduces what remains for the others. The overview does not show a reverse exchange, so do not rely on converting unwanted tickets back.
 
-The [SILVERPALACE1214 code](../redeem-codes/) (ending **21 Dec**) includes 1,600 Reactor Crystals, the **Opening Sign In** event grants **Judgement Shot ×10**, and the **11M Downloads Welcome Gift** delivers an extra **Judgement Shot ×20 + Deduction Shot ×10** via mail (eligible until **25 Jan 2027**). The [Mystery Unveiled pool](../mystery-unveiled/) separately contains one Simulation Shot entry. See our [launch rewards breakdown](../launch-rewards/) for the full **186-pull** count across all launch campaigns, and keep crystals, actual tickets and reward totals distinct when budgeting.
+**`SILVERPALACE1214` expired on 21 December**; use [active promo codes (`SHIBUYA` + 6 others)](../redeem-codes/) alongside **Opening Sign In** (`Judgement Shot ×10`), **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), and **Dec 19 *A Letter from Silver Studio*** (**`Judgement ×10 + Deduction ×10 + Simulation ×10`** plus **2 free 5★ selectors** — see [who to pick](../five-star-selector-guide/)). For the full **206-pull** active total, see our [launch rewards breakdown](../launch-rewards/).
 
 ## Which rules should I check before pulling?
 
@@ -69,6 +69,10 @@ Before spending, open the current banner’s details and check:
 | **Limited-Time Monologue** *(Motives)* | **Deduction Shot** (`解明弾`) | — | **80 pulls** guaranteed featured 5★ Motive (no 50/50 split reported) | Confirm carryover wording in the in-game Monologue Details tab |
 | **Standard Repertoire / Monologue** | **Simulation Shot** (`推理弾`) | — | **80 pulls** guaranteed 5★ character or Motive | Uses permanent Simulation Shots rather than limited tickets |
 | **Debut Performance** *(Beginner)* | **Simulation Shot** (`推理弾`) | — | **50 pulls** guaranteed 5★ (Morgane, Gratia, Rex, Cynthia II or Tinsley) | Official calendar guarantees a 5★ within 50 Revelations; **save Reactor Crystals for Judgement Shots** |
+
+**Official Dec 19 Soft Pity & Guarantee Fix (*A Letter from Silver Studio*, `Ver.1.0.1.16`):**
+- **Soft Pity starts at pull 66:** Silver Studio officially confirmed rates progressively rise starting at **pull 66** across banners.
+- **Guarantee counter bug fixed (no carryover change):** Fixed a bug where hitting hard pity could unintentionally lower the next cycle’s limited ceiling to `90` (character) or `70` (Motive). Counters are restored to the official **`100 / 80`** baseline with carryover rules unchanged; players received **30 compensation pulls** (`Judgement ×10 + Deduction ×10 + Simulation ×10`).
 
 **Revelation history rule (14 December live website check):** Official Revelation records display pulls spanning the **last 6 months**; new records may take **approximately 1 hour** to appear, and all timestamps are shown in **your server's timezone**. Keep that ~1-hour delay in mind when verifying pity counts after a pull session.
 

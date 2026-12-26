@@ -8,10 +8,10 @@ category: field-notes
 status: published
 verification: editorial
 gameVersion: 'Ver.1.0 第2弾事前確認（2026年12月19日）'
-updatedAt: '2026-12-19'
-revision: 1
-sourceRevision: 1
-sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219]
+updatedAt: '2026-12-26'
+revision: 2
+sourceRevision: 2
+sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, official-studio-letter-20261219, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219, community-selectors-epiphany-nightmares-20261226]
 order: 3.47
 ---
 **2027年1月4日開幕のVer.1.0第2弾限定★5「レッドローズ・ダンサー」は、チーム全体の会心ダメージと燃焼火力を伸ばす長期価値の高いサポーターとして注目されています。** 本記事では**公式カレンダーの確定情報**と**実装前の海外・国内コミュニティ評価**を分け、**シンデレラ／レッドローズ／Ver.1.1ブンゼンの引き比べ**と、スタミナを無駄にしない**安全な事前準備**を解説します。
@@ -41,13 +41,13 @@ order: 3.47
 
 ## 引くべき？シンデレラ vs レッドローズ vs ブンゼン（1/25〜）比較
 
-限定キャラ天井（`80 / 100`）は期間限定演目間で引き継がれるため、手持ちの**精査弾**を次の3枠で配分しましょう。
+限定キャラ天井（**66連目からソフトピティ発動**、`80`すり抜け/`100`確定・12/19公式明言）は期間限定演目間で引き継がれ、さらに **12/19補填で精査弾+10** が届いています。手持ちを次の3枠で配分しましょう。
 
 | 対象ガチャ | 期間 | 役割・立ち位置 | 無課金・微課金のおすすめ度 |
 | --- | --- | --- | --- |
 | **シンデレラ**（第1弾） | **12/14 – 1/4** | ★5 燃焼・無法者（メイン火力） | **序盤快適枠：** 現環境トップ火力だが、配布の**主人公・シンシア2世・コーディリア**や恒常**レックス**でも進行可能。[ビルド解説](../cinderella-build-guide/) |
 | **レッドローズ**（第2弾） | **1/4 – 1/25** | ★5 燃焼・救世者（会心ダメ＆燃焼支援） | **最優先候補・長寿命：** 全体会心ダメバフ役はアタッカーより腐りにくく、シンデレラ所持なら理想ペアが完成。 |
-| **ブンゼン**（Ver.1.1） | **1/25〜** | *Twilight Morningstar*（始末屋） | **性能確認待ち：** 公式紹介は公開済みだがスキル詳細は未発表。燃焼以外を育てたいなら温存候補。 |
+| **ブンゼン**（Ver.1.1） | **1/25〜** *(約25日の短縮周期)* | **★5 重力（Gravitas）・守護者**（掃除機・浄化モチーフ） | **性能確認待ち：** 事前リーク/プレビューでは重力属性の守護者枠とされています。燃焼以外を育てたいなら温存候補。 |
 
 **結論：** **シンデレラ所持ならレッドローズ確保を強く推奨**。シンデレラを見送った場合でも、汎用会心ダメ支援としての価値が高く、もし燃焼編成を避けたいなら **1/25 のブンゼン** 詳細発表まで天井温存する選択も合理的です。
 

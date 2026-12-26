@@ -2,33 +2,39 @@
 translationId: redeem-codes
 locale: en
 slug: redeem-codes
-title: 'Silver Palace codes (Dec 2026): all 7 active codes & how to redeem'
-summary: 'All 7 active Silver Palace codes for December 2026 (SILVERPALACE1214 ending Dec 21, JPOOH, SP1214, SP777, SP888, SILVERGIFT, SILVERPALACESPB), rewards & how to redeem.'
+title: 'Silver Palace codes (Dec 2026): active codes (incl. SHIBUYA) & expired list'
+summary: 'Active Silver Palace redeem codes as of 26 Dec 2026: SHIBUYA, JPOOH, SP1214, SP777, SP888, SILVERGIFT & SILVERPALACESPB. SILVERPALACE1214 expired Dec 21.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch check (19 December 2026)'
-updatedAt: '2026-12-19'
-revision: 6
-sourceRevision: 6
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, community-codes-20261215, community-codes-jpooh-20261218]
+gameVersion: 'Version 1.0 launch check (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 7
+sourceRevision: 7
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-20261215, community-codes-jpooh-20261218, community-codes-shibuya-20261226]
 order: 0.5
 ---
-**Seven Silver Palace launch codes are active as of 19 December 2026 — and `SILVERPALACE1214` expires in 2 days (21 December, 23:59 UTC+8 / 22 December, 00:59 JST).** Elementa’s official launch-preview code **`SILVERPALACE1214`** (1,600 Reactor Crystals) is joined by six tracked launch promotional codes (**`JPOOH`**, **`SP1214`**, **`SP777`**, **`SP888`**, **`SILVERGIFT`**, and **`SILVERPALACESPB`**). Note that players report **`SILVERPALACESPB`** may be restricted primarily to the **Americas** server.
+**Seven tracked promo codes remain active as of 26 December 2026 (including the newly tracked `SHIBUYA`), while the primary launch code `SILVERPALACE1214` (1,600 Reactor Crystals) has expired (`21 December, 23:59 UTC+8 / 22 December, 00:59 JST`).** Players report **`SILVERPALACESPB`** may be restricted primarily to the **Americas** server. For the **free dual 5★ selectors** and **30-pull mail compensation** (no code needed), see our [5-Star Selector guide](../five-star-selector-guide/) and [updated launch rewards summary](../launch-rewards/).
 
 ## Silver Palace code and validity
 
-| Code | Rewards | Expiry / server status (checked 19 December) | Source type |
+| Code | Rewards | Status (checked 26 December) | Source type |
 | --- | --- | --- | --- |
-| **`SILVERPALACE1214`** | **Reactor Crystal ×1,600**, Ounce ×30,000, Vol. I ×40, Paper Bookmark ×40, Instinct Cache Crate ×10, Standard Polymerized Concentrate ×4 + 3 ×1 items | **Expiring soon (2 days left)** — ends **21 Dec 2026, 23:59 UTC+8** (`22 Dec, 00:59 JST`), once per character | Official launch preview (`id=228`) |
-| **`JPOOH`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (added Dec 18 tracking; redeem promptly) | Launch press & community roundups |
-| **`SP1214`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (no announced cutoff; redeem promptly) | Launch press & community roundups |
+| **`SHIBUYA`** | Currency & upgrade materials *(verify exact live mail)* | **Active event/holiday promo** (newly tracked; redeem promptly) | Launch press & Reddit trackers |
+| **`JPOOH`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (redeem promptly) | Launch press & community roundups |
+| **`SP1214`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (no announced cutoff) | Launch press & community roundups |
 | **`SP777`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
 | **`SP888`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
 | **`SILVERGIFT`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** | Launch press & community roundups |
 | **`SILVERPALACESPB`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×3, Gold Bookmark of Simulation ×3 | **Regional note:** Reported **Americas server** restriction; check your server response | Launch press & community roundups |
 
-Unlike `SILVERPALACE1214` (backed by Elementa’s [official reward card](https://silverpalace.elementagames.com/en-us/newsDetail?id=228)), the six promotional codes come from launch press/community tracking and may expire or carry server restrictions without prior notice. Mail from `SILVERPALACE1214` remains valid for **30 days** once sent.
+### Expired codes
+
+| Code | Former rewards | Expiry date |
+| --- | --- | --- |
+| **`SILVERPALACE1214`** | Reactor Crystal ×1,600, Ounce ×30,000, Vol. I ×40, Paper Bookmark ×40, Instinct Cache Crate ×10, Standard Polymerized Concentrate ×4 + 3 ×1 items | **Expired** — ended **21 Dec 2026, 23:59 UTC+8** (`22 Dec, 00:59 JST`) |
+
+Unlike the expired official card code `SILVERPALACE1214`, the active promotional codes come from launch press/community tracking and may expire or carry server restrictions without prior notice.
 
 The [official English reward card](https://silverpalace.elementagames.com/en-us/newsDetail?id=228) is the source. The [Japanese overview](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229) gives the same code and UTC+8 deadline. These are announcement rules, rather than a successful redemption test.
 
@@ -47,7 +53,7 @@ You can redeem codes either **inside the game client** (once the prologue unlock
 1. Finish the opening tutorial/prologue so your character is active and **Mail** is unlocked.
 2. Open the main/pause **Menu** → select **Settings** (gear icon).
 3. Switch to **Account Settings** (ID card / profile icon) → choose **Redemption Code**.
-4. Enter or paste each code (`SILVERPALACE1214`, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`) and confirm.
+4. Enter or paste each active code (`SHIBUYA`, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`) and confirm.
 5. Open your in-game **Mail** (envelope icon) and claim rewards before the mail timer expires.
 
 ### Method 2: Official Website Portal (Recommended Fallback for iOS)
@@ -60,14 +66,16 @@ During launch traffic spikes, the official web portal can load slowly; if so, re
 
 ## Why might the code not work?
 
+- **Expired code (`SILVERPALACE1214`):** `SILVERPALACE1214` ended on **21 Dec 2026, 23:59 UTC+8** (`22 Dec, 00:59 JST`) and now returns an expiry error.
+- **Missing code box on PS5 or iOS:** If *Settings → Account → Redemption Code* is hidden or unavailable on your console/mobile client, use **Method 2 (the official website portal)** above.
 - **Prologue / Mailbox not unlocked yet:** Finish the opening tutorial and create your character on your chosen server before redeeming.
 - **Server restriction (`SILVERPALACESPB`):** Players report `SILVERPALACESPB` primarily works on the **Americas** server (`Asia` / `Europe` / `HK, MO, TW` may reject it).
-- **Promo batch expired:** Unlike `SILVERPALACE1214` (`21 Dec 23:59 UTC+8`), community promo codes can end early or hit claim caps.
+- **Promo batch expired:** Community promo codes (including `SHIBUYA`) can end early or hit claim caps without advance notice.
 - **Already used:** Codes are limited to once per character.
 - **Official site traffic spike:** Reload the official site or switch to the in-game Settings → Account menu.
 
 ## Is this the same as Mystery Unveiled rewards?
 
-**No.** This code is a separate launch-preview reward. [Mystery Unveiled](../mystery-unveiled/) draws are now closed (**13 December, 23:59 UTC+8**), and its one-time manual claim of up to six drawn entries is **open now until 29 December, 10:00 UTC+8**. The **35M pre-registration milestone rewards** (Ounces ×80,000, The Science of All Things: Volume III ×10, Simulation Shot ×20 and **4★ Cordelia | Delinquent**, sent via in-game mail), the **Opening Sign In** 7-day event (**Judgement Shot ×10**, unlocked via **City Events**), the **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10** delivered via mail across Dec 15–17, retroactive until **25 Jan 2027**), and the **Dec 16 Special Supplies mail** (**Stabiliser ×10**, no code required, eligible before Version 1.1) are all separate campaigns—see our [launch rewards guide](../launch-rewards/) for the full **186-pull** breakdown. None of these deadlines extend `SILVERPALACE1214`’s validity.
+**No.** Redeem codes are separate from mail campaigns and web events. [Mystery Unveiled](../mystery-unveiled/) manual claiming of up to six drawn entries closes in **3 days (29 December, 10:00 UTC+8)**. The **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), **Opening Sign In** (`Judgement Shot ×10`), **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 16 Special Supplies** (`Stabiliser ×10`), **Dec 19 *A Letter from Silver Studio*** (**free 5★ Character & Motive selectors + 30-pull mail compensation**), and **Dec 24 `Ver.1.0.1.21` compensation** (`Reactor Crystal ×100`, until **22 Jan 2027**) require **no redeem code**—see our [5-Star Selector guide](../five-star-selector-guide/) and [launch rewards breakdown](../launch-rewards/).
 
 Keep the [launch dates](../launch-preparation/), code deadline and event claim deadline separate. Downloading the game or pre-registering alone does not complete either claim.

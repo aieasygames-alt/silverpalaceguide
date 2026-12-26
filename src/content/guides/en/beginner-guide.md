@@ -3,18 +3,18 @@ translationId: beginner-guide
 locale: en
 slug: beginner-guide
 title: 'Silver Palace beginner guide: where to start (Version 1.0 live)'
-summary: 'Version 1.0 beginner hub: 186 free launch pulls, 7 active codes (SILVERPALACE1214 ends Dec 21), free 5★ Cynthia II & 4★ Cordelia, daily/weekly routine, combat & deduction guides.'
+summary: 'Version 1.0 beginner hub (26 Dec): dual 5★ selectors, 206+ free pulls, active codes (incl. SHIBUYA), free 5★ Cynthia II & 4★ Cordelia, Epiphanies, Collective Nightmares & daily loop.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 global launch live (18 December 2026)'
-updatedAt: '2026-12-19'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-daily-stamina-20261218, community-meta-20261215]
+gameVersion: 'Version 1.0 global launch live (26 December 2026)'
+updatedAt: '2026-12-26'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-shibuya-20261226, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
-New to **Silver Palace**? **Version 1.0 (*Burned to Cinders*) is live globally** across PC, PlayStation 5, iOS and Android. Start with the live launch checklists below—from claiming **186 free pull equivalents** and **7 active codes** (`SILVERPALACE1214` ends **Dec 21**) to building free **5★ Cynthia II** and setting up your **5-minute daily routine**.
+New to **Silver Palace**? **Version 1.0 (*Burned to Cinders*) is live globally (`Ver.1.0.1.21`)** across PC, PlayStation 5, iOS and Android. Start with the updated checklists below—from claiming **two free 5★ selectors** (Dec 19 *Studio Letter*), **206+ free pull equivalents** and **active promo codes (incl. `SHIBUYA`; `SILVERPALACE1214` expired Dec 21)** to building **Cynthia II** and clearing **Collective Nightmares**.
 
 If you want the setting and core gameplay overview first, read [what Silver Palace is about](../game-overview/): it connects the Detective’s story, open-world Silvernia exploration, investigations and quick-swap combat.
 
@@ -29,7 +29,7 @@ Work through the live Version 1.0 priorities below before spending pulls or stam
 | Your next task | Where to go right now |
 | --- | --- |
 | Pick your server & avoid locks | Check our [day-one irreversible checklist](../day-one-checklist/) (4 isolated servers, 72h name cooldown, gender lock) and [protagonist & CV guide](../protagonist-choice/). |
-| Claim all 186 pulls & 7 codes | Redeem [`SILVERPALACE1214` (ends Dec 21) & 6 promo codes](../redeem-codes/), claim [11M Welcome Gift + 186 pulls](../launch-rewards/), and finish [Mystery Unveiled](../mystery-unveiled/) by **Dec 29**. |
+| Claim dual 5★ selectors & 206+ pulls | Pick smartly with our [5-Star Selector guide](../five-star-selector-guide/), redeem [active codes (`SHIBUYA` + 6 promos)](../redeem-codes/), claim [206+ pulls & Dec 19/24 mail](../launch-rewards/), and finish [Mystery Unveiled](../mystery-unveiled/) by **Dec 29 (3 days left)**. |
 | Plan pulls & free 5★ builds | Read [80/100 gacha pity & Shot rules](../gacha-currencies-banners/), [reroll guide](../reroll-beginner-banner/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/). |
 | Set up your daily/weekly routine | Follow our [Vitality / Free Time, Fame Rank & City Property guide](../daily-weekly-routine-stamina/) before Monday 04:00 weekly resets. |
 | Solve city safes & cases safely | Use spoiler-gated [25+ Silvernia lockbox codes](../puzzles-lockbox-codes/) and [The Resurrection Mystery 3-ending guide](../curious-deductions/). |
@@ -44,7 +44,7 @@ If you participated in **Mystery Unveiled**, draws are closed (**13 Dec**) and *
 
 ## Before spending: separate codes, banners and equipment
 
-Claim all [7 active redeem codes](../redeem-codes/) (`SILVERPALACE1214` expires **21 Dec, 23:59 UTC+8**), your 35M pre-registration mail (**4★ Cordelia** + `Simulation Shot ×20`), and the **11M Downloads Welcome Gift** (**`Judgement Shot ×20 + Deduction Shot ×10`** via mail until **25 Jan 2027**).
+Claim all [active promo codes (`SHIBUYA` + 6 others; `SILVERPALACE1214` expired Dec 21)](../redeem-codes/), your 35M pre-registration mail (**4★ Cordelia** + `Simulation Shot ×20`), the **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 19 dual 5★ selectors + 30-pull comp**, and **Dec 24 `100` Crystals**.
 
 Read the [80/100 gacha pity & currency guide](../gacha-currencies-banners/) before converting Reactor Crystals: save crystals for **Judgement Shots** (Limited Characters) rather than **Simulation Shots**, since launch campaigns already provide **110+ Simulation Shots**. Check our [live Version 1.0 equipment guide](../equipment-system/) to understand Motives, 4-piece Implements, Hilbert’s Hotel Epiphanies and non-stacking Catalysts.
 
@@ -101,10 +101,10 @@ A matching name helps you identify the same mechanism; it does not show that a J
 
 ## Pick your next reference
 
-- **Codes, deadlines & pulls:** [all 7 redeem codes](../redeem-codes/), [186 launch pulls](../launch-rewards/), [Mystery Unveiled (Dec 29)](../mystery-unveiled/), and [v1.0 events & packs](../version-1-events-packs/).
-- **Daily loop, teams & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [Hilbert’s Hotel & Thought Experiment](../endgame-hilbert-thought-experiment/), [best v1.0 teams](../best-teams-f2p-endgame/), [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
+- **Selectors, codes & pulls:** [5-Star Selector guide](../five-star-selector-guide/), [active codes (`SHIBUYA` + 6)](../redeem-codes/), [206+ launch pulls](../launch-rewards/), [Mystery Unveiled (Dec 29 — 3 days left)](../mystery-unveiled/), and [Red Rose pull guide (01/04)](../red-rose-pull-guide-prep/).
+- **Daily loop, teams & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [Hilbert’s Hotel & Thought Experiment](../endgame-hilbert-thought-experiment/), [best Epiphany per character](../epiphany-best-per-character-guide/), [best v1.0 teams](../best-teams-f2p-endgame/), [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
 - **Combat & terminology:** [combat basics](../combat-basics/), [equipment guide](../equipment-system/), and [English–Japanese glossary](../../tools/glossary/).
-- **Puzzles, cases & support:** [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [PS5 cross-save, controller & PC graphics](../ps5-cross-save-controller-graphics/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
+- **Puzzles, cases & support:** [Collective Nightmares & Pseudo-Werewolf case](../collective-nightmares-werewolf-case/), [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [PS5 cross-save, controller & PC graphics](../ps5-cross-save-controller-graphics/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
 - **Your local tools:** [field notes](../../exploration/) and [material worksheet](../../tools/material-planner/).
 
 See our [latest post-launch news & hotfix tracker](../development-updates/) for recent patches and Version 1.0 milestones.

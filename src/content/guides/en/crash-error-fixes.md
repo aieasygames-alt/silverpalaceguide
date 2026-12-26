@@ -7,14 +7,14 @@ summary: 'Fix Silver Palace launch crashes: UE-SilverPalace Fatal Error (Pipelin
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch troubleshooting, Ver.1.0.1.8 & AMD 26.12.1 (19 Dec 2026)'
-updatedAt: '2026-12-19'
-revision: 3
-sourceRevision: 3
-sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
+gameVersion: 'Version 1.0 launch troubleshooting, Ver.1.0.1.21 & AMD 26.12.1 (26 Dec 2026)'
+updatedAt: '2026-12-26'
+revision: 4
+sourceRevision: 4
+sourceIds: [official-faq-en, official-faq-ja, official-site-20261214, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-patch-10121-20261224, community-crash-fixes-20261215, community-ps5-controller-graphics-20261219]
 order: 2.2
 ---
-**Most Silver Palace launch crashes trace back to Unreal Engine shader/pipeline caches, laptops defaulting to integrated graphics, leftover beta files or an outdated Google Play Store on Android.** Before reinstalling, restart the Elementa Launcher or mobile app so **Ver.1.0.1.8 hotfixes** (~12 fixes covering Android Snapdragon 870/865 character-switch crashes, Act 4-3 "Factory", *Business Expansion*, *All Aboard*, *Mini Enigma Grid Shutdown*, and map/inventory loading stalls) are applied. For PS5 linking, DualSense fixes and UE5 stuttering tweaks, see our [PS5 cross-save, controller & best PC graphics settings guide](../ps5-cross-save-controller-graphics/).
+**Most Silver Palace launch crashes trace back to Unreal Engine shader/pipeline caches, laptops defaulting to integrated graphics, leftover beta files or an outdated Google Play Store on Android.** Before reinstalling, update and restart your client to apply **`Ver.1.0.1.21` (24 Dec 2026)**, which resolves additional **AMD graphical glitches**, **PS5 screen flickering & missing button layouts**, sewer flicker, and quest blockers (*City Errands*, *Business Expansion*) on top of earlier `Ver.1.0.1.8` hotfixes. For PS5 linking, DualSense fixes and UE5 stuttering tweaks, see our [PS5 cross-save, controller & best PC graphics settings guide](../ps5-cross-save-controller-graphics/).
 
 ## Quick symptom-to-fix table
 

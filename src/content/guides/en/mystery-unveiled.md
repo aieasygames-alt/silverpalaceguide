@@ -27,7 +27,7 @@ Already drew items and ready to claim? Check the [claim steps](#how-do-i-claim-m
 
 ## A separate launch code to keep track of
 
-[SILVERPALACE1214](../redeem-codes/) is **active now** on the official website until **21 December, 23:59 UTC+8** (`22 Dec, 00:59 JST`). Code rewards, the **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent** and **Simulation Shot ×20** via game mail), the **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10** via mail until **25 Jan 2027**), **Opening Sign In** (`Judgement Shot ×10` via **City Events**), and **Fortnight of Deduction** login rewards are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **186-pull** breakdown across all launch campaigns.
+Note that **`SILVERPALACE1214` expired on 21 December (`22 Dec, 00:59 JST`)**; see [active promo codes (`SHIBUYA` + 6 others)](../redeem-codes/). Code rewards, **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), the **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 19 dual 5★ selectors + 30-pull comp**, **Opening Sign In** (`Judgement Shot ×10`), and **Fortnight of Deduction** are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8 (3 days left)** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **206-pull** active breakdown.
 
 Create and verify your in-game character on the intended server first, then complete each official claim separately. Check our [day-one server checklist](../day-one-checklist/) before confirming any irreversible selection.
 
@@ -105,7 +105,7 @@ Before the official claim:
 **Can't claim or rewards didn't arrive?** Check these four causes:
 - **Account or server mismatch:** Confirm you logged into the event site with the exact login method (Elementa / Google / Apple ID) and picked the right character on your actual server.
 - **Mailbox not unlocked yet:** Progress the opening story (~20–30 minutes) until in-game Mail is active before checking for delivery.
-- **Wrong campaign channel:** `SILVERPALACE1214` (code), `4★ Cordelia + 20 Shots` (35M mail), and **Opening Sign In** (`10 Judgement Shots` via City Events) are separate from Mystery Unveiled.
+- **Wrong campaign channel:** Promo codes (`SHIBUYA` + 6 others; `SILVERPALACE1214` expired), `4★ Cordelia + 20 Shots` (35M mail), **Dec 19 dual 5★ selectors + 30-pull comp**, and **Opening Sign In** (`10 Judgement Shots` via City Events) are separate from Mystery Unveiled.
 - **Official portal traffic:** If the event page stalls under launch-week load, wait briefly and retry on the official URL rather than using mirrors.
 
 **The official claim is available only once. After confirmation, neither the selected items nor the recipient character can be changed.** Complete the manual claim before **29 December 2026, 10:00 (UTC+8)** (`11:00 JST`). Recheck the official Rules dialog for updates.
@@ -145,7 +145,7 @@ Use these checks to keep the three actions separate:
 **The official event rules do not establish one mandatory ranking for every player.** If you collected all 10 Clue Archives entries and want a clean rule of thumb before locking your irreversible 6 slots:
 
 1. **Lock the 2 unique high-impact entries first (if drawn):** **Simulation Shot ×1** (`推理弾×1`, gacha currency) and **4-Star Motive: The Curiosity Mystery ×1** (`探求者の謎`, early equipment piece).
-2. **Use the remaining 4 slots for your immediate bottleneck:** Early launch accounts typically benefit from **Ounce ×20,000** (up to 40,000 across 2 slots) and upgrade materials (**The Science of All Things: Volume I**, **Paper Bookmark of Conspiracy**, or **Hero’s Instinct**) depending on what your inventory actually holds. Remember `SILVERPALACE1214` already delivers 40 Volume I, 40 Paper Bookmarks and 30,000 Ounces once redeemed.
+2. **Use the remaining 4 slots for your immediate bottleneck:** Early launch accounts typically benefit from **Ounce ×20,000** (up to 40,000 across 2 slots) and upgrade materials (**The Science of All Things: Volume I**, **Paper Bookmark of Conspiracy**, or **Hero’s Instinct**) depending on what your inventory actually holds (note `SILVERPALACE1214` expired on Dec 21 if you did not claim it earlier).
 
 Before the one-time official confirmation, double-check the account, recipient character, selected copies and quantities. Recording a selection in our worksheet does not claim it; complete the manual step on the official event site and review its confirmation.
 
