@@ -2,32 +2,32 @@
 translationId: mystery-unveiled
 locale: en
 slug: mystery-unveiled
-title: 'Mystery Unveiled claim guide: fix missing rewards & best 6 picks (Dec 29)'
-summary: 'How to claim Mystery Unveiled rewards after launch (until 29 Dec 10:00 UTC+8): fix missing mail, understand Hero’s Instinct / Paper Bookmark and prioritize your 6 slots.'
+title: 'Mystery Unveiled archive (ended Dec 29): reward pool, Hero’s Instinct & active pulls'
+summary: 'Mystery Unveiled draws (13 Dec) and manual claims (29 Dec, 10:00 UTC+8) have ended. Reference archive for Hero’s Instinct, Paper Bookmark of Conspiracy & active 206+ launch rewards.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Official pre-launch event / Post-launch claiming & Hero’s Instinct FAQ (18 Dec 2026)'
-updatedAt: '2026-12-18'
-revision: 9
-sourceRevision: 9
-sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218]
+gameVersion: 'Archived pre-launch event (ended 29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 10
+sourceRevision: 10
+sourceIds: [official-overture-en, official-overture-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-dec31-jan4-events-20261229]
 order: 0
 ---
-**At a glance · Launch Day status (14 December 2026)**
+**At a glance · Event CLOSED (archived 29 December 2026)**
 
 | Step | Published timing or status |
 | --- | --- |
-| Current stage on 14 December | **Draws CLOSED; post-launch claiming OPEN** (after character creation) |
+| Current stage (29 December) | **ENDED — Both draws and manual claims are now closed** |
 | Draw deadline (ended) | **13 December 2026, 23:59 (UTC+8)** (**14 Dec, 00:59 JST**) |
-| Finish the manual claim | **Until 29 December 2026, 10:00 (UTC+8)** (**11:00 JST**) |
-| Final confirmation | **Once only, up to six drawn entries**; items and recipient cannot be changed afterward |
+| Manual claim deadline (ended) | **29 December 2026, 10:00 (UTC+8)** (**11:00 JST**) |
+| Archive scope | Kept as a reference for **Hero’s Instinct**, **Paper Bookmark of Conspiracy**, and **The Curiosity Mystery** |
 
-Already drew items and ready to claim? Check the [claim steps](#how-do-i-claim-my-mystery-unveiled-rewards): you need an active in-game character on your chosen server first, then return to the event site during the post-launch claim window. Drawing alone does not deliver rewards. [Open the official event](https://silverpalace.elementagames.com/special/overture/) (if heavy launch-day load delays the page, wait briefly and retry) or [review your six planned entries](../../tools/event-rewards/).
+**Missed Mystery Unveiled?** Do not worry—larger permanent and active campaigns remain available, including the **Dec 19 free dual 5★ selectors + 30-pull compensation**, **206+ active launch pull equivalents** ([rewards breakdown](../launch-rewards/)), **active promo codes (`SHIBUYA` + 6 others)** ([code guide](../redeem-codes/)), and the upcoming **Dec 31 *Handbook to Short Jaunts*** mini-event. You can still review your saved personal record in the [reward worksheet archive](../../tools/event-rewards/).
 
-## A separate launch code to keep track of
+## Active launch campaigns & codes (separate from this event)
 
-Note that **`SILVERPALACE1214` expired on 21 December (`22 Dec, 00:59 JST`)**; see [active promo codes (`SHIBUYA` + 6 others)](../redeem-codes/). Code rewards, **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), the **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 19 dual 5★ selectors + 30-pull comp**, **Opening Sign In** (`Judgement Shot ×10`), and **Fortnight of Deduction** are all separate from your six-entry web-event selection and its **29 December, 10:00 UTC+8 (3 days left)** claim deadline. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **206-pull** active breakdown.
+Note that **`SILVERPALACE1214` expired on 21 December (`22 Dec, 00:59 JST`)**, and **Mystery Unveiled closed on 29 December (`10:00 UTC+8 / 11:00 JST`)**. Active rewards—including **7 tracked promo codes (`SHIBUYA` + 6)**, **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), the **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 19 dual 5★ selectors + 30-pull comp**, **Opening Sign In** (`Judgement Shot ×10`), and **Fortnight of Deduction**—are all separate from this archived web event. See our [launch rewards & free pulls guide](../launch-rewards/) for the full **206-pull** active breakdown.
 
 Create and verify your in-game character on the intended server first, then complete each official claim separately. Check our [day-one server checklist](../day-one-checklist/) before confirming any irreversible selection.
 
@@ -108,7 +108,7 @@ Before the official claim:
 - **Wrong campaign channel:** Promo codes (`SHIBUYA` + 6 others; `SILVERPALACE1214` expired), `4★ Cordelia + 20 Shots` (35M mail), **Dec 19 dual 5★ selectors + 30-pull comp**, and **Opening Sign In** (`10 Judgement Shots` via City Events) are separate from Mystery Unveiled.
 - **Official portal traffic:** If the event page stalls under launch-week load, wait briefly and retry on the official URL rather than using mirrors.
 
-**The official claim is available only once. After confirmation, neither the selected items nor the recipient character can be changed.** Complete the manual claim before **29 December 2026, 10:00 (UTC+8)** (`11:00 JST`). Recheck the official Rules dialog for updates.
+**The official claim was available only once, and that window closed on 29 December 2026, 10:00 (UTC+8)** (`11:00 JST`). If you claimed items before the cutoff and still need help with missing mail, contact official Elementa support (`service_global@elementagames.com`) via our [official support guide](../official-support-streaming-rules/).
 
 ## Do duplicate rewards use more than one claim slot?
 

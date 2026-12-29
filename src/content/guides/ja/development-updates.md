@@ -2,42 +2,43 @@
 translationId: development-updates
 locale: ja
 slug: development-updates
-title: '白銀の城の最新情報：Ver.1.0.1.21更新・無料★5選択2種＆SHIBUYAコード'
-summary: '『白銀の城』12月26日最新：12/19開発チームからの手紙（無料★5選択2種＋30連補填＋66連仮天井）、12/24 Ver.1.0.1.21（結晶100・UI高速化・キャラ修正）、SHIBUYAコード＆12/29期限を整理。'
+title: '白銀の城の最新情報：Ver.1.0.1.21更新・12/31小旅行＆1/4レッドローズ予定'
+summary: '『白銀の城』12月29日最新：難事件発生は12/29終了、12/31「小旅行ガイド」開始、1/4レッドローズ（「愛と凋零」）実装予定、Ver.1.0.1.21＆無料★5選択2種を整理。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: '12月26日Ver.1.0.1.21更新・12/19手紙＆8月テスト報告'
-updatedAt: '2026-12-26'
-revision: 7
-sourceRevision: 7
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226]
+gameVersion: '12月29日Ver.1.0.1.21更新・12/31〜1/4予定＆8月テスト報告'
+updatedAt: '2026-12-29'
+revision: 8
+sourceRevision: 8
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229]
 order: 6
 ---
-**最新の確認：2026年12月26日（`Ver.1.0.1.21`）。** 開服第2週に2つの大型アップデートが実施されました。**12月19日「開発チームからの手紙」（`Ver.1.0.1.16`）**では**無料★5キャラ＆モーティヴ選択配布**、**66連ソフトピティ明言**、天井基準修正（100/80）＋**30連補填**を実施。続く **12月24日 `Ver.1.0.1.21`** ではキャラ・搭乗メニューの読み込み高速化、一部キャラ挙動修正（シンシア2世・ファソ・アルフ・レックス・コーディリア等）、AMD/PS5不具合修正、および**リアクター結晶×100**（1/22まで）が配布されています。なお **`SILVERPALACE1214` は12/22終了済み**、**`SHIBUYA`** が新たに追跡中、**難事件発生の手動受取は残り3日（12/29終了）**です。
+**最新の確認：2026年12月29日（`Ver.1.0.1.21`）。** **「難事件発生」の手動受取は本日（12/29 11:00 JST）で終了**し、年末年始は **12/31「小旅行ガイド」開幕**、続いて **1/4（残り6日）のシンデレラ＆Twitch Drops終了・レッドローズ（「愛と凋零」）実装** へ向かいます。12/19の**無料★5選択2種＋30連補填＋66連仮天井明言**、12/24の**`Ver.1.0.1.21`（UI高速化・キャラ修正・結晶×100）**は引き続き有効です。
 
 ## 12月5日の番組で発表されたことは？
 
-| 発表・開服後アップデート | 12月26日時点の状況・ポイント |
+| 発表・開服後アップデート | 12月29日時点の状況・ポイント |
 | --- | --- |
+| **12/31〜1/4 今後の予定** | **`12/31`：** ミニイベント「小旅行ガイド」開始（結晶ほか）。**`1/4`：** レッドローズ＆個人依頼「愛と凋零」実装、シンデレラ＆Twitch Drops終了（[事前準備](../red-rose-pull-guide-prep/)） |
 | **`Ver.1.0.1.21` メンテ更新（12/24）** | **適用済み（結晶×100〜`2027/1/22`）：** キャラ/相棒/騎乗画面高速化、宝箱・触媒表示改善、**シンシア2世**（被ダメ判定修正）・**ファソ**・**アルフ**・**レックス**（2凸怒り）・**コーディリア/カブーム**（+20エネルギー）・**グシア**修正、AMD/PS5修正 |
 | **開発チームからの手紙（12/19・`Ver.1.0.1.16`）** | **メール配布中（第1章1幕2節後・遡及可）：** **★5キャラ＆モーティヴ選択配布**＋**30連補填**、**66連仮天井**公表、天井不具合修正（`100/80`・引き継ぎ維持）。[おすすめ交換先](../five-star-selector-guide/) |
 | **引換コード（有効7種 / 終了1種）** | **`SILVERPALACE1214` は12/22終了。** 有効：`SHIBUYA`・`JPOOH`・`SP1214`・`SP777`・`SP888`・`SILVERGIFT`・`SILVERPALACESPB`。[コード一覧](../redeem-codes/) |
-| **難事件発生（残り3日）** | **手動受取は 12月29日11:00 JST 終了。** [受取手順](../mystery-unveiled/) |
+| **難事件発生（12/29終了）** | **12月29日11:00 JST 終了済み。** [資料アーカイブ](../mystery-unveiled/) |
 | **1,100万DL記念メール（12/15〜17）** | **2027/1/25 06:59 JSTまで対象：** **精査弾×20＋解明弾×10**（現在の新規配布合計は**206連相当＋★5選択2種**）。[配布まとめ](../launch-rewards/) |
 | **特別物資メール（12/16）** | **Ver.1.1更新前まで対象：** **Stabiliser×10**（高危機レベル周回まで温存推奨） |
 | **初期ホットフィックス（12/14〜16）＆ AMD `26.12.1`** | **`Ver.1.0.1.21` へ統合済み：** 初期の工場進行不能・Snapdragon落ち・AMD Adrenalin 26.12.1対応。[エラー対策](../crash-error-fixes/) |
 | **不正アカウント処分の公開告知（12/16）** | **公式掲載：** 外部ツール・バグ悪用に対する回収・停止措置を公表 |
-| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）開催中：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
+| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）残り6日：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
 | **開幕ログイン＆Ver.1.0イベント** | **開幕ログイン**（精査弾×10）、**14日間の再演**（★5シンシア2世）、**宵闇の星**、**探偵パス**、**Twitch Drops**（〜1/4）を開催中。[Ver.1.0ショップ特集](../version-1-events-packs/) |
-| **難事件発生＆3,500万人報酬** | **難事件発生**の1回限定受取は**12月29日11:00 JSTまで**（[受取手順](../mystery-unveiled/)）。**3,500万人メール**（★4コーディリア・推理弾×20）配布中（[186連まとめ](../launch-rewards/)） |
+| **事前登録3,500万人報酬メール** | **配布中：** ★4コーディリア・推理弾×20・オンス×80,000（[206連相当まとめ](../launch-rewards/)） |
 
 出典：[12月14日 日本公式X開始告知](https://x.com/SilverPalace_JA/status/2132302056824140165)、[公式サイトお知らせ（12/15〜16）](https://silverpalace.elementagames.com/en-us/)、[公式FAQ（`id=245`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=245)、[イベントカレンダー（`id=209`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=209)、[12月5日公式まとめ（`id=229`）](https://silverpalace.elementagames.com/ja-jp/newsDetail?id=229)、および攻略メディアの開服後コード追跡（`JPOOH`）。
 
 ## リリースまでに何をすればいい？
 
 1. キャラ作成前に[サーバー選び・取り返しチェックリスト](../day-one-checklist/)で4つの独立サーバー仕様を確認する。
-2. [難事件発生](../mystery-unveiled/)（**残り3日・12月29日11:00 JST終了**）と[有効プロモコード7種（`SHIBUYA` ほか）](../redeem-codes/)を回収し、**無料★5選択2種**は[おすすめ交換ガイド](../five-star-selector-guide/)で被りを防ぐ。
+2. [有効プロモコード7種（`SHIBUYA` ほか）](../redeem-codes/)を回収し、**無料★5選択2種**は[おすすめ交換ガイド](../five-star-selector-guide/)で被りを防ぐ（難事件発生は12/29終了済→[アーカイブ](../mystery-unveiled/)）。
 3. **メール機能**と【**街の行事**】で **12/19の30連補填**、**12/24結晶×100**、**1,100万DL記念30連**、**開幕ログイン（精査10）**、**14日間の再演（★5シンシア2世）**を受け取る。
 4. **`Ver.1.0.1.21`** を適用し（[クラッシュ対策](../crash-error-fixes/)）、[キャラ別おすすめ啓示](../epiphany-best-per-character-guide/)や[集団悪夢＆人狼モドキ攻略](../collective-nightmares-werewolf-case/)をご活用ください。
 

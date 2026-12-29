@@ -3,15 +3,15 @@ translationId: launch-preparation
 locale: ja
 slug: launch-preparation
 title: '白銀の城 正式リリース状況・4サーバー仕様・配布＆コード受取期限'
-summary: '『白銀の城』は2026年12月14日12:00 JSTに全4機種で正式サービス開始！4サーバー区分、無料★5選択2種＆206連相当、有効コード（SHIBUYA含む／SILVERPALACE1214終了済）を整理。'
+summary: '『白銀の城』は全4機種で正式サービス中！4サーバー区分、無料★5選択2種＆206連相当、有効コード（SHIBUYA含む）、12/31小旅行ガイド・1/4レッドローズ予定を整理。'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '12月18日正式版確認・1,100万DL記念メール・12月11日公式FAQ'
-updatedAt: '2026-12-18'
-revision: 12
-sourceRevision: 11
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218]
+gameVersion: '12月29日Ver.1.0.1.21配信中・12/31〜1/4日程・12/11公式FAQ'
+updatedAt: '2026-12-29'
+revision: 13
+sourceRevision: 12
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-ja, official-ja-web, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-dec31-jan4-events-20261229]
 order: 1
 ---
 ## リリース情報：日付があるもの・確認が必要なもの
@@ -29,12 +29,12 @@ order: 1
 ### リリース後の日程と受け取り期限
 
 1. **ゲーム本体ダウンロード：配信中。** 旧テスト版のランチャーとゲーム本体をアンインストールしてから導入してください（空き容量目安：PC **115GB以上**・PS5 **75GB以上**・iOS **40GB以上**・Android **35GB以上**）。
-2. **「難事件発生」抽選：終了済み（12月14日00:59 JST）。** キャラ作成後、**12月29日11:00 JST**までに1回限りの手動受け取りを完了してください。
+2. **「難事件発生」：終了済み（抽選12/14・手動受取12/29 11:00 JST締切）。** 資料確認は[終了アーカイブ](../mystery-unveiled/)へ。
 3. **「開幕ログイン」（12/14追加）：開催中。** ゲーム内で【**街の行事**】機能を解放し、7日間ログインで**精査弾×10**を獲得できます（14日間の再演も同時開催）。
 4. **目玉コード `SILVERPALACE1214` は12月22日00:59 JSTに終了済み。** 現在は[有効プロモコード7種（`SHIBUYA` ほか）](../redeem-codes/)をご利用ください。
-5. **限定ピックアップ第1弾「復讐の蟻」：12月14日〜1月4日開催中。** ★5シンデレラのほか、初心者ガチャ（50回以内に★5確定）も開始しています。
+5. **限定ピックアップ第1弾「復讐の蟻」：1月4日終了（残り6日）。** **12/31**にミニイベント「小旅行ガイド」開幕、**1/4**に第2弾**レッドローズ（「愛と凋零」）**が実装予定です。
 
-解放された**事前登録3,500万人報酬**（★4 `コーディリア・不良生徒`、推理弾×20、`『万物の研究』発展×10`、オンス×80,000）と**1,100万DL記念メール**（精査弾×20＋解明弾×10、2027/1/25まで遡及受取可）により、固定キャンペーン合計は**186連相当**になりました。[リリース特典まとめ](../launch-rewards/)、[Ver.1.0イベント「宵闇の星」・探偵パス](../version-1-events-packs/)、[開服チェックリスト](../day-one-checklist/)、[対応機種・容量・対処法](../platforms-downloads/)もご覧ください。
+解放された**事前登録3,500万人報酬**（★4 `コーディリア・不良生徒`、推理弾×20、`『万物の研究』発展×10`、オンス×80,000）、**1,100万DL記念メール**（精査弾×20＋解明弾×10、2027/1/25まで遡及受取可）、**12/19無料★5選択2種＋30連補填**、**12/24結晶×100**により、現行合計は**206連相当＋無料★5選択2種**になりました。[リリース特典まとめ](../launch-rewards/)、[Ver.1.0イベント「宵闇の星」・探偵パス](../version-1-events-packs/)、[開服チェックリスト](../day-one-checklist/)、[対応機種・容量・対処法](../platforms-downloads/)もご覧ください。
 
 <div class="guide-section-anchor" id="日付と詳細を確認しましょう"></div>
 
@@ -91,6 +91,6 @@ Elementaが[2026年10月31日に公開した発表](https://www.gamespress.com/S
 
 ## リリース当日まで事前イベントの抽選ができる？
 
-**抽選期間は2026年12月14日00:59（JST）（12月13日23:59 UTC+8）で終了し、現在は2026年12月29日11:00（JST）（同日10:00 UTC+8）までの受け取り期間に入っています。**
+**いいえ。「難事件発生」の抽選（12月14日00:59 JST）および手動受取（12月29日11:00 JST）はいずれも終了しています。**
 
-[イベントガイド](../mystery-unveiled/)で手順を確認し、[報酬選択プランナー](../../tools/event-rewards/)で候補を整理できます。ゲーム内キャラクター作成後、公式イベントサイトで手動受け取りを確定してください。
+「英雄の本能」や「策謀の紙しおり」などの資料は[終了アーカイブ](../mystery-unveiled/)および[報酬選択プランナー](../../tools/event-rewards/)に残しています。現在受け取れる報酬は[206連相当の配布まとめ](../launch-rewards/)をご覧ください。

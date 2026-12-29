@@ -2,16 +2,16 @@
 translationId: cinderella-build-guide
 locale: ja
 slug: cinderella-build-guide
-title: '白銀の城 シンデレラ評価・ビルド・おすすめ編成＆引くべきか解説'
-summary: 'Ver.1.0第1弾限定★5「シンデレラ」（12/14〜1/4）の評価、引くべきかの判断基準、最適モーティヴ・装備（インプリメント）優先ステ、無課金でも組めるおすすめ編成を解説。'
+title: '白銀の城 シンデレラ評価・最適＆代用モーティヴ（探偵パス/無課金）・ビルド＆編成'
+summary: 'Ver.1.0第1弾「シンデレラ」（1/4終了・残り6日）の評価、最適★5・探偵パス★4「朽ちぬ肉体の謎」・無課金代用武器、66連仮天井、啓示＆おすすめ編成を解説。'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 第1弾 開服後評価（2026年12月15日）'
-updatedAt: '2026-12-19'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-roles-en, official-roles-ja, official-manual1-en, official-manual1-ja, community-gacha-pity-20261215, community-meta-20261215]
+gameVersion: 'Ver.1.0 第1弾 開服後評価（2026年12月29日）'
+updatedAt: '2026-12-29'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-roles-en, official-roles-ja, official-manual1-en, official-manual1-ja, official-studio-letter-20261219, community-gacha-pity-20261215, community-meta-20261215, community-bp-motives-20261226, community-selectors-epiphany-nightmares-20261226]
 order: 3.4
 ---
 **Ver.1.0第1弾の期間限定演目「復讐の蟻」（`2026/12/14 – 2027/01/04`）で登場している★5「シンデレラ」は、開服初期環境においてトップクラスの炎（燃焼/Ignis）メインアタッカーとして評価されています。** 本記事では公式イベントカレンダーの情報と開服後の主要ビルド検証を分け、無料配布の**★4コーディリア**や**★5シンシア2世**を活かした無課金編成まで整理します。
@@ -23,7 +23,7 @@ order: 3.4
 | **限定ガチャ期間** | **2026/12/14 – 2027/01/04**（期間限定演目「復讐の蟻」） |
 | **同時開催モーティヴ** | 期間限定モノローグ「燃える石の謎」（*Her Heart, the Flames Within*） |
 | **レアリティ・属性** | **★5** ／ 無法者（Outlaw） ／ **燃焼（Ignis）** スキル主軸アタッカー |
-| **必要通貨・天井** | **精査弾**（リアクター結晶160個） — 80連（50%すり抜け）・**100連でPU確定**（次回限定へ引き継ぎ） |
+| **必要通貨・天井** | **精査弾**（リアクター結晶160個） — **66連からソフトピティ**（12/19公式明言）、80連50%すり抜け・**100連PU確定**（次回限定へ引き継ぎ／**1/4終了・残り6日**） |
 
 今後のガチャスケジュール（`1/4` **レッドローズ**、`1/25〜` **ブンゼン**）や天井の詳細は[ガチャ天井・排出確率ガイド](../gacha-currencies-banners/)をご確認ください。
 
@@ -37,8 +37,9 @@ order: 3.4
 開服後のビルド攻略班（海外・国内メディア検証）で有力視されている装備構成の目安は次のとおりです（実際のスキル倍率はゲーム内の装備詳細画面でご確認ください）。
 
 - **最適（モチーフ）★5モーティヴ：** **燃える石の謎（The Burning Stone Mystery）**（12/14〜1/4 期間限定モノローグ）
+- **最優先・探偵パス★4代用：** **朽ちぬ肉体の謎（The Undying Flesh Mystery）**（無法者・攻撃力%＋スキル発動後20秒火力上昇 → [探偵パスの謎解き集全6種比較](../battle-pass-motives-guide/)）
 - **代替・無課金候補：** ショップ交換系の **TLRRH Mystery**、または★4の **The Buried Coffin Mystery**
-- **インプリメント（4セット）：** **Embers and Flame** 系（燃焼・スキル火力を伸ばす構成）
+- **インプリメント（4セット）＆最適啓示：** **Embers and Flame** 系（燃焼・スキル火力）＋ **Cinderella** 啓示（[キャラ別おすすめ啓示ガイド](../epiphany-best-per-character-guide/)）
 - **優先ステータス・特性（Epiphany）：** **会心率（Crit Rate）**・**会心ダメージ（Crit DMG）**・**攻撃力%（ATK%）**・**スキルレベル+1** を最優先。育成中盤以降の目標例として攻撃力 2,600+・会心率の確保・会心ダメージ 130%+ などが挙げられています。
 
 装備区分（モーティヴ・インプリメント・覚醒等）の名称対応は[装備システムと用語ガイド](../equipment-system/)にまとめています。
@@ -48,8 +49,8 @@ order: 3.4
 | 編成枠 | 無課金・配布軸の候補 | 上位・入れ替え候補 | 戦闘での役割 |
 | --- | --- | --- | --- |
 | **メイン火力** | **シンデレラ**（★5 燃焼） | — | ブレイク中や共振発動時の集中火力 |
-| **ブレイク担当** | **★4 コーディリア**（事前登録メール配布） | **ティンズリー**（★5 恒常・初心者ガチャ） | 敵の**ブレイクゲージ**を削り、**被ダメージ上昇倍率**を高める |
-| **支援・耐久** | **★5 シンシア2世**（14日ログイン無料） | **レッドローズ**（`1/4〜` 第2弾）または **クラティ** | 生存補助・バフ、および将来の燃焼シナジー要員 |
+| **ブレイク担当** | **★4 コーディリア**（事前登録メール配布） | **ティンズリー**（**12/19無料★5選択**候補 → [交換ガイド](../five-star-selector-guide/)） | 敵の**ブレイクゲージ**を削り、**被ダメージ上昇倍率**を高める |
+| **支援・耐久** | **★5 シンシア2世**（14日ログイン無料） | **レッドローズ**（`1/4〜` 第2弾）または **クラティ**（**12/19無料★5選択**候補） | 生存補助・バフ、および将来の燃焼シナジー要員 |
 
 ## 戦闘のコツ：超高温とブレイク倍率の活用
 

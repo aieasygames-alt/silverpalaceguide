@@ -3,18 +3,18 @@ translationId: red-rose-pull-guide-prep
 locale: en
 slug: red-rose-pull-guide-prep
 title: 'Silver Palace Red Rose pull guide (01/04): Cinderella vs Red Rose vs Bunsen & pre-farm checklist'
-summary: 'Phase 2 Red Rose guide (2027/01/04–01/25): official banner & pity carryover, kit/Motive preview (The Bloodbath Mystery & The Pre-Argent Light), pull vs skip vs Cinderella/Bunsen, and safe pre-farm tips.'
+summary: 'Phase 2 Red Rose guide (2027/01/04–01/25, 6 days away): Where Love Withers story quest, Dec 31 Handbook to Short Jaunts, kit/Motive preview, pull vs skip vs Cinderella/Bunsen & safe pre-farm.'
 category: field-notes
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 Phase 2 preview (19 December 2026)'
-updatedAt: '2026-12-26'
-revision: 2
-sourceRevision: 2
-sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, official-studio-letter-20261219, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219, community-selectors-epiphany-nightmares-20261226]
+gameVersion: 'Version 1.0 Phase 2 preview (29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 3
+sourceRevision: 3
+sourceIds: [official-calendar-en, official-calendar-ja, official-roles-en, official-roles-ja, official-launch-preview-en, official-launch-preview-ja, official-studio-letter-20261219, community-gacha-pity-20261215, community-meta-20261215, community-starlight-keys-20261219, community-red-rose-prep-20261219, community-selectors-epiphany-nightmares-20261226, community-dec31-jan4-events-20261229]
 order: 3.47
 ---
-**Red Rose (`レッドローズ・ダンサー`), Silver Palace’s Phase 2 limited 5-star banner arriving on 4 January 2027, is widely previewed as a high-longevity Ignis & team-wide CRIT DMG support.** This guide separates **official Version Calendar facts** from **pre-release community kit previews**, compares **Cinderella vs Red Rose vs Version 1.1 Bunsen**, and lists what you can safely prepare before 4 January without wasting Vitality.
+**Red Rose (`レッドローズ・ダンサー`), Silver Palace’s Phase 2 limited 5-star banner arriving in 6 days (4 January 2027), is widely previewed as a high-longevity Ignis & team-wide CRIT DMG support.** This guide separates **official Version Calendar facts** from **pre-release community kit previews**, compares **Cinderella vs Red Rose vs Version 1.1 Bunsen**, and lists what you can safely prepare before 4 January without wasting Vitality.
 
 ## Banner dates, official identity & pity carryover
 
@@ -24,6 +24,7 @@ order: 3.47
 | **Character banner** | *Limited-Time Repertoire:* **The Rose Upon the Pool/Rood of Blood** (`血染めの聖像に咲くバラ`) |
 | **Official profile** | [**Red Rose (Dancer)**](../../characters/#red-rose) — 5-star **Saviour** (`The Rose as an Engine of War`) |
 | **Paired Motive banner** | *Limited-Time Monologue:* **The Bloodbath Mystery** / *Wars of the Roses* (`血の風呂の謎`) |
+| **Character story quest** | **Where Love Withers** (`愛と凋零`) — unlocks 4 Jan (complete main story / Informant progression & Reputation Lv. prerequisites) |
 | **Shot & pity carryover** | **Judgement Shots** (`80` 50/50 · `100` hard guarantee, **carries over from Cinderella**) · **Deduction Shots** (`80` guarantee on Motive) |
 
 Check the live banner **Details** menu on 4 January for exact hourly switchover timestamps in your server timezone. See our [gacha pity & currency guide](../gacha-currencies-banners/) for full Shot rules.
@@ -55,10 +56,11 @@ Because limited character pity (**Soft Pity starts at pull 66**, `80` 50/50 · `
 
 Until Red Rose’s exact in-game ascension numbers go live on 4 January, focus only on **universally reusable resources**:
 
-1. **Save Judgement Shots & Reactor Crystals:** Do **not** convert Reactor Crystals into Simulation Shots (`110+` are already free). Keep **Judgement Shots** banked toward Red Rose’s `100`-pull hard guarantee.
-2. **Hold Stabilisers for high Crisis Level:** Save your Vitality refills—including the **Dec 16 `Stabiliser ×10` mail**—until your **Crisis Level** unlocks upper-tier purple/gold domain drops.
-3. **Stockpile Ounces, universal EXP & Bookmarks:** General currency and upgrade books transfer safely to any character without risking wasted domain runs.
-4. **Confirm your 2-team split first:** Before raising another support, map out your **Thought Experiment Room 5+** squads inside our [2-team & material planner](../../tools/material-planner/). Once Red Rose unlocks on 4 January, enter her verified live upgrade costs there to track exact shortages.
+1. **Save Judgement Shots & clear Dec 31 *Handbook to Short Jaunts*:** Do **not** convert Reactor Crystals into Simulation Shots (`110+` are already free). Starting **31 December**, complete the daily City Roaming tasks in ***Handbook to Short Jaunts*** (`2026/12/31 – 2027/01/16–17`) to bank extra Reactor Crystals toward Red Rose’s `100`-pull hard guarantee.
+2. **Clear *Where Love Withers* prerequisites:** Finish Main Story and relevant Informant commissions plus Reputation Lv. goals ahead of **4 January** so Red Rose’s personal story quest opens immediately.
+3. **Hold Stabilisers for high Crisis Level:** Save your Vitality refills—including the **Dec 16 `Stabiliser ×10` mail**—until your **Crisis Level** unlocks upper-tier purple/gold domain drops.
+4. **Stockpile Ounces, universal EXP & Bookmarks:** General currency and upgrade books transfer safely to any character without risking wasted domain runs.
+5. **Confirm your 2-team split first:** Before raising another support, map out your **Thought Experiment Room 5+** squads inside our [2-team & material planner](../../tools/material-planner/). Once Red Rose unlocks on 4 January, enter her verified live upgrade costs there to track exact shortages.
 
 ## Quick clarification on Ashley (`アシュリー`) & Cinderella
 

@@ -3,22 +3,22 @@ translationId: redeem-codes
 locale: ja
 slug: redeem-codes
 title: '白銀の城 シリアルコード・引換コード一覧（SHIBUYA含む有効7種＆期限切れ一覧）'
-summary: '2026年12月26日最新の引換コード一覧。SHIBUYA・JPOOH・SP1214・SP777・SP888・SILVERGIFT・SILVERPALACESPBを有効収録。SILVERPALACE1214は12/22終了済み。'
+summary: '2026年12月29日最新の引換コード一覧。SHIBUYA・JPOOH・SP1214・SP777・SP888・SILVERGIFT・SILVERPALACESPBを有効収録。SILVERPALACE1214は12/22終了済み。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後確認（2026年12月26日）'
-updatedAt: '2026-12-26'
-revision: 7
-sourceRevision: 7
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-20261215, community-codes-jpooh-20261218, community-codes-shibuya-20261226]
+gameVersion: 'Ver.1.0 開服後確認（2026年12月29日）'
+updatedAt: '2026-12-29'
+revision: 8
+sourceRevision: 8
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-20261215, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229]
 order: 0.5
 ---
-**2026年12月26日時点で確認されている有効なプロモコードは全7種（新たに追加確認された `SHIBUYA` を含む）です。なお、目玉コードだった `SILVERPALACE1214`（リアクター結晶×1,600）は 12月22日00:59 JST（12月21日23:59 UTC+8）で終了済みです。** また `SILVERPALACESPB` は海外コミュニティで **Americasサーバー限定** の報告があります。コード不要で受け取れる**12/19無料★5選択2種＆30連補填**は[★5選択おすすめガイド](../five-star-selector-guide/)と[配布まとめ](../launch-rewards/)をご覧ください。
+**2026年12月29日時点で確認されている有効なプロモコードは全7種（`SHIBUYA` を含む）です。なお、目玉コードだった `SILVERPALACE1214`（リアクター結晶×1,600）は 12月22日00:59 JST（12月21日23:59 UTC+8）で終了済みです。** また `SILVERPALACESPB` は海外コミュニティで **Americasサーバー限定** の報告があります。コード不要で受け取れる**12/19無料★5選択2種＆30連補填**は[★5選択おすすめガイド](../five-star-selector-guide/)と[配布まとめ](../launch-rewards/)をご覧ください。
 
 ## 白銀の城の引換コードと有効期間
 
-| コード | 報酬内容 | ステータス（12月26日確認） | 出典区分 |
+| コード | 報酬内容 | ステータス（12月29日確認） | 出典区分 |
 | --- | --- | --- | --- |
 | **`SHIBUYA`** | ゲーム内通貨・育成素材 *(詳細はメールで確認)* | **利用可能**（追加確認分・早めの入力推奨） | 海外コミュニティ追跡 |
 | **`JPOOH`** | **オンス×20,000**、『万物の研究』発展×2、推理の金張りしおり×2 | **利用可能**（終了日未発表のため早めに） | 開服後メディア・攻略班確認 |
@@ -76,6 +76,6 @@ order: 0.5
 
 ## 「難事件発生」の報酬とは別？
 
-**別の手続きです。** [難事件発生](../mystery-unveiled/)の手動受け取りは**残り3日（12月29日11:00 JST終了）**です。また、**事前登録3,500万人報酬**（★4 `コーディリア`＋推理弾×20）、**「開幕ログイン」**（精査弾×10）、**1,100万DL記念メール**（精査弾×20＋解明弾×10）、**12/16特別物資**（`Stabiliser×10`）、**12/19「開発チームからの手紙」**（**★5キャラ＆モーティヴ選択配布＋30連補填**）、**12/24 `Ver.1.0.1.21` 補填**（リアクター結晶×100・1/22まで）はすべてコード不要の別配布です。詳細は[★5選択おすすめガイド](../five-star-selector-guide/)と[リリース記念特典まとめ](../launch-rewards/)をご覧ください。
+**別の手続きです。** [難事件発生](../mystery-unveiled/)の手動受け取りは **12月29日11:00 JST（10:00 UTC+8）に終了済み**です。また、**事前登録3,500万人報酬**（★4 `コーディリア`＋推理弾×20）、**「開幕ログイン」**（精査弾×10）、**1,100万DL記念メール**（精査弾×20＋解明弾×10）、**12/16特別物資**（`Stabiliser×10`）、**12/19「開発チームからの手紙」**（**★5キャラ＆モーティヴ選択配布＋30連補填**）、**12/24 `Ver.1.0.1.21` 補填**（リアクター結晶×100・1/22まで）はすべてコード不要の別配布です。詳細は[★5選択おすすめガイド](../five-star-selector-guide/)と[リリース記念特典まとめ](../launch-rewards/)をご覧ください。
 
 [リリース日程](../launch-preparation/)、コードの交換期限、事前イベントの受け取り期限を分けて確認しましょう。事前登録やダウンロードだけでは、どちらの受け取りも完了しません。

@@ -7,11 +7,11 @@ summary: 'Ver.1.0イベント＆ショップまとめ：探偵パス「探偵パ
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月26日）'
-updatedAt: '2026-12-26'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226]
+gameVersion: 'Ver.1.0 開催中イベント＆ショップまとめ（2026年12月29日）'
+updatedAt: '2026-12-29'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226, community-dec31-jan4-events-20261229]
 order: 3.3
 ---
 **Ver.1.0「燃え尽きた世界」（`2026/12/14 – 2027/01/24`）の正式版では、1,100万DL記念配布や期間限定推理「死者蘇生の謎」、衣装抽選「宵闇の星」、シーズンパス「探偵パス」、21日更新パックがすべて開催中です。** 地域別の販売価格や「宵闇の星」2回目以降の鍵消費数はゲーム内ショップで確認したうえで「賢者の石」を交換してください。
@@ -23,7 +23,8 @@ order: 3.3
 | **1,100万DL記念メール** | 開催中 ～ **2027/1/25 6:59:59（JST）** | **精査弾×20＋解明弾×10**をゲーム内メール配布（配布合計[186連まとめ](../launch-rewards/)） |
 | **開幕ログイン＆14日間の再演** | 開催中（【街の行事】） | **精査弾×10**（7日ログイン）＋ **★5シンシア2世**・**白昼夢の謎**・**推理弾×20** |
 | **奇事件「死者蘇生の謎」** | **2026/12/14 ～ 2027/1/24** | 第1章2幕後解放。真エンドで **★4守護者モーティヴ「死者蘇生の謎」**獲得（[攻略](../curious-deductions/)） |
-| **Ver.1.0 Twitch Drops** | **2026/12/14 ～ 2027/1/4 13:00（JST）** | 累計2時間視聴でオンス×25,000、しおり、結晶×50ほか |
+| **小旅行ガイド** *(予告ミニイベント)* | **2026/12/31 ～ 2027/1/16〜17** | 街の探索・デイリー達成で**リアクター結晶**ほかを獲得（第2弾前の準備イベント） |
+| **Ver.1.0 Twitch Drops** | **2026/12/14 ～ 2027/1/4 13:00（JST）** *(残り6日)* | 累計2時間視聴でオンス×25,000、しおり、結晶×50ほか |
 | **宵闇の星**（`id=305`） | 開催中 ～ **2027/1/25 6:59:59（JST）** | 全10個のボックスガチャ形式・**初回無料**。馬「ノクス」、衣装「魔法の夜」、弾計20個 |
 | **探偵パス**（`id=281`） | 開催中 ～ **2027/2/17 3:59:59（サーバー時間）** *(購入は2:59:59まで)* | 無料枠＋有料2段階（真理の道標・真理の青写真）。結晶・各弾・探偵パスの謎解き集 |
 | **開幕特典**（`id=269`） | **常設販売**（購入上限1回） | 3日間のログイン形式で **★5モーティヴ「鏡に映る二人の謎」**、結晶×160、推理弾×1 |

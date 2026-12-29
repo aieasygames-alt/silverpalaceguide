@@ -3,22 +3,22 @@ translationId: redeem-codes
 locale: en
 slug: redeem-codes
 title: 'Silver Palace codes (Dec 2026): active codes (incl. SHIBUYA) & expired list'
-summary: 'Active Silver Palace redeem codes as of 26 Dec 2026: SHIBUYA, JPOOH, SP1214, SP777, SP888, SILVERGIFT & SILVERPALACESPB. SILVERPALACE1214 expired Dec 21.'
+summary: 'Active Silver Palace redeem codes as of 29 Dec 2026: SHIBUYA, JPOOH, SP1214, SP777, SP888, SILVERGIFT & SILVERPALACESPB. SILVERPALACE1214 expired Dec 21.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch check (26 December 2026)'
-updatedAt: '2026-12-26'
-revision: 7
-sourceRevision: 7
-sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-20261215, community-codes-jpooh-20261218, community-codes-shibuya-20261226]
+gameVersion: 'Version 1.0 launch check (29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 8
+sourceRevision: 8
+sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-35m-en, official-35m-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-20261215, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229]
 order: 0.5
 ---
-**Seven tracked promo codes remain active as of 26 December 2026 (including the newly tracked `SHIBUYA`), while the primary launch code `SILVERPALACE1214` (1,600 Reactor Crystals) has expired (`21 December, 23:59 UTC+8 / 22 December, 00:59 JST`).** Players report **`SILVERPALACESPB`** may be restricted primarily to the **Americas** server. For the **free dual 5★ selectors** and **30-pull mail compensation** (no code needed), see our [5-Star Selector guide](../five-star-selector-guide/) and [updated launch rewards summary](../launch-rewards/).
+**Seven tracked promo codes remain active as of 29 December 2026 (including `SHIBUYA`), while the primary launch code `SILVERPALACE1214` (1,600 Reactor Crystals) has expired (`21 December, 23:59 UTC+8 / 22 December, 00:59 JST`).** Players report **`SILVERPALACESPB`** may be restricted primarily to the **Americas** server. For the **free dual 5★ selectors** and **30-pull mail compensation** (no code needed), see our [5-Star Selector guide](../five-star-selector-guide/) and [updated launch rewards summary](../launch-rewards/).
 
 ## Silver Palace code and validity
 
-| Code | Rewards | Status (checked 26 December) | Source type |
+| Code | Rewards | Status (checked 29 December) | Source type |
 | --- | --- | --- | --- |
 | **`SHIBUYA`** | Currency & upgrade materials *(verify exact live mail)* | **Active event/holiday promo** (newly tracked; redeem promptly) | Launch press & Reddit trackers |
 | **`JPOOH`** | **Ounce ×20,000**, The Science of All Things: Vol. III ×2, Gold Bookmark of Simulation ×2 | **Active launch promo** (redeem promptly) | Launch press & community roundups |
@@ -76,6 +76,6 @@ During launch traffic spikes, the official web portal can load slowly; if so, re
 
 ## Is this the same as Mystery Unveiled rewards?
 
-**No.** Redeem codes are separate from mail campaigns and web events. [Mystery Unveiled](../mystery-unveiled/) manual claiming of up to six drawn entries closes in **3 days (29 December, 10:00 UTC+8)**. The **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), **Opening Sign In** (`Judgement Shot ×10`), **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 16 Special Supplies** (`Stabiliser ×10`), **Dec 19 *A Letter from Silver Studio*** (**free 5★ Character & Motive selectors + 30-pull mail compensation**), and **Dec 24 `Ver.1.0.1.21` compensation** (`Reactor Crystal ×100`, until **22 Jan 2027**) require **no redeem code**—see our [5-Star Selector guide](../five-star-selector-guide/) and [launch rewards breakdown](../launch-rewards/).
+**No.** Redeem codes are separate from mail campaigns and web events. [Mystery Unveiled](../mystery-unveiled/) manual claiming of up to six drawn entries **closed on 29 December, 10:00 UTC+8 (`11:00 JST`)**. The **35M pre-registration rewards** (**4★ Cordelia**, `Simulation Shot ×20`), **Opening Sign In** (`Judgement Shot ×10`), **11M Downloads Welcome Gift** (`Judgement ×20 + Deduction ×10`, until **25 Jan 2027**), **Dec 16 Special Supplies** (`Stabiliser ×10`), **Dec 19 *A Letter from Silver Studio*** (**free 5★ Character & Motive selectors + 30-pull mail compensation**), and **Dec 24 `Ver.1.0.1.21` compensation** (`Reactor Crystal ×100`, until **22 Jan 2027**) require **no redeem code**—see our [5-Star Selector guide](../five-star-selector-guide/) and [launch rewards breakdown](../launch-rewards/).
 
 Keep the [launch dates](../launch-preparation/), code deadline and event claim deadline separate. Downloading the game or pre-registering alone does not complete either claim.

@@ -7,10 +7,10 @@ summary: 'Version 1.0 launch character tier overview (Cinderella, Gratia, Tinsle
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 launch consensus (18 December 2026)'
-updatedAt: '2026-12-26'
-revision: 5
-sourceRevision: 5
+gameVersion: 'Version 1.0 launch consensus (29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 6
+sourceRevision: 6
 sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, official-studio-letter-20261219, community-meta-20261215, community-gacha-pity-20261215, community-codes-shibuya-20261226]
 order: 0.9
 ---
@@ -39,8 +39,8 @@ order: 0.9
 Follow this order during your first 48 hours to avoid missing time-gated rewards and exploration unlocks:
 
 1. **Push Main Story first:** Focus on early story chapters until you unlock **Mail** (for 35M rewards & codes), **Revelations** (~20–30 minutes in), **City Events** (to trigger the 7-day **Opening Sign In** for `Judgement Shot ×10`), and core combat mechanics (Parry, Tactical Assault, Resonance).
-2. **Claim dual 5★ selectors, 206+ pulls & active codes:** Pick smartly via our [5-Star Selector guide](../five-star-selector-guide/), redeem [active promo codes (`SHIBUYA` + 6 others; `SILVERPALACE1214` expired Dec 21)](../redeem-codes/), collect your **Dec 19 30-pull comp**, **11M Welcome Gift**, **35M mail** (**4★ Cordelia**), and finish [Mystery Unveiled](../mystery-unveiled/) by **29 December (3 days left)**.
-3. **Activate Mind Nodes while exploring:** Tag every **Mind Node** (`マインドノード`) waypoint you pass across Silvernia districts to expand fast travel and save backtracking time later.
+2. **Claim dual 5★ selectors, 206+ pulls & active codes:** Pick smartly via our [5-Star Selector guide](../five-star-selector-guide/), redeem [active promo codes (`SHIBUYA` + 6 others; `SILVERPALACE1214` expired Dec 21)](../redeem-codes/), and collect your **Dec 19 30-pull comp**, **11M Welcome Gift**, and **35M mail** (**4★ Cordelia**) *(note: pre-launch [Mystery Unveiled](../mystery-unveiled/) closed on 29 Dec)*.
+3. **Activate Mind Nodes while exploring:** Tag every **Mind Node** (`マインドノード`) waypoint you pass across Silvernia districts to expand fast travel ([Publishing, Free Time & Mind Nodes guide](../free-time-publishing-mind-nodes/)).
 4. **Raise Fame Rank:** Complete city investigations and deductions consistently to push your **Fame Rank** (`名声ランク`), unlocking new zones, story steps and progression systems.
 5. **Unlock City Property & daily Butler tasks:** Once **City Property** unlocks, deploy spare characters into **Intel Zones** to passively generate **Antique Coins** (spent in the Info Exchange for 5★ Motives and upgrade materials), and assign a **Butler** daily for affinity and small combat buffs.
 

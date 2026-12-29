@@ -7,11 +7,11 @@ summary: 'Live Version 1.0 Silver Palace events & shop guide: Mysteries of the T
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Live Version 1.0 events & shop notices (26 December 2026)'
-updatedAt: '2026-12-26'
-revision: 4
-sourceRevision: 4
-sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226]
+gameVersion: 'Live Version 1.0 events & shop notices (29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 5
+sourceRevision: 5
+sourceIds: [official-starlight-en, official-starlight-ja, official-warrant-en, official-warrant-ja, official-packs-en, official-packs-ja, official-launch-preview-en, official-launch-preview-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, community-twitch-drops-20261215, community-resurrection-mystery-20261218, community-starlight-keys-20261219, community-bp-motives-20261226, community-dec31-jan4-events-20261229]
 order: 3.3
 ---
 **Silver Palace Version 1.0 (*Burned to Cinders*, `2026/12/14 – 2027/01/24`) is live across all platforms with free mail campaigns, the limited *The Resurrection Mystery* deduction event, the *Starlight Gleaning* cosmetic draw, *Truthfinder’s Warrant* Battle Pass and rotating 21-day Shot bundles.** Check regional store pricing and escalating key counts in the live shop before spending **Philosopher’s Stones**.
@@ -23,7 +23,8 @@ order: 3.3
 | **11M Downloads Welcome Gift** | Live – **2027/01/25 05:59:59 (UTC+8)** | Free via Mail: **Judgement Shot ×20** + **Deduction Shot ×10** (all [186 launch pulls](../launch-rewards/)) |
 | **Opening Sign In & Fortnight** | Live in **City Events** | **Judgement Shot ×10** (7-day login) + **5★ Cynthia II**, **The Daydream Mystery** & **20 Simulation Shots** |
 | **The Resurrection Mystery** | **2026/12/14 – 2027/01/24** | Unlocks after Ch.1 Act 2; True Ending awards **4★ Guardian Motive: The Resurrection Mystery** ([3-ending guide](../curious-deductions/)) |
-| **Version 1.0 Twitch Drops** | **2026/12/14 – 2027/01/04 12:00 (UTC+8)** | Watch 2h total for Ounce ×25,000, Bookmarks, Threads & Reactor Crystal ×50 |
+| **Handbook to Short Jaunts** *(upcoming)* | **2026/12/31 – 2027/01/16–17** | Daily City Roaming mini-event awarding **Reactor Crystals** & progression items ahead of Phase 2 |
+| **Version 1.0 Twitch Drops** | **2026/12/14 – 2027/01/04 12:00 (UTC+8)** *(6 days left)* | Watch 2h total for Ounce ×25,000, Bookmarks, Threads & Reactor Crystal ×50 |
 | **Starlight Gleaning** (`id=304`) | Live – **2027/01/25 05:59:59 (UTC+8)** | 10-egg non-repeating pool; **1st draw free**; includes **Silverium Pegasus: Nightstride** & **20 Shots** |
 | **Truthfinder’s Warrant** (`id=280`) | Live – **2027/02/17 03:59:59 (server time)** *(paid closes 02:59:59)* | Free tier + 2 paid tiers (**Beacon of Truth** / **Vision of Truth**); Crystals, Shots & **Mysteries of the Truthfinder** |
 | **Grand Opening Pack** (`id=268`) | **Permanent** (limit 1 per account) | 3-day login bundle granting **5★ Motive: The Doppelganger Mystery**, **Reactor Crystal ×160** & **Simulation Shot ×1** |

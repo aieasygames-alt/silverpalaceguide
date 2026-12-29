@@ -3,14 +3,14 @@ translationId: beginner-guide
 locale: en
 slug: beginner-guide
 title: 'Silver Palace beginner guide: where to start (Version 1.0 live)'
-summary: 'Version 1.0 beginner hub (26 Dec): dual 5★ selectors, 206+ free pulls, active codes (incl. SHIBUYA), free 5★ Cynthia II & 4★ Cordelia, Epiphanies, Collective Nightmares & daily loop.'
+summary: 'Version 1.0 beginner hub (29 Dec): dual 5★ selectors, 206+ free pulls, active codes (incl. SHIBUYA), BP Motives, Publishing/Free Time, Dec 31 event & Jan 4 Red Rose.'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Version 1.0 global launch live (26 December 2026)'
-updatedAt: '2026-12-26'
-revision: 9
-sourceRevision: 9
+gameVersion: 'Version 1.0 global launch live (29 December 2026)'
+updatedAt: '2026-12-29'
+revision: 10
+sourceRevision: 10
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-shibuya-20261226, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
@@ -29,7 +29,7 @@ Work through the live Version 1.0 priorities below before spending pulls or stam
 | Your next task | Where to go right now |
 | --- | --- |
 | Pick your server & avoid locks | Check our [day-one irreversible checklist](../day-one-checklist/) (4 isolated servers, 72h name cooldown, gender lock) and [protagonist & CV guide](../protagonist-choice/). |
-| Claim dual 5★ selectors & 206+ pulls | Pick smartly with our [5-Star Selector guide](../five-star-selector-guide/), redeem [active codes (`SHIBUYA` + 6 promos)](../redeem-codes/), claim [206+ pulls & Dec 19/24 mail](../launch-rewards/), and finish [Mystery Unveiled](../mystery-unveiled/) by **Dec 29 (3 days left)**. |
+| Claim dual 5★ selectors & 206+ pulls | Pick smartly with our [5-Star Selector guide](../five-star-selector-guide/), redeem [active codes (`SHIBUYA` + 6 promos)](../redeem-codes/), claim [206+ pulls & Dec 19/24 mail](../launch-rewards/), and compare [Battle Pass 4★ Motives](../battle-pass-motives-guide/) *(Mystery Unveiled ended Dec 29)*. |
 | Plan pulls & free 5★ builds | Read [80/100 gacha pity & Shot rules](../gacha-currencies-banners/), [reroll guide](../reroll-beginner-banner/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/). |
 | Set up your daily/weekly routine | Follow our [Vitality / Free Time, Fame Rank & City Property guide](../daily-weekly-routine-stamina/) before Monday 04:00 weekly resets. |
 | Solve city safes & cases safely | Use spoiler-gated [25+ Silvernia lockbox codes](../puzzles-lockbox-codes/) and [The Resurrection Mystery 3-ending guide](../curious-deductions/). |
@@ -40,7 +40,7 @@ If you are comparing launch-week teams and progression priorities, jump to our [
 
 **Silver Palace** runs across **four isolated regional servers** (`Americas`, `Asia`, `Europe`, `HK, MO, TW`) with **cross-save and cross-play within the same server** across PC, PS5, iOS and Android. Before creating your character, verify your target server and storage margins (**115 GB+ SSD** on PC, **75 GB+** on PS5, **40 GB+** on iOS, **35 GB+** on Android) on [launch status](../launch-preparation/) and [platform downloads](../platforms-downloads/).
 
-If you participated in **Mystery Unveiled**, draws are closed (**13 Dec**) and **manual one-time claiming is open until 29 December, 10:00 UTC+8** (`11:00 JST`). Record your drawn slots in our [event reward planner](../../tools/event-rewards/) and read the [Mystery Unveiled claim & 6-slot priority guide](../mystery-unveiled/) before locking your recipient character.
+The pre-launch **Mystery Unveiled** web event is now **closed** (draws ended **13 Dec**; manual claims closed **29 Dec, 10:00 UTC+8 / 11:00 JST**)—its [archived guide](../mystery-unveiled/) and [reward worksheet](../../tools/event-rewards/) remain available for reference.
 
 ## Before spending: separate codes, banners and equipment
 
@@ -101,8 +101,8 @@ A matching name helps you identify the same mechanism; it does not show that a J
 
 ## Pick your next reference
 
-- **Selectors, codes & pulls:** [5-Star Selector guide](../five-star-selector-guide/), [active codes (`SHIBUYA` + 6)](../redeem-codes/), [206+ launch pulls](../launch-rewards/), [Mystery Unveiled (Dec 29 — 3 days left)](../mystery-unveiled/), and [Red Rose pull guide (01/04)](../red-rose-pull-guide-prep/).
-- **Daily loop, teams & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [Hilbert’s Hotel & Thought Experiment](../endgame-hilbert-thought-experiment/), [best Epiphany per character](../epiphany-best-per-character-guide/), [best v1.0 teams](../best-teams-f2p-endgame/), [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
+- **Selectors, codes & pulls:** [5-Star Selector guide](../five-star-selector-guide/), [Battle Pass 4★ Motives ranked](../battle-pass-motives-guide/), [active codes (`SHIBUYA` + 6)](../redeem-codes/), [206+ launch pulls](../launch-rewards/), [Mystery Unveiled (archived — ended Dec 29)](../mystery-unveiled/), and [Red Rose pull guide (01/04)](../red-rose-pull-guide-prep/).
+- **Daily loop, teams & builds:** [daily/weekly stamina & Property guide](../daily-weekly-routine-stamina/), [Publishing, Free Time & Mind Nodes](../free-time-publishing-mind-nodes/), [Hilbert’s Hotel & Thought Experiment](../endgame-hilbert-thought-experiment/), [best Epiphany per character](../epiphany-best-per-character-guide/), [best v1.0 teams](../best-teams-f2p-endgame/), [Rex, Tinsley & Gratia builds](../rex-tinsley-gratia-build-guide/), [Cynthia II build](../cynthia-ii-build-guide/), and [Cinderella build](../cinderella-build-guide/).
 - **Combat & terminology:** [combat basics](../combat-basics/), [equipment guide](../equipment-system/), and [English–Japanese glossary](../../tools/glossary/).
 - **Puzzles, cases & support:** [Collective Nightmares & Pseudo-Werewolf case](../collective-nightmares-werewolf-case/), [25+ lockbox codes](../puzzles-lockbox-codes/), [The Resurrection Mystery 3-ending guide](../curious-deductions/), [PS5 cross-save, controller & PC graphics](../ps5-cross-save-controller-graphics/), [crash fixes](../crash-error-fixes/), and [official support](../official-support-streaming-rules/).
 - **Your local tools:** [field notes](../../exploration/) and [material worksheet](../../tools/material-planner/).

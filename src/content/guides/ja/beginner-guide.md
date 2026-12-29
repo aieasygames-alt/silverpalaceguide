@@ -3,14 +3,14 @@ translationId: beginner-guide
 locale: ja
 slug: beginner-guide
 title: '白銀の城 初心者ガイド：最初に確認したいこと（Ver.1.0正式版対応）'
-summary: '『白銀の城』Ver.1.0（12/26最新）入門ガイド。無料★5選択2種、206連相当配布、有効コード（SHIBUYA含む）、キャラ別啓示、集団悪夢＆人狼モドキ攻略への導線を整理。'
+summary: '『白銀の城』Ver.1.0（12/29最新）入門ガイド。無料★5選択2種、206連相当配布、探偵パス武器、発行・空き時間、12/31小旅行ガイド・1/4レッドローズ予定を整理。'
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0.1.21 正式サービスガイド（2026年12月26日）'
-updatedAt: '2026-12-26'
-revision: 9
-sourceRevision: 9
+gameVersion: 'Ver.1.0.1.21 正式サービスガイド（2026年12月29日）'
+updatedAt: '2026-12-29'
+revision: 10
+sourceRevision: 10
 sourceIds: [official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-global, elementa-launch-20261031, official-overture-en, official-overture-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, official-morgue-en, official-morgue-ja, official-roles-en, official-roles-ja, official-launch-en-20261214, official-launch-ja-20261214, official-11m-welcome-20261218, official-studio-letter-20261219, official-patch-10121-20261224, community-codes-shibuya-20261226, community-daily-stamina-20261218, community-meta-20261215]
 order: 0
 ---
@@ -29,7 +29,7 @@ order: 0
 | 次にすること | すぐ確認できるガイド |
 | --- | --- |
 | サーバーと不可逆要素を確認 | [取り返しのつかない要素＆開服チェックリスト](../day-one-checklist/)（4つの独立サーバー、性別固定、名前変更72時間）と[主人公・CV解説](../protagonist-choice/) |
-| 無料★5選択2種＆206連相当を回収 | 被りを防ぐ[★5選択おすすめガイド](../five-star-selector-guide/)、[有効コード7種（`SHIBUYA` ほか）](../redeem-codes/)、[206連相当＆12/19・12/24補填](../launch-rewards/)、[難事件発生（12/29・残り3日）](../mystery-unveiled/) |
+| 無料★5選択2種＆206連相当を回収 | 被りを防ぐ[★5選択おすすめガイド](../five-star-selector-guide/)、[有効コード7種（`SHIBUYA` ほか）](../redeem-codes/)、[206連相当＆12/19・12/24補填](../launch-rewards/)、[探偵パスの謎解き集おすすめ](../battle-pass-motives-guide/) *(難事件発生は12/29終了)* |
 | ガチャ天井と無料★5編成を決める | [ガチャ天井80/100連と3種の弾](../gacha-currencies-banners/)、[リセマラ解説](../reroll-beginner-banner/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/) |
 | 日課・スタミナ・名声ランクを回す | [毎日・毎週やるべきこと（スタミナ・不動産・危機レベル）](../daily-weekly-routine-stamina/)（月曜04:00リセット対策） |
 | 街中の金庫と事件を解く | ネタバレ配慮の[全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)と[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/) |
@@ -40,7 +40,7 @@ order: 0
 
 『白銀の城』は **`Americas`、`Asia`、`Europe`、`HK,MO,TW` の4つの独立サーバー**に分かれており、**同じサーバー内であれば PC・PS5・iOS・Android でクロスセーブに対応**しています。空き容量目安（PC **115GB以上 SSD推奨**、PS5 **75GB以上**、iOS **40GB以上**、Android **35GB以上**）と配信リンクは[正式リリース状況](../launch-preparation/)と[対応機種・ダウンロード案内](../platforms-downloads/)でご確認ください。
 
-事前イベント<strong>「難事件発生」</strong>の抽選は12月14日00:59 JSTで終了しましたが、**最大6点の1回限定手動受け取りは12月29日11:00 JSTまで開放中**です。[報酬計画表](../../tools/event-rewards/)で候補を確認し、[難事件発生の受取＆おすすめ6枠ガイド](../mystery-unveiled/)を参考に本サーバーのキャラへ受け取ってください。
+事前イベント<strong>「難事件発生」</strong>は抽選（12/14）・手動受取（12/29 11:00 JST）ともに**終了済み**です。用語確認や記録は[終了アーカイブ](../mystery-unveiled/)および[報酬計画表](../../tools/event-rewards/)をご参照ください。
 
 ## 通貨を使う前に：コード・ガチャ・装備を分ける
 
@@ -101,8 +101,8 @@ order: 0
 
 ## 次に読む資料を選ぶ
 
-- **★5選択・コード・配布：** [★5選択おすすめガイド](../five-star-selector-guide/)、[有効コード7種（`SHIBUYA` ほか）](../redeem-codes/)、[206連相当配布まとめ](../launch-rewards/)、[難事件発生（残り3日）](../mystery-unveiled/)、[レッドローズ引くべき？(1/4)](../red-rose-pull-guide-prep/)
-- **日課・終盤・啓示・編成：** [日課・週課＆スタミナ・不動産](../daily-weekly-routine-stamina/)、[ヒルベルトホテル＆思考実験](../endgame-hilbert-thought-experiment/)、[啓示キャラ別おすすめ](../epiphany-best-per-character-guide/)、[最強パーティ編成](../best-teams-f2p-endgame/)、[レックス・ティンズリー・クラティ](../rex-tinsley-gratia-build-guide/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/)
+- **★5選択・コード・配布：** [★5選択おすすめガイド](../five-star-selector-guide/)、[探偵パスの謎解き集おすすめ](../battle-pass-motives-guide/)、[有効コード7種（`SHIBUYA` ほか）](../redeem-codes/)、[206連相当配布まとめ](../launch-rewards/)、[難事件発生（アーカイブ・12/29終了）](../mystery-unveiled/)、[レッドローズ引くべき？(1/4)](../red-rose-pull-guide-prep/)
+- **日課・終盤・啓示・編成：** [日課・週課＆スタミナ・不動産](../daily-weekly-routine-stamina/)、[発行・空き時間＆マインドノード](../free-time-publishing-mind-nodes/)、[ヒルベルトホテル＆思考実験](../endgame-hilbert-thought-experiment/)、[啓示キャラ別おすすめ](../epiphany-best-per-character-guide/)、[最強パーティ編成](../best-teams-f2p-endgame/)、[レックス・ティンズリー・クラティ](../rex-tinsley-gratia-build-guide/)、[シンシア2世ビルド](../cynthia-ii-build-guide/)、[シンデレラビルド](../cinderella-build-guide/)
 - **戦闘と用語：** [戦闘の基本](../combat-basics/)、[装備システム解説](../equipment-system/)、[英日用語リファレンス](../../tools/glossary/)
 - **謎解き・事件・トラブル対策：** [集団悪夢＆人狼モドキ攻略](../collective-nightmares-werewolf-case/)、[全街区の金庫パスコード一覧](../puzzles-lockbox-codes/)、[「死者蘇生の謎」全3エンディング攻略](../curious-deductions/)、[PS5連携・コントローラー＆PC画質設定](../ps5-cross-save-controller-graphics/)、[クラッシュ・エラー対処法](../crash-error-fixes/)、[公式サポート窓口](../official-support-streaming-rules/)
 - **個人用ツール：** [探索ノート](../../exploration/) と [素材計画表](../../tools/material-planner/)

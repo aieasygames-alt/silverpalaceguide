@@ -7,10 +7,10 @@ summary: '白銀の城の開服後最強キャラ評価（シンデレラ、ク�
 category: preparation
 status: published
 verification: editorial
-gameVersion: 'Ver.1.0 開服後環境（2026年12月18日）'
-updatedAt: '2026-12-26'
-revision: 5
-sourceRevision: 5
+gameVersion: 'Ver.1.0 開服後環境（2026年12月29日）'
+updatedAt: '2026-12-29'
+revision: 6
+sourceRevision: 6
 sourceIds: [official-calendar-en, official-calendar-ja, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-roles-en, official-roles-ja, official-11m-welcome-20261218, official-studio-letter-20261219, community-meta-20261215, community-gacha-pity-20261215, community-codes-shibuya-20261226]
 order: 0.9
 ---
@@ -37,8 +37,8 @@ order: 0.9
 ## 開服1〜3日目の効率的な進め方
 
 1. **まずはメインストーリーを優先進行：** 開始後約20〜30分で解放される**メール機能**・**ガチャ**に加え、【**街の行事**】（**開幕ログイン**7日間で`精査弾×10`）や戦闘システム（パリィ・奇襲・共振）を最優先で解放します。
-2. **★5選択2種・206連相当＆有効コードを回収：** [★5選択おすすめガイド](../five-star-selector-guide/)で被りを防ぎつつ、[有効コード7種（`SHIBUYA` ほか／`SILVERPALACE1214` は12/22終了）](../redeem-codes/)、**12/19補填30連**・**1,100万DL記念30連**・**3,500万人メール**、[難事件発生（残り3日・12/29終了）](../mystery-unveiled/)を回収しましょう。
-3. **移動しながら「マインドノード」を解放：** 探索中に見かけた**マインドノード（ファストトラベル地点）**は優先して触れ、街区の移動効率を上げておきます。
+2. **★5選択2種・206連相当＆有効コードを回収：** [★5選択おすすめガイド](../five-star-selector-guide/)で被りを防ぎつつ、[有効コード7種（`SHIBUYA` ほか／`SILVERPALACE1214` は12/22終了）](../redeem-codes/)、**12/19補填30連**・**1,100万DL記念30連**・**3,500万人メール**を回収しましょう *（事前イベント[難事件発生](../mystery-unveiled/)は12/29終了済）*。
+3. **移動しながら「マインドノード」を解放：** 探索中に見かけた**マインドノード（ファストトラベル地点）**は優先して触れ、街区の移動効率を上げておきます（[発行・空き時間＆マインドノード攻略](../free-time-publishing-mind-nodes/)）。
 4. **「名声ランク」を計画的に上げる：** 事件の捜査や都市探索を進めて**名声ランク（Fame Rank）**を上げると、探索エリアや各機能が順次解放されます。
 5. **都市資産（City Property）と執事（Butler）の日課：** 解放後は派遣機能で**アンティークコイン（Antique Coins）**を稼ぎ、情報交換所で★5モーティヴや育成素材と交換します。執事設定の日課も親密度・バフ育成に役立ちます。
 

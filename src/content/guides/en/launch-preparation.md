@@ -3,15 +3,15 @@ translationId: launch-preparation
 locale: en
 slug: launch-preparation
 title: 'Silver Palace launch status: live now, server times & claim deadlines'
-summary: 'Silver Palace is live worldwide (launched Dec 14, 11:00 UTC+8 / 12:00 JST) on PC, PS5, iOS & Android. Check 4 isolated servers, active codes (SHIBUYA + 6; SILVERPALACE1214 expired), dual 5★ selectors & Dec 29 claim.'
+summary: 'Silver Palace is live worldwide (launched Dec 14) on PC, PS5, iOS & Android. Check 4 isolated servers, active codes (SHIBUYA + 6; SILVERPALACE1214 expired), dual 5★ selectors, Dec 31 mini-event & Jan 4 Red Rose.'
 category: preparation
 status: published
 verification: official-announcement
-gameVersion: '18 December 2026 v1.0 Live, 11M Welcome Gift & Dec 11 FAQs'
-updatedAt: '2026-12-18'
-revision: 11
-sourceRevision: 11
-sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218]
+gameVersion: '29 December 2026 v1.0.1.21 Live, Dec 31–Jan 4 schedule & Dec 11 FAQs'
+updatedAt: '2026-12-29'
+revision: 12
+sourceRevision: 12
+sourceIds: [official-faq-en, official-faq-ja, official-overture-en, official-overture-ja, elementa-launch-20261031, official-global, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-site-20261211, official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, community-dec31-jan4-events-20261229]
 order: 1
 ---
 ## Launch status: what has a date?
@@ -29,12 +29,12 @@ order: 1
 ### Launch & claim dates to keep separate
 
 1. **Client downloads: live now.** Uninstall any older *Dichotomy* test launcher/client first, and reserve **115 GB+ (PC SSD)**, **75 GB+ (PS5)**, **40 GB+ (iOS)** or **35 GB+ (Android)**.
-2. **Mystery Unveiled draws: closed (`13 December, 23:59 UTC+8`).** Web-event draws have ended; return to the event site **now through 29 December, 10:00 (UTC+8)** to complete your irreversible one-time claim after creating a character.
+2. **Mystery Unveiled: ENDED (draws `13 Dec`, claims `29 Dec, 10:00 UTC+8`).** Both windows have closed; see [archived guide](../mystery-unveiled/) for item reference.
 3. **Opening Sign In (new 14 Dec event): live now.** Unlock **City Events** in-game and sign in for 7 days to claim **Judgement Shot ×10**, alongside **Fortnight of Deduction** (`5★ Cynthia II`).
 4. **Launch code `SILVERPALACE1214` expired (21 December, 23:59 UTC+8 / 22 Dec, 00:59 JST).** Use the [7 active promo codes (`SHIBUYA`, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`)](../redeem-codes/).
-5. **Phase 1 Limited Banner (`The Ant’s Revenge`): live 14 Dec – 4 Jan.** Features **5★ Cinderella**, plus **Debut Performance** beginner 5★ within 50 Revelations.
+5. **Phase 1 Limited Banner (`The Ant’s Revenge`): ends 4 January (6 days left).** Features **5★ Cinderella**; **Handbook to Short Jaunts** begins **31 Dec**, and Phase 2 **Red Rose (*Where Love Withers*)** launches **4 Jan**.
 
-The **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent**, Simulation Shot ×20, Volume III ×10, Ounces ×80,000) and the **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10**, eligible via mail until **25 Jan 2027**) bring fixed launch totals to **186 Shot equivalents**. Read our [launch rewards summary](../launch-rewards/), [v1.0 events & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).
+The **35M pre-registration milestone rewards** (**4★ Cordelia | Delinquent**, Simulation Shot ×20, Volume III ×10, Ounces ×80,000), **11M Downloads Welcome Gift** (**Judgement Shot ×20 + Deduction Shot ×10**, eligible via mail until **25 Jan 2027**), **Dec 19 dual 5★ selectors + 30-pull comp**, and **Dec 24 `100` Crystals** bring active launch totals to **206+ Shot equivalents + dual 5★ selectors**. Read our [launch rewards summary](../launch-rewards/), [v1.0 events & Battle Pass](../version-1-events-packs/), [day-one checklist](../day-one-checklist/) and [platform specs & fixes](../platforms-downloads/).
 
 <div class="guide-section-anchor" id="mark-the-date-check-the-details"></div>
 
@@ -91,6 +91,6 @@ We have not established final launch-version material costs, drop rates, reroll 
 
 ## Can I keep drawing web-event rewards until launch?
 
-**Draws ended on 13 December 2026, 23:59 (UTC+8) (`14 December, 00:59 JST`), and the post-launch claim window is now open until 29 December 2026, 10:00 (UTC+8) (`11:00 JST`).**
+**No — both Mystery Unveiled draws (`13 December, 23:59 UTC+8`) and manual claims (`29 December, 10:00 UTC+8 / 11:00 JST`) have now ended.**
 
-Read the [event guide](../mystery-unveiled/) for the claim rules, then check the [reward worksheet](../../tools/event-rewards/) for up to six drawn entries. Claiming happens manually on the official event site after you create an in-game character.
+Read the [archived event guide](../mystery-unveiled/) or [reward worksheet](../../tools/event-rewards/) for reference on past items such as *Hero’s Instinct* and *Paper Bookmark of Conspiracy*. For ongoing rewards, see our [206+ pull launch rewards guide](../launch-rewards/).
