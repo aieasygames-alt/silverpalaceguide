@@ -7,20 +7,20 @@ summary: '『白銀の城』12月29日最新：難事件発生は12/29終了、1
 category: field-notes
 status: published
 verification: editorial
-gameVersion: '12月29日Ver.1.0.1.21更新・12/31〜1/4予定＆8月テスト報告'
-updatedAt: '2026-12-29'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229]
+gameVersion: '12月31日Ver.1.0.1.21更新・小旅行ガイド開催中＆1/4予定'
+updatedAt: '2026-12-31'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229, community-short-jaunts-20261231]
 order: 6
 ---
-**最新の確認：2026年12月29日（`Ver.1.0.1.21`）。** **「難事件発生」の手動受取は本日（12/29 11:00 JST）で終了**し、年末年始は **12/31「小旅行ガイド」開幕**、続いて **1/4（残り6日）のシンデレラ＆Twitch Drops終了・レッドローズ（「愛と凋零」）実装** へ向かいます。12/19の**無料★5選択2種＋30連補填＋66連仮天井明言**、12/24の**`Ver.1.0.1.21`（UI高速化・キャラ修正・結晶×100）**は引き続き有効です。
+**最新の確認：2026年12月31日（`Ver.1.0.1.21`）。** ミニイベント**「小旅行ガイド」が本日開幕**（`12/31〜1/16・17`：リアクター結晶・『万物の研究』発展・推理の金張りしおり・オンス獲得）。**1/4（残り4日）**にはシンデレラ＆Twitch Dropsが終了し、第2弾**レッドローズ＆個人依頼「愛と凋零」**が実装予定です（「難事件発生」は12/29終了済）。12/19の**無料★5選択2種＋30連補填＋66連仮天井明言**、12/24の**`Ver.1.0.1.21`（結晶×100）**は引き続き有効です。
 
 ## 12月5日の番組で発表されたことは？
 
-| 発表・開服後アップデート | 12月29日時点の状況・ポイント |
+| 発表・開服後アップデート | 12月31日時点の状況・ポイント |
 | --- | --- |
-| **12/31〜1/4 今後の予定** | **`12/31`：** ミニイベント「小旅行ガイド」開始（結晶ほか）。**`1/4`：** レッドローズ＆個人依頼「愛と凋零」実装、シンデレラ＆Twitch Drops終了（[事前準備](../red-rose-pull-guide-prep/)） |
+| **12/31〜1/4 開催中＆予定** | **`12/31` 開催中：** ミニイベント「小旅行ガイド」（結晶・発展・しおり・オンス）。**`1/4`（残り4日）：** レッドローズ＆個人依頼「愛と凋零」実装、シンデレラ＆Twitch Drops終了（[事前準備](../red-rose-pull-guide-prep/)） |
 | **`Ver.1.0.1.21` メンテ更新（12/24）** | **適用済み（結晶×100〜`2027/1/22`）：** キャラ/相棒/騎乗画面高速化、宝箱・触媒表示改善、**シンシア2世**（被ダメ判定修正）・**ファソ**・**アルフ**・**レックス**（2凸怒り）・**コーディリア/カブーム**（+20エネルギー）・**グシア**修正、AMD/PS5修正 |
 | **開発チームからの手紙（12/19・`Ver.1.0.1.16`）** | **メール配布中（第1章1幕2節後・遡及可）：** **★5キャラ＆モーティヴ選択配布**＋**30連補填**、**66連仮天井**公表、天井不具合修正（`100/80`・引き継ぎ維持）。[おすすめ交換先](../five-star-selector-guide/) |
 | **引換コード（有効7種 / 終了1種）** | **`SILVERPALACE1214` は12/22終了。** 有効：`SHIBUYA`・`JPOOH`・`SP1214`・`SP777`・`SP888`・`SILVERGIFT`・`SILVERPALACESPB`。[コード一覧](../redeem-codes/) |
@@ -29,7 +29,7 @@ order: 6
 | **特別物資メール（12/16）** | **Ver.1.1更新前まで対象：** **Stabiliser×10**（高危機レベル周回まで温存推奨） |
 | **初期ホットフィックス（12/14〜16）＆ AMD `26.12.1`** | **`Ver.1.0.1.21` へ統合済み：** 初期の工場進行不能・Snapdragon落ち・AMD Adrenalin 26.12.1対応。[エラー対策](../crash-error-fixes/) |
 | **不正アカウント処分の公開告知（12/16）** | **公式掲載：** 外部ツール・バグ悪用に対する回収・停止措置を公表 |
-| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）残り6日：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
+| **Ver.1.0「燃え尽きた世界」（`12/14〜1/24`）** | **第1弾（`12/14〜1/4`）残り4日：** シンデレラ「復讐の蟻」／ **第2弾（`1/4〜1/25`）：** レッドローズ ／ **1/25〜（Ver.1.1）：** ブンゼン。[ガチャガイド](../gacha-currencies-banners/) |
 | **開幕ログイン＆Ver.1.0イベント** | **開幕ログイン**（精査弾×10）、**14日間の再演**（★5シンシア2世）、**宵闇の星**、**探偵パス**、**Twitch Drops**（〜1/4）を開催中。[Ver.1.0ショップ特集](../version-1-events-packs/) |
 | **事前登録3,500万人報酬メール** | **配布中：** ★4コーディリア・推理弾×20・オンス×80,000（[206連相当まとめ](../launch-rewards/)） |
 

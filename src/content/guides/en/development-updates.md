@@ -7,20 +7,20 @@ summary: 'Silver Palace update log (29 Dec 2026): Mystery Unveiled closed Dec 29
 category: field-notes
 status: published
 verification: editorial
-gameVersion: '29 December 2026 v1.0.1.21 patch, Dec 31–Jan 4 preview & August beta archive'
-updatedAt: '2026-12-29'
-revision: 8
-sourceRevision: 8
-sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229]
+gameVersion: '31 December 2026 v1.0.1.21 patch, Handbook to Short Jaunts & Jan 4 preview'
+updatedAt: '2026-12-31'
+revision: 9
+sourceRevision: 9
+sourceIds: [official-launch-en-20261214, official-launch-ja-20261214, official-site-20261214, official-11m-welcome-20261218, official-hotfix-enforcement-20261218, official-supplies-driver-20261219, official-studio-letter-20261219, official-patch-10121-20261224, official-faq-en, official-faq-ja, official-calendar-en, official-calendar-ja, official-launch-preview-en, official-launch-preview-ja, official-preload-20261205, official-35m-en, official-35m-ja, official-beta-feedback-en, official-beta-feedback-ja, official-combat-en, official-combat-ja, official-deductions-en, official-deductions-ja, elementa-launch-20261031, community-codes-jpooh-20261218, community-codes-shibuya-20261226, community-dec31-jan4-events-20261229, community-short-jaunts-20261231]
 order: 6
 ---
-**Latest check: 29 December 2026 (`Ver.1.0.1.21`).** **Mystery Unveiled** manual claims closed today (`29 Dec, 10:00 UTC+8 / 11:00 JST`), shifting focus to **Dec 31 (*Handbook to Short Jaunts*)** and **4 January (Red Rose banner + *Where Love Withers*, 6 days away)** as Cinderella Phase 1 and Twitch Drops conclude. Recent permanent/live updates remain active: **19 December** *A Letter from Silver Studio* (`Ver.1.0.1.16`: **free dual 5★ selectors**, **66-pull Soft Pity**, **30 comp pulls**) and **24 December `Ver.1.0.1.21`** (UI speedup, character bug fixes, **100 Reactor Crystals** until `22 Jan 2027`).
+**Latest check: 31 December 2026 (`Ver.1.0.1.21`).** **Handbook to Short Jaunts** went live today (`12/31–01/16–17`, daily City Roaming rewards: Reactor Crystals, Vol. III, Gold Bookmarks & Ounces), leaving **4 days** until **4 January** (**Red Rose** banner + *Where Love Withers*, when Cinderella Phase 1 and Twitch Drops conclude). Earlier live campaigns remain active: **Mystery Unveiled** closed `29 Dec`, **19 December** *A Letter from Silver Studio* (`Ver.1.0.1.16`: **free dual 5★ selectors**, **66-pull Soft Pity**, **30 comp pulls**) and **24 December `Ver.1.0.1.21`** (**100 Reactor Crystals** until `22 Jan 2027`).
 
 ## What did the December 5 launch preview announce?
 
-| Announcement / post-launch update | Status & preparation impact (checked 29 December) |
+| Announcement / post-launch update | Status & preparation impact (checked 31 December) |
 | --- | --- |
-| **Dec 31 – Jan 4 Upcoming** | **`12/31`:** *Handbook to Short Jaunts* mini-event (daily City Roaming Crystals). **`01/04`:** Red Rose + *Where Love Withers* story quest launch; Cinderella Phase 1 & Twitch Drops end ([prep guide](../red-rose-pull-guide-prep/)) |
+| **Dec 31 – Jan 4 Live & Upcoming** | **`12/31` LIVE NOW:** *Handbook to Short Jaunts* mini-event (Reactor Crystals, Vol. III, Gold Bookmarks, Ounces). **`01/04` (4 days left):** Red Rose + *Where Love Withers* story quest launch; Cinderella Phase 1 & Twitch Drops end ([prep guide](../red-rose-pull-guide-prep/)) |
 | **`Ver.1.0.1.21` Patch (`24 Dec`)** | **Live now (+100 Reactor Crystals until `2027/01/22`):** Faster Character/Partner/Mount menu loads, clearer *Can Conch* / chest markers / Catalysts; fixes for **Cynthia II** (*Cakeball's Frolic* AoE damage bypass), **Firtho**, **Alf**, **Rex** (2nd Psyche Rage), **Cordelia & Captain Kaboom** (+20 Energy), **Gucia**, AMD graphics & PS5 flicker/buttons |
 | **A Letter from Silver Studio (`19 Dec` / `Ver.1.0.1.16`)** | **Live via Mail (retroactive after Ch.1 Act I Scene II):** Free **5★ Character + 5★ Motive Selectors**, **30 compensation pulls**, **66-pull Soft Pity** confirmed, guarantee counter bug restored to `100 / 80` (carryover unchanged). [Who to pick](../five-star-selector-guide/) |
 | **Redemption codes (`7 active / 1 expired`)** | **`SILVERPALACE1214` expired 21 Dec.** Tracked active: **`SHIBUYA`**, `JPOOH`, `SP1214`, `SP777`, `SP888`, `SILVERGIFT`, `SILVERPALACESPB`. [Code guide](../redeem-codes/) |
@@ -29,7 +29,7 @@ order: 6
 | **Special Supplies mail (`16 Dec`)** | **Live before Version 1.1:** **Stabiliser ×10** sent via in-game mail once Mail unlocks (save for high Crisis Level farming) |
 | **Ver.1.0.1.8 hotfixes (`14–16 Dec`) & AMD `26.12.1`** | **Superseded by `Ver.1.0.1.21`:** Earlier fixes for map/bag loading, Act 4-3 Factory, Snapdragon 870/865 crashes & AMD Adrenalin 26.12.1 support. [Crash fixes](../crash-error-fixes/) |
 | **Account enforcement notice (`16 Dec`)** | **Published:** Rollbacks, suspensions and bans for cheats and bug exploits |
-| **Version 1.0: Burned to Cinders (`12/14–01/24`)** | **Phase 1 live (`12/14–01/04`):** Cinderella (*The Ant’s Revenge*, 6 days left); **Phase 2 (`01/04–01/25`):** Red Rose; **01/25+ (v1.1):** Bunsen. [Banner guide](../gacha-currencies-banners/) |
+| **Version 1.0: Burned to Cinders (`12/14–01/24`)** | **Phase 1 live (`12/14–01/04`, 4 days left):** Cinderella (*The Ant’s Revenge*); **Phase 2 (`01/04–01/25`):** Red Rose; **01/25+ (v1.1):** Bunsen. [Banner guide](../gacha-currencies-banners/) |
 | **Opening Sign In & v1.0 events** | **Opening Sign In** (`Judgement Shot ×10`), **Fortnight of Deduction** (`5★ Cynthia II`), **Starlight Gleaning**, **Truthfinder’s Warrant** & **Twitch Drops** (`until 01/04`). [v1.0 breakdown](../version-1-events-packs/) |
 | **35M Pre-Registration mail** | **Active via Mail:** **4★ Cordelia**, `Simulation Shot ×20`, Ounces ×80,000 ([206-pull summary](../launch-rewards/)) |
 
